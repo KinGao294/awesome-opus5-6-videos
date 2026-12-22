@@ -4,10 +4,10 @@ Viral videos people made with **Claude Opus 5.6**, collected from X, each with a
 
 This repo is inspired by the structure of [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos), but focuses on Opus 5.6 cases only. No third-party promo content.
 
-- **124 video demo cases** in [data/videos.json](data/videos.json): the first 100 are sorted by views, and later hourly additions are appended after them
+- **150 video demo cases** in [data/videos.json](data/videos.json): the first 100 are sorted by views, and later hourly additions are appended after them
 - Of the first 100: 13 with the creator's published prompt, 87 with a prompt inferred from the video frames
-- Hourly additions on 2026-12-22: **24** new cases, **7** with the creator's published prompt, **17** marked 未找到提示词
-- **124** prompt files in [prompts/](prompts/)
+- Hourly additions on 2026-12-22: **50** new cases, **15** with the creator's published prompt, **35** marked 未找到提示词
+- **150** prompt files in [prompts/](prompts/)
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Metrics pulled from the X public API on **2026-12-22** (Beijing time)
 - The video files are stored in this repo under [`assets/videos/`](assets/videos/) as MP4 (H.264). In the sections below, each video plays directly on this page.
@@ -65,6 +65,32 @@ New Opus 5.6 video cases found after the first batch. Prompts are the creator's 
 | 122 | [@ishiki_emo](https://x.com/ishiki_emo) | [Opus5.6(中)で「本気で、現代のメガデモ的なものを作ってください。フル3Dで」ってお願いして20分ちょっとで出来たもの。 Opusさんこんなに3Dの扱](https://x.com/ishiki_emo/status/2135209109452620054) | 365 | 2026-12-22 11:01 | [Prompt](prompts/ishiki_emo-620054.md) | [video](assets/videos/122-ishiki_emo-620054.mp4) |
 | 123 | [@mycndota](https://x.com/mycndota) | [Claude opus 5.6 出来了，先体验了下视觉效果，做了一个一镜到底的《千里江山》画卷，接下来： 1、没有复杂提示词，没有进行打磨，就一句话； 2、](https://x.com/mycndota/status/2135215440595222538) | 165 | 2026-12-22 11:26 | [未找到提示词](prompts/mycndota-222538.md) | [video](assets/videos/123-mycndota-222538.mp4) |
 | 124 | [@Leviwoyun](https://x.com/Leviwoyun) | [Opus 5.6 one-shot 测试, 《Break The Frame》 A hand-drawn comic mv https://t.co/Ehu](https://x.com/Leviwoyun/status/2135214859193290950) | 158 | 2026-12-22 11:24 | [未找到提示词](prompts/leviwoyun-290950.md) | [video](assets/videos/124-leviwoyun-290950.mp4) |
+| 125 | [@Pluvio9yte](https://x.com/Pluvio9yte) | [发挥你的全部能力，制作一个介绍Opus5.6的视频，尽情展示，大家觉得效果如何 https://t.co/9oE1s81bKd](https://x.com/Pluvio9yte/status/2135222213804806656) | 1,922 | 2026-12-22 11:53 | [Prompt](prompts/pluvio9yte-806656.md) | [video](assets/videos/125-pluvio9yte-806656.mp4) |
+| 126 | [@studio_yebisu](https://x.com/studio_yebisu) | [Kimi K3.2 Flash、Wokerにめっちゃいいわ！ 安すぎて「40体並べて殴る」使い方が成立してしまった。 この60秒ワンカットのThree.js](https://x.com/studio_yebisu/status/2135232298434126133) | 1,673 | 2026-12-22 12:33 | [未找到提示词](prompts/studio_yebisu-126133.md) | [video](assets/videos/126-studio_yebisu-126133.mp4) |
+| 127 | [@banteg](https://x.com/banteg) | [claude opus 5.6 takes the crown on sokoban eval all 66 rooms in 59:07, first k](https://x.com/banteg/status/2135229636690800722) | 1,531 | 2026-12-22 12:23 | [未找到提示词](prompts/banteg-800722.md) | [video](assets/videos/127-banteg-800722.mp4) |
+| 128 | [@clairevo](https://x.com/clairevo) | [a 🧵 of hype videos for all the BS I built with Opus 5.6, starting with World o](https://x.com/clairevo/status/2135223936979988600) | 1,266 | 2026-12-22 12:00 | [未找到提示词](prompts/clairevo-988600.md) | [video](assets/videos/128-clairevo-988600.mp4) |
+| 129 | [@trevortombe](https://x.com/trevortombe) | [AI for teaching is getting better and better. Super impressed with Opus 5.6. I](https://x.com/trevortombe/status/2135227830611120276) | 914 | 2026-12-22 12:16 | [未找到提示词](prompts/trevortombe-120276.md) | [video](assets/videos/129-trevortombe-120276.mp4) |
+| 130 | [@itsPolloAI](https://x.com/itsPolloAI) | [Claude Opus 5.6 vs GPT-6.3 Astra 🎬 Who’s the better AI director? Same idea. Sa](https://x.com/itsPolloAI/status/2135221932224336272) | 891 | 2026-12-22 11:52 | [Prompt](prompts/itspolloai-336272.md) | [video](assets/videos/130-itspolloai-336272.mp4) |
+| 131 | [@Rasmic](https://x.com/Rasmic) | [one mega prompt with opus 5.6 xhigh built this game i legit was getting cooked](https://x.com/Rasmic/status/2135232441719611763) | 777 | 2026-12-22 12:34 | [未找到提示词](prompts/rasmic-611763.md) | [video](assets/videos/131-rasmic-611763.mp4) |
+| 132 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [opus 5.6 and fal were used to make this game demo, playable in the browser it'](https://x.com/kevin_t_ngo/status/2135235385257271552) | 758 | 2026-12-22 12:46 | [未找到提示词](prompts/kevin_t_ngo-271552.md) | [video](assets/videos/132-kevin_t_ngo-271552.mp4) |
+| 133 | [@billtheinvestor](https://x.com/billtheinvestor) | [我们和AI真生活在同一个宇宙？ 我让Opus 5.6天马行空制作一个它觉得最能触动人类心灵的视频，于是它耗时约 2 小时 3 分钟，消耗约 887 万 to](https://x.com/billtheinvestor/status/2135226798866567519) | 631 | 2026-12-22 12:11 | [未找到提示词](prompts/billtheinvestor-567519.md) | [video](assets/videos/133-billtheinvestor-567519.mp4) |
+| 134 | [@iEziz](https://x.com/iEziz) | [طلبت من نموذج كلود opus 5.6 ان يضع مراجعتي لفيلم الأوديسة في مقطع أنميشن قصير ](https://x.com/iEziz/status/2135226458259763390) | 629 | 2026-12-22 12:10 | [未找到提示词](prompts/ieziz-763390.md) | [video](assets/videos/134-ieziz-763390.mp4) |
+| 135 | [@de_nier_ai](https://x.com/de_nier_ai) | [Opus5.6に、教室を作ってもらいました！ んー、これはもう、ささっと3Dアセットを自分で用意できちゃう時代がきましたね…エグぃ……😳 こちらはThree](https://x.com/de_nier_ai/status/2135226707762364726) | 510 | 2026-12-22 12:11 | [未找到提示词](prompts/de_nier_ai-364726.md) | [video](assets/videos/135-de_nier_ai-364726.mp4) |
+| 136 | [@leo114119](https://x.com/leo114119) | [巅峰对比：Opus 5.6 vs GPT-6.3 Astra 生成的 3D 雨夜便利店！ 上面的 Opus 5.6 格局更大，把隔壁民居、斑马线、电线杆和躲](https://x.com/leo114119/status/2135227579908968857) | 474 | 2026-12-22 12:15 | [未找到提示词](prompts/leo114119-968857.md) | [video](assets/videos/136-leo114119-968857.mp4) |
+| 137 | [@mukuarchives](https://x.com/mukuarchives) | [claude opus 5.6 is fucking insane i typed on my desk, just my fingers hitting ](https://x.com/mukuarchives/status/2135226955347943509) | 434 | 2026-12-22 12:12 | [未找到提示词](prompts/mukuarchives-943509.md) | [video](assets/videos/137-mukuarchives-943509.mp4) |
+| 138 | [@eter_inquirer](https://x.com/eter_inquirer) | [2027 will be the year of video this is proof - made with Blender Opus 5.6 vs 5](https://x.com/eter_inquirer/status/2135226576602300484) | 405 | 2026-12-22 12:11 | [未找到提示词](prompts/eter_inquirer-300484.md) | [video](assets/videos/138-eter_inquirer-300484.mp4) |
+| 139 | [@MianSasil9Raim](https://x.com/MianSasil9Raim) | [@AnthropicAI opus 5.6 은 혁명이다 그들의 기술이 너무 뛰어나 쥐줌마 야구게임이 만들어졌다 https://t.co/xBgsB](https://x.com/MianSasil9Raim/status/2135234561709941221) | 370 | 2026-12-22 12:42 | [未找到提示词](prompts/miansasil9raim-941221.md) | [video](assets/videos/139-miansasil9raim-941221.mp4) |
+| 140 | [@0xtobiet_](https://x.com/0xtobiet_) | [gave Opus 5.6 a simple prompt to make a sailing pirate ship with real sea wave](https://x.com/0xtobiet_/status/2135237344240226717) | 342 | 2026-12-22 12:53 | [未找到提示词](prompts/0xtobiet_-226717.md) | [video](assets/videos/140-0xtobiet_-226717.mp4) |
+| 141 | [@Kezzardrix](https://x.com/Kezzardrix) | [ベンチマークで、Astra6.3とOpus5.6とFable5.2に、ローカルのビート生成器とシンセとC++とGLSLを使い、陰鬱なIDMで這いつくばってる](https://x.com/Kezzardrix/status/2135231570697171348) | 298 | 2026-12-22 12:30 | [Prompt (partial)](prompts/kezzardrix-171348.md) | [video 1](assets/videos/141-kezzardrix-171348.mp4) · [video 2](assets/videos/141-kezzardrix-171348-2.mp4) · [video 3](assets/videos/141-kezzardrix-171348-3.mp4) |
+| 142 | [@kabumaru555](https://x.com/kabumaru555) | [やべええええええええええええええ‼️ Opus 5.6に「風神録のMVをリメイクして」とだけ頼んだら、とんでもないものが出来上がった🔥 東方風神録「神さびた](https://x.com/kabumaru555/status/2135219526518346180) | 291 | 2026-12-22 11:43 | [Prompt](prompts/kabumaru555-346180.md) | [video](assets/videos/142-kabumaru555-346180.mp4) |
+| 143 | [@aigeboku](https://x.com/aigeboku) | [Opus5.6でGTA風のゲームPR作らせたんだけどしゅごい😎笑 もちろんプレイできるyo！ まだ制作途中… https://t.co/K2QHPmZDOx](https://x.com/aigeboku/status/2135227008456286556) | 285 | 2026-12-22 12:12 | [未找到提示词](prompts/aigeboku-286556.md) | [video](assets/videos/143-aigeboku-286556.mp4) |
+| 144 | [@kale243222](https://x.com/kale243222) | [Opus 5.6 确实猛，10 分钟就用纯代码搓出了这么一个 3D 空战游戏。 结果一看额度，直接干掉了我 12% 的 pro 周额度。 这还是在双倍额度的](https://x.com/kale243222/status/2135228304278147524) | 276 | 2026-12-22 12:17 | [未找到提示词](prompts/kale243222-147524.md) | [video](assets/videos/144-kale243222-147524.mp4) |
+| 145 | [@soeda00078](https://x.com/soeda00078) | [ソニーのFEレンズ61本を 焦点距離順に並べた図解動画ができた 広角8mmから超望遠800mmまで 最後の一覧表は一時停止で見られます 作ったのはClaud](https://x.com/soeda00078/status/2135227426309550253) | 210 | 2026-12-22 12:14 | [未找到提示词](prompts/soeda00078-550253.md) | [video](assets/videos/145-soeda00078-550253.mp4) |
+| 146 | [@oiharshit](https://x.com/oiharshit) | [Opus 5.6 is genuinely unreal You can literally one-shot mobile components like](https://x.com/oiharshit/status/2135232713632395650) | 190 | 2026-12-22 12:35 | [未找到提示词](prompts/oiharshit-395650.md) | [video](assets/videos/146-oiharshit-395650.mp4) |
+| 147 | [@takamasa045](https://x.com/takamasa045) | [早速Claude Opus 5.6で、いつもの「安土桃山の城下町」プロンプトを試してみた。 HTMLとThree.jsだけで、鍛冶場・機織り・市場・茶室・商](https://x.com/takamasa045/status/2135229071487594686) | 189 | 2026-12-22 12:20 | [Prompt](prompts/takamasa045-594686.md) | [video](assets/videos/147-takamasa045-594686.mp4) |
+| 148 | [@alexboge](https://x.com/alexboge) | [Prompt: Make a short film with sound, in one shot, no questions: "A dot. Make ](https://x.com/alexboge/status/2135227287167807586) | 184 | 2026-12-22 12:13 | [Prompt](prompts/alexboge-807586.md) | [video](assets/videos/148-alexboge-807586.mp4) |
+| 149 | [@mgrczyk](https://x.com/mgrczyk) | [Opus 5.6 is excellent at spatial reasoning and making short form video For exa](https://x.com/mgrczyk/status/2135232698570678455) | 110 | 2026-12-22 12:35 | [Prompt](prompts/mgrczyk-678455.md) | [video](assets/videos/149-mgrczyk-678455.mp4) |
+| 150 | [@kurabelab](https://x.com/kurabelab) | [お店やイベントのモニターに。Opus 5.6に1回頼んだら、3Dのスノードームが丸ごと動いた。 5,500粒の雪が舞って、屋根や木に積もる。逆さにすると天井](https://x.com/kurabelab/status/2135226694923592051) | 25 | 2026-12-22 12:11 | [Prompt](prompts/kurabelab-592051.md) | [video](assets/videos/150-kurabelab-592051.mp4) |
 
 ## Videos
 
@@ -359,6 +385,218 @@ Opus 5.6 one-shot 测试, 《Break The Frame》 A hand-drawn comic mv https://t.
 
 https://github.com/user-attachments/assets/f1470cc9-6d53-4b9c-9732-587819ae0d0e
 
+
+### 125. @Pluvio9yte
+
+[Original post](https://x.com/Pluvio9yte/status/2135222213804806656) · [Prompt](prompts/pluvio9yte-806656.md)
+
+发挥你的全部能力，制作一个介绍Opus5.6的视频，尽情展示，大家觉得效果如何 https://t.co/9oE1s81bKd
+
+[125-pluvio9yte-806656.mp4](assets/videos/125-pluvio9yte-806656.mp4)
+
+### 126. @studio_yebisu
+
+[Original post](https://x.com/studio_yebisu/status/2135232298434126133) · [未找到提示词](prompts/studio_yebisu-126133.md)
+
+Kimi K3.2 Flash、Wokerにめっちゃいいわ！ 安すぎて「40体並べて殴る」使い方が成立してしまった。 この60秒ワンカットのThree.js映像（画像・3Dモデル・実写素材ゼロ / 約455万ポリゴン）、制作時間は約1時間24分。 役割と費用（API定価換算）はこんな感じです。 ・監督：Opus 5.6（1体）＝ 6,539円 ・職人：Kim
+
+[126-studio_yebisu-126133.mp4](assets/videos/126-studio_yebisu-126133.mp4)
+
+### 127. @banteg
+
+[Original post](https://x.com/banteg/status/2135229636690800722) · [未找到提示词](prompts/banteg-800722.md)
+
+claude opus 5.6 takes the crown on sokoban eval all 66 rooms in 59:07, first keys-only finish under an hour. second place took 2:49:49 98 replies, 44 rooms solved in a single one, 
+
+[127-banteg-800722.mp4](assets/videos/127-banteg-800722.mp4)
+
+### 128. @clairevo
+
+[Original post](https://x.com/clairevo/status/2135223936979988600) · [未找到提示词](prompts/clairevo-988600.md)
+
+a 🧵 of hype videos for all the BS I built with Opus 5.6, starting with World of Wrapcraft: a MMORPG where UPS drivers, a tired mom, and a kid named Kevin take on Krampus https://t.
+
+[128-clairevo-988600.mp4](assets/videos/128-clairevo-988600.mp4)
+
+### 129. @trevortombe
+
+[Original post](https://x.com/trevortombe/status/2135227830611120276) · [未找到提示词](prompts/trevortombe-120276.md)
+
+AI for teaching is getting better and better. Super impressed with Opus 5.6. I teach indifference curves as contours on "Mount Happiness". But hard to draw (for me)! Some prompting
+
+[129-trevortombe-120276.mp4](assets/videos/129-trevortombe-120276.mp4)
+
+### 130. @itsPolloAI
+
+[Original post](https://x.com/itsPolloAI/status/2135221932224336272) · [Prompt](prompts/itspolloai-336272.md)
+
+Claude Opus 5.6 vs GPT-6.3 Astra 🎬 Who’s the better AI director? Same idea. Same video model. Full creative freedom. Both directed a 15-second anime fight scene using Kling 4.5 via
+
+[130-itspolloai-336272.mp4](assets/videos/130-itspolloai-336272.mp4)
+
+### 131. @Rasmic
+
+[Original post](https://x.com/Rasmic/status/2135232441719611763) · [未找到提示词](prompts/rasmic-611763.md)
+
+one mega prompt with opus 5.6 xhigh built this game i legit was getting cooked while recording this video https://t.co/mtBIcouah2
+
+[131-rasmic-611763.mp4](assets/videos/131-rasmic-611763.mp4)
+
+### 132. @kevin_t_ngo
+
+[Original post](https://x.com/kevin_t_ngo/status/2135235385257271552) · [未找到提示词](prompts/kevin_t_ngo-271552.md)
+
+opus 5.6 and fal were used to make this game demo, playable in the browser it's a boat ride through 8 worlds. characters modeled and animated with code and blender https://t.co/AIc
+
+[132-kevin_t_ngo-271552.mp4](assets/videos/132-kevin_t_ngo-271552.mp4)
+
+### 133. @billtheinvestor
+
+[Original post](https://x.com/billtheinvestor/status/2135226798866567519) · [未找到提示词](prompts/billtheinvestor-567519.md)
+
+我们和AI真生活在同一个宇宙？ 我让Opus 5.6天马行空制作一个它觉得最能触动人类心灵的视频，于是它耗时约 2 小时 3 分钟，消耗约 887 万 token，制作出这个视频，并配以下文字（视频最后一句话是对人类的最后警告吗）： 在宇宙的某个地方，孔子还活着。 真的。2515 光年外，要是有人正拿望远镜看地球，看到的就是他还在赶路的样子。 950 光年外
+
+[133-billtheinvestor-567519.mp4](assets/videos/133-billtheinvestor-567519.mp4)
+
+### 134. @iEziz
+
+[Original post](https://x.com/iEziz/status/2135226458259763390) · [未找到提示词](prompts/ieziz-763390.md)
+
+طلبت من نموذج كلود opus 5.6 ان يضع مراجعتي لفيلم الأوديسة في مقطع أنميشن قصير مستمد من الأوديسة فكانت هذه النتيجة المدهشة .. وهناك مقطعين قبل هذا سأنشرها اسفل التغريدة https://t.co
+
+[134-ieziz-763390.mp4](assets/videos/134-ieziz-763390.mp4)
+
+### 135. @de_nier_ai
+
+[Original post](https://x.com/de_nier_ai/status/2135226707762364726) · [未找到提示词](prompts/de_nier_ai-364726.md)
+
+Opus5.6に、教室を作ってもらいました！ んー、これはもう、ささっと3Dアセットを自分で用意できちゃう時代がきましたね…エグぃ……😳 こちらはThree.jsです。あとでアセットをゲームエンジンに持って行って、どうなるかも検証したいと思います。 https://t.co/830VKdJPKl
+
+[135-de_nier_ai-364726.mp4](assets/videos/135-de_nier_ai-364726.mp4)
+
+### 136. @leo114119
+
+[Original post](https://x.com/leo114119/status/2135227579908968857) · [未找到提示词](prompts/leo114119-968857.md)
+
+巅峰对比：Opus 5.6 vs GPT-6.3 Astra 生成的 3D 雨夜便利店！ 上面的 Opus 5.6 格局更大，把隔壁民居、斑马线、电线杆和躲雨的三花猫全塞进去了，街角烟火气拉满。 下面的 GPT-6.3 Astra 走的是精致微缩手办风，暖光质感很稳，门口还加了个撑透明伞的小人。这波确实各有千秋，真要选的话我个人稍微偏爱上面一点，细节实在太密
+
+[136-leo114119-968857.mp4](assets/videos/136-leo114119-968857.mp4)
+
+### 137. @mukuarchives
+
+[Original post](https://x.com/mukuarchives/status/2135226955347943509) · [未找到提示词](prompts/mukuarchives-943509.md)
+
+claude opus 5.6 is fucking insane i typed on my desk, just my fingers hitting the table and gave claude the video and asked what i typed... > it read my fingers and accurately gues
+
+[137-mukuarchives-943509.mp4](assets/videos/137-mukuarchives-943509.mp4)
+
+### 138. @eter_inquirer
+
+[Original post](https://x.com/eter_inquirer/status/2135226576602300484) · [未找到提示词](prompts/eter_inquirer-300484.md)
+
+2027 will be the year of video this is proof - made with Blender Opus 5.6 vs 5.5 is like a 100X difference https://t.co/I4wpQBCIU3
+
+[138-eter_inquirer-300484.mp4](assets/videos/138-eter_inquirer-300484.mp4)
+
+### 139. @MianSasil9Raim
+
+[Original post](https://x.com/MianSasil9Raim/status/2135234561709941221) · [未找到提示词](prompts/miansasil9raim-941221.md)
+
+@AnthropicAI opus 5.6 은 혁명이다 그들의 기술이 너무 뛰어나 쥐줌마 야구게임이 만들어졌다 https://t.co/xBgsB5kpp3
+
+[139-miansasil9raim-941221.mp4](assets/videos/139-miansasil9raim-941221.mp4)
+
+### 140. @0xtobiet_
+
+[Original post](https://x.com/0xtobiet_/status/2135237344240226717) · [未找到提示词](prompts/0xtobiet_-226717.md)
+
+gave Opus 5.6 a simple prompt to make a sailing pirate ship with real sea wave physics what's impressive is how it made and rendered this on a device with no graphics card https://
+
+[140-0xtobiet_-226717.mp4](assets/videos/140-0xtobiet_-226717.mp4)
+
+### 141. @Kezzardrix
+
+[Original post](https://x.com/Kezzardrix/status/2135231570697171348) · [Prompt (partial)](prompts/kezzardrix-171348.md)
+
+ベンチマークで、Astra6.3とOpus5.6とFable5.2に、ローカルのビート生成器とシンセとC++とGLSLを使い、陰鬱なIDMで這いつくばってる人間の映像、という指示を与えて作らさせてみた。Astra、Opus、Fableの順。なんとなくOpus5.6 &gt; Fable5.2な気がする。 https://t.co/U2pXsSL1J6
+
+[141-kezzardrix-171348.mp4](assets/videos/141-kezzardrix-171348.mp4)
+
+[141-kezzardrix-171348-2.mp4](assets/videos/141-kezzardrix-171348-2.mp4)
+
+[141-kezzardrix-171348-3.mp4](assets/videos/141-kezzardrix-171348-3.mp4)
+
+### 142. @kabumaru555
+
+[Original post](https://x.com/kabumaru555/status/2135219526518346180) · [Prompt](prompts/kabumaru555-346180.md)
+
+やべええええええええええええええ‼️ Opus 5.6に「風神録のMVをリメイクして」とだけ頼んだら、とんでもないものが出来上がった🔥 東方風神録「神さびた古戦場 ～ Suwa Foughten Field」 いや……お見事です😎 こういうのを待っていたんだよ‼️ ワイはずっと、話のわかるAIを待っていたんだよ😭 新しいAIが登場するたびに、同じ楽曲でMVを
+
+[142-kabumaru555-346180.mp4](assets/videos/142-kabumaru555-346180.mp4)
+
+### 143. @aigeboku
+
+[Original post](https://x.com/aigeboku/status/2135227008456286556) · [未找到提示词](prompts/aigeboku-286556.md)
+
+Opus5.6でGTA風のゲームPR作らせたんだけどしゅごい😎笑 もちろんプレイできるyo！ まだ制作途中… https://t.co/K2QHPmZDOx
+
+[143-aigeboku-286556.mp4](assets/videos/143-aigeboku-286556.mp4)
+
+### 144. @kale243222
+
+[Original post](https://x.com/kale243222/status/2135228304278147524) · [未找到提示词](prompts/kale243222-147524.md)
+
+Opus 5.6 确实猛，10 分钟就用纯代码搓出了这么一个 3D 空战游戏。 结果一看额度，直接干掉了我 12% 的 pro 周额度。 这还是在双倍额度的情况下😂 https://t.co/znZ2POJN37
+
+[144-kale243222-147524.mp4](assets/videos/144-kale243222-147524.mp4)
+
+### 145. @soeda00078
+
+[Original post](https://x.com/soeda00078/status/2135227426309550253) · [未找到提示词](prompts/soeda00078-550253.md)
+
+ソニーのFEレンズ61本を 焦点距離順に並べた図解動画ができた 広角8mmから超望遠800mmまで 最後の一覧表は一時停止で見られます 作ったのはClaude Opus 5.6 https://t.co/JQzqd4CKMJ
+
+[145-soeda00078-550253.mp4](assets/videos/145-soeda00078-550253.mp4)
+
+### 146. @oiharshit
+
+[Original post](https://x.com/oiharshit/status/2135232713632395650) · [未找到提示词](prompts/oiharshit-395650.md)
+
+Opus 5.6 is genuinely unreal You can literally one-shot mobile components like these in code now https://t.co/DTLgRXsEAw
+
+[146-oiharshit-395650.mp4](assets/videos/146-oiharshit-395650.mp4)
+
+### 147. @takamasa045
+
+[Original post](https://x.com/takamasa045/status/2135229071487594686) · [Prompt](prompts/takamasa045-594686.md)
+
+早速Claude Opus 5.6で、いつもの「安土桃山の城下町」プロンプトを試してみた。 HTMLとThree.jsだけで、鍛冶場・機織り・市場・茶室・商家の中まで覗ける3D箱庭になって、最後に天守の外壁がスライドして黄金の内部が開く演出まで🏯 同じプロンプトでこれまでに5モデル試してきて、これで6モデル目。 Opus5.6が1番良い？ 過去作をツリーにま
+
+[147-takamasa045-594686.mp4](assets/videos/147-takamasa045-594686.mp4)
+
+### 148. @alexboge
+
+[Original post](https://x.com/alexboge/status/2135227287167807586) · [Prompt](prompts/alexboge-807586.md)
+
+Prompt: Make a short film with sound, in one shot, no questions: "A dot. Make me care about it." Claude Opus 5.6 Medium https://t.co/LIuWK2XyPl
+
+[148-alexboge-807586.mp4](assets/videos/148-alexboge-807586.mp4)
+
+### 149. @mgrczyk
+
+[Original post](https://x.com/mgrczyk/status/2135232698570678455) · [Prompt](prompts/mgrczyk-678455.md)
+
+Opus 5.6 is excellent at spatial reasoning and making short form video For example I gave it four photos from Reddit r/interiordecorating and asked it to make a video explaining ho
+
+[149-mgrczyk-678455.mp4](assets/videos/149-mgrczyk-678455.mp4)
+
+### 150. @kurabelab
+
+[Original post](https://x.com/kurabelab/status/2135226694923592051) · [Prompt](prompts/kurabelab-592051.md)
+
+お店やイベントのモニターに。Opus 5.6に1回頼んだら、3Dのスノードームが丸ごと動いた。 5,500粒の雪が舞って、屋根や木に積もる。逆さにすると天井側へ落ちて、また降り直す。正直驚いた。 指示文は返信に置いておきます。 #Claude #クリスマス https://t.co/r00NmaMYDN
+
+[150-kurabelab-592051.mp4](assets/videos/150-kurabelab-592051.mp4)
 
 ## Cases with reverse-engineered prompts (反推 prompt)
 

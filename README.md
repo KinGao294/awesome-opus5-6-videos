@@ -159,7 +159,7 @@ https://github.com/user-attachments/assets/06a8b254-2ccc-49c3-8eff-5f858528c0ed
 
 ## Hourly addition videos
 
-Each file below is stored in this repo. Open the link to play it.
+Each video below plays directly on this page.
 
 ### 101. @xQc_dailyy
 
@@ -167,7 +167,7 @@ Each file below is stored in this repo. Open the link to play it.
 
 xQc tests Opus 5.6 vs Astra 6.3 by giving them the same prompt to make a Mouse on a Cheese Wheel game 😭🐀🧀 https://t.co/PRjBJq8euD
 
-[101-xqc_dailyy-639228.mp4](assets/videos/101-xqc_dailyy-639228.mp4)
+https://github.com/user-attachments/assets/a4cc9804-56b8-4bbf-8ab5-9e6c3c84a8a9
 
 ### 102. @emollick
 
@@ -175,11 +175,11 @@ xQc tests Opus 5.6 vs Astra 6.3 by giving them the same prompt to make a Mouse o
 
 This series of hard science fiction space combat films, entirely generated in code by Claude Opus 5.6 with guidance from me, came out quite well. First, I let Opus 5.6 come up with
 
-[102-emollick-383837.mp4](assets/videos/102-emollick-383837.mp4)
+https://github.com/user-attachments/assets/e04f044e-1f05-45e1-a4be-bbacffc09e49
 
-[102-emollick-383837-2.mp4](assets/videos/102-emollick-383837-2.mp4)
+https://github.com/user-attachments/assets/7ecd096b-78d3-422e-be60-1e69380436db
 
-[102-emollick-383837-3.mp4](assets/videos/102-emollick-383837-3.mp4)
+https://github.com/user-attachments/assets/b7f3d0ec-0e73-4be3-b735-18dfcc59ca64
 
 ### 103. @EmperorYTA
 
@@ -187,7 +187,7 @@ This series of hard science fiction space combat films, entirely generated in co
 
 one-shotted with opus 5.6 pt.2 https://t.co/JneL41IHnM https://t.co/xGGy9oBmuA
 
-[103-emperoryta-355445.mp4](assets/videos/103-emperoryta-355445.mp4)
+https://github.com/user-attachments/assets/f22afc15-2c6c-4db2-b6a0-ef0e3e4482df
 
 ### 104. @ChrisGPT
 
@@ -195,7 +195,7 @@ one-shotted with opus 5.6 pt.2 https://t.co/JneL41IHnM https://t.co/xGGy9oBmuA
 
 I wanted to test Opus 5.6 on its how fast it could re create a GTA 6 screenshot in 3JS No Unreal, no game engine, just Three.js and one picture I found online to go off of. You can
 
-[104-chrisgpt-566910.mp4](assets/videos/104-chrisgpt-566910.mp4)
+https://github.com/user-attachments/assets/39baacd3-9fca-4256-bf19-fa922f2476d4
 
 ### 105. @nayuengin
 
@@ -203,7 +203,7 @@ I wanted to test Opus 5.6 on its how fast it could re create a GTA 6 screenshot 
 
 だんだん感覚麻痺ってきたな… Opus 5.6 に、物語つきの作品をBlenderで作って出してくださいって言っただけでもうこれよ。 物語の内容もモデリングもアニメーションも丸投げで全部おまかせの状態。 出してきたのは「ひかり、よっつ」というストーリー作品だった。 私は最初から最後まで、構成もしていないし、Blenderの画面すら一度も見ていない。
 
-[105-nayuengin-341820.mp4](assets/videos/105-nayuengin-341820.mp4)
+https://github.com/user-attachments/assets/0b41216a-1bfa-49e8-9458-c1441bd32ada
 
 ### 106. @spade3yasu
 
@@ -211,7 +211,7 @@ I wanted to test Opus 5.6 on its how fast it could re create a GTA 6 screenshot 
 
 ソフトクリームの物理挙動をベンチマーク兼ねてOpus5.6に改善してもらいました ソフトクリームの特徴的な造形、照り、陰影、とろけ具合などが改善されてより美味しそうになりました 物理挙動はMITライセンスで公開してるので誰でも自由にお使いください https://t.co/sUtyWafoyC ちなみにOpus5.6に改善してもらったときのプロンプトはたった
 
-[106-spade3yasu-000746.mp4](assets/videos/106-spade3yasu-000746.mp4)
+https://github.com/user-attachments/assets/52e91f93-3b5c-4ecc-a4af-9c40caaa1d20
 
 ### 107. @koziii
 
@@ -219,7 +219,7 @@ I wanted to test Opus 5.6 on its how fast it could re create a GTA 6 screenshot 
 
 株価の点の中を1分で見せる。 いい会社なのに下がる日がある。 点の内側にあるのは 商品・お客・強み・利益。 点の外側にあるのは ほかの株・金利・原油・お金の流れ。 両方わかるとニュースがつながります。 先に見るのは、内側？ 外側？ ↓Opus5.6でポン出しで動画作ってみたので見てみて https://t.co/gJqTZWoMrA
 
-[107-koziii-478491.mp4](assets/videos/107-koziii-478491.mp4)
+https://github.com/user-attachments/assets/f670aebc-5bf1-4ed4-b59d-a37173faecf6
 
 ### 108. @Leo_Elory
 
@@ -227,7 +227,7 @@ I wanted to test Opus 5.6 on its how fast it could re create a GTA 6 screenshot 
 
 I asked Opus 5.6 to build me a dark fantasy boss fight game 3 hours of work No Unity or Unreal Just Three.js and custom shaders Every 3D model generated from code Runs in the brows
 
-[108-leo_elory-743873.mp4](assets/videos/108-leo_elory-743873.mp4)
+https://github.com/user-attachments/assets/11c42f20-591e-4c20-b4c7-9203f77ec03a
 
 ### 109. @ZryMiller
 
@@ -235,7 +235,7 @@ I asked Opus 5.6 to build me a dark fantasy boss fight game 3 hours of work No U
 
 WOW just WOW. I think its over guys. Opus 5.6 is it for 3D modeling at least. This model is crazy. My mind is legit blown right now. I have never had another model get to this leve
 
-[109-zrymiller-921091.mp4](assets/videos/109-zrymiller-921091.mp4)
+https://github.com/user-attachments/assets/21de8308-447a-47ba-a701-0b8c1d1e5278
 
 ### 110. @HeyGenComputer
 
@@ -243,7 +243,7 @@ WOW just WOW. I think its over guys. Opus 5.6 is it for 3D modeling at least. Th
 
 We told Claude Opus 5.6 to make GTA 6, but in the middle of a space war It built the whole game using HeyGen MCP and Unreal Engine 6 hours and 88 million tokens from first prompt t
 
-[110-heygencomputer-529869.mp4](assets/videos/110-heygencomputer-529869.mp4)
+https://github.com/user-attachments/assets/9d640780-e0c3-425c-8ae9-d470b1c0c3f5
 
 ### 111. @MinLiBuilds
 
@@ -251,7 +251,7 @@ We told Claude Opus 5.6 to make GTA 6, but in the middle of a space war It built
 
 Opus 5.6 做动画有点封神了！ 同一个 Prompt，让 5.6 和 5.5 各做一条 15 秒动画，用一个圆串联瞳孔、唱片、月球、咖啡、空间站和黑洞。 纯代码实现。 几个明显的差距： - 节奏：5.5 匀速切换，5.6 不断加速，最后形成视觉高潮。 - 运镜：5.5 直接切换画面，5.6 通过镜头推进自然衔接。 - 创意：5.6 主动加入了时钟、日全
 
-[111-minlibuilds-196023.mp4](assets/videos/111-minlibuilds-196023.mp4)
+https://github.com/user-attachments/assets/fc075137-d1a2-492c-9cdf-9485623b40ea
 
 ### 112. @MaximLevoshin
 
@@ -259,7 +259,7 @@ Opus 5.6 做动画有点封神了！ 同一个 Prompt，让 5.6 和 5.5 各做�
 
 Holy shit, Opus 5.6 made a snowboarding game and I can't stop watching this backflip 💀 Powder run, cliff jump, full 360° backflip in slow-mo, and a stomped landing right on the bea
 
-[112-maximlevoshin-511345.mp4](assets/videos/112-maximlevoshin-511345.mp4)
+https://github.com/user-attachments/assets/c981f583-4e79-4c4f-8431-759f72113be4
 
 ### 113. @servasyy_ai
 
@@ -267,7 +267,7 @@ Holy shit, Opus 5.6 made a snowboarding game and I can't stop watching this back
 
 Claude Opus 5.6 写纯代码做 3D 到底有多离谱？ 我让刚发的 Opus 5.6（高思考档）直接加码，上古罗马斗兽场和罗马广场。 条件：0 外部模型、0 贴图、0 HDRI、0 现成配乐，全程一行代码不改、一个素材不允许喂。 交卷实数： 1，3,698 行纯 Python 代码 2，15,477 个对象、2,787 万顶点、36 套程序化材质 
 
-[113-servasyy_ai-055619.mp4](assets/videos/113-servasyy_ai-055619.mp4)
+https://github.com/user-attachments/assets/e311fa4c-219e-473b-9868-70ce93aab0f8
 
 ### 114. @AI_masaou
 
@@ -275,7 +275,7 @@ Claude Opus 5.6 写纯代码做 3D 到底有多离谱？ 我让刚发的 Opus 5.
 
 左上: Claude Sonnet 5.6 右上: Claude Opus 5.6 左下: Claude Opus 5.5 右下: GPT 6.3 Astra さまざまなデモを���じプロンプトで実行した結果... Opus5.6強すぎて最高すぎて涙出ました https://t.co/TUCyTc4qaW
 
-[114-ai_masaou-697600.mp4](assets/videos/114-ai_masaou-697600.mp4)
+https://github.com/user-attachments/assets/58e3cca2-fd58-4d3c-904f-b935fb352d84
 
 ### 115. @gkisokay
 
@@ -283,9 +283,9 @@ Claude Opus 5.6 写纯代码做 3D 到底有多离谱？ 我让刚发的 Opus 5.
 
 A true one-prompt test for Astra 6.3 vs Opus 5.6. The goal is to map out the Robinhood ecosystem as if it were a city. Which one do you prefer? 1. Astra 6.3 2. Fable 5.6 https://t.
 
-[115-gkisokay-286267.mp4](assets/videos/115-gkisokay-286267.mp4)
+https://github.com/user-attachments/assets/de7623a8-3d03-4ccc-b1df-4b3df1b9071a
 
-[115-gkisokay-286267-2.mp4](assets/videos/115-gkisokay-286267-2.mp4)
+https://github.com/user-attachments/assets/15172bb3-376b-4acb-bb05-3d818e8434b6
 
 ### 116. @tkisrage
 
@@ -293,7 +293,7 @@ A true one-prompt test for Astra 6.3 vs Opus 5.6. The goal is to map out the Rob
 
 4 hrs 5 min 38 sec Opus 5.6 Max took that long to make this. I gave it a highly detailed prompt for an edit (in replies). This is to test “The Edit Benchmark”: The day a model can 
 
-[116-tkisrage-511298.mp4](assets/videos/116-tkisrage-511298.mp4)
+https://github.com/user-attachments/assets/cd433d21-d3ad-4583-8742-fe68a6904a75
 
 ### 117. @_conjone
 
@@ -301,7 +301,7 @@ A true one-prompt test for Astra 6.3 vs Opus 5.6. The goal is to map out the Rob
 
 opus 5.6 deu one shot nisso beleza? https://t.co/tVKYJjDdPu
 
-[117-_conjone-432107.mp4](assets/videos/117-_conjone-432107.mp4)
+https://github.com/user-attachments/assets/7249dab4-fdfe-4c33-8128-2d5f88456bdb
 
 ### 118. @DaxiaZ92304
 
@@ -309,7 +309,7 @@ opus 5.6 deu one shot nisso beleza? https://t.co/tVKYJjDdPu
 
 Fair enough. I've replaced the driver with a praying mantis. Opus 5.6 + Blender. https://t.co/D4uTG9uZml https://t.co/9N1gHGs4XQ
 
-[118-daxiaz92304-798934.mp4](assets/videos/118-daxiaz92304-798934.mp4)
+https://github.com/user-attachments/assets/01ced43e-c3c5-4b6e-8d6b-05e574ce51ca
 
 ### 119. @GosuCoder
 
@@ -317,7 +317,7 @@ Fair enough. I've replaced the driver with a praying mantis. Opus 5.6 + Blender.
 
 Okay so Opus 5.6 is freaking awesome fully with Opus 5.6 extra high. It used Godot, but I had it write its own net code and voxel terrain system. I call it Cratershock its on build
 
-[119-gosucoder-792393.mp4](assets/videos/119-gosucoder-792393.mp4)
+https://github.com/user-attachments/assets/63651bc4-45a2-4499-82fc-3a56cd540df8
 
 ### 120. @aura_uniiiii
 
@@ -325,7 +325,7 @@ Okay so Opus 5.6 is freaking awesome fully with Opus 5.6 extra high. It used God
 
 Blue Morpho collaborated with Opus 5.6 xhigh breathtaking visual effects pure code, threejs, one shot https://t.co/cTNVv1qMXf
 
-[120-aura_uniiiii-640576.mp4](assets/videos/120-aura_uniiiii-640576.mp4)
+https://github.com/user-attachments/assets/00b26f7d-0fdf-42a2-94fe-a7f7555ef0ec
 
 ### 121. @openmys
 
@@ -333,7 +333,7 @@ Blue Morpho collaborated with Opus 5.6 xhigh breathtaking visual effects pure co
 
 WTF… Opus 5.6 is unreal. I gave it one lazy prompt: "build a cool infinite canvas ADE." No spec. No follow-ups. Zero edits. 15 minutes later, it one-shotted this entire thing. Mind
 
-[121-openmys-453987.mp4](assets/videos/121-openmys-453987.mp4)
+https://github.com/user-attachments/assets/52bdcbcf-011f-4b52-b026-2107e61653dd
 
 ### 122. @ishiki_emo
 
@@ -341,7 +341,7 @@ WTF… Opus 5.6 is unreal. I gave it one lazy prompt: "build a cool infinite can
 
 Opus5.6(中)で「本気で、現代のメガデモ的なものを作ってください。フル3Dで」ってお願いして20分ちょっとで出来たもの。 Opusさんこんなに3Dの扱いうまかったっけ！？！？ 曲も作ってくれちゃってるし、「火」が「火の鳥」になるのとか、かっこい～！ https://t.co/HjIalCk9FY
 
-[122-ishiki_emo-620054.mp4](assets/videos/122-ishiki_emo-620054.mp4)
+https://github.com/user-attachments/assets/97ee9899-4f9c-48bf-9910-1d9848bed58e
 
 ### 123. @mycndota
 
@@ -349,7 +349,7 @@ Opus5.6(中)で「本気で、現代のメガデモ的なものを作ってく�
 
 Claude opus 5.6 出来了，先体验了下视觉效果，做了一个一镜到底的《千里江山》画卷，接下来： 1、没有复杂提示词，没有进行打磨，就一句话； 2、这是个 90KB 的 HTML，不是 AI 生成； 3、它顺便做了进入画卷的游戏功能。。。 整体来说没经过打磨的还算接受，我是比较喜欢这类风格的，接下来去尝试使用 blender 画一个真实历史画卷再体验
 
-[123-mycndota-222538.mp4](assets/videos/123-mycndota-222538.mp4)
+https://github.com/user-attachments/assets/17ee406c-35ba-4ce6-9f45-c39f8ae1e9f8
 
 ### 124. @Leviwoyun
 
@@ -357,7 +357,7 @@ Claude opus 5.6 出来了，先体验了下视觉效果，做了一个一镜到�
 
 Opus 5.6 one-shot 测试, 《Break The Frame》 A hand-drawn comic mv https://t.co/EhuknJ5uZ4
 
-[124-leviwoyun-290950.mp4](assets/videos/124-leviwoyun-290950.mp4)
+https://github.com/user-attachments/assets/f1470cc9-6d53-4b9c-9732-587819ae0d0e
 
 
 ## Cases with reverse-engineered prompts (反推 prompt)

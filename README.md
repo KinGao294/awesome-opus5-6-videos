@@ -8,7 +8,7 @@ This repo is inspired by the structure of [awesome-opus5-5-videos](https://githu
 - **100** prompt files in [prompts/](prompts/): **13** published by the creators (**4** of them marked as partial prompts) and **87** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Metrics pulled from the X public API on **2026-12-22** (Beijing time)
-- The video files are stored in this repo under [`assets/videos/`](assets/videos/) as MP4 (H.264). In the **Videos** section below, each case shows a frame from its video; click the frame or the file link to open the MP4.
+- The video files are stored in this repo under [`assets/videos/`](assets/videos/) as MP4 (H.264). In the sections below, each video plays directly on this page.
 
 ## Top cases
 
@@ -35,127 +35,93 @@ This repo is inspired by the structure of [awesome-opus5-5-videos](https://githu
 
 ## Videos
 
-Each preview links to the MP4 stored in this repo. Click the preview or the file link to open the video file.
+Each video below plays directly on this page.
 
 ### 1. @alexalbert__
 
 [Original post](https://x.com/alexalbert__/status/2135100921264971953) · [Prompt](prompts/alexalbert__-971953.md)
 
-[![Video 1 preview](assets/videos/01-alexalbert__-971953.jpg)](assets/videos/01-alexalbert__-971953.mp4)
+https://github.com/user-attachments/assets/21c1f85b-173f-4b42-95af-ad4d45f41f20
 
-[Video 1 file: assets/videos/01-alexalbert__-971953.mp4](assets/videos/01-alexalbert__-971953.mp4)
-
-[![Video 2 preview](assets/videos/01-alexalbert__-971953-2.jpg)](assets/videos/01-alexalbert__-971953-2.mp4)
-
-[Video 2 file: assets/videos/01-alexalbert__-971953-2.mp4](assets/videos/01-alexalbert__-971953-2.mp4)
+https://github.com/user-attachments/assets/6ea807ed-3a91-452b-9924-87eaa5952ce2
 
 ### 2. @alexalbert__
 
 [Original post](https://x.com/alexalbert__/status/2135115179168072052) · [Prompt](prompts/alexalbert__-072052.md)
 
-[![Video preview](assets/videos/02-alexalbert__-072052.jpg)](assets/videos/02-alexalbert__-072052.mp4)
-
-[Video file: assets/videos/02-alexalbert__-072052.mp4](assets/videos/02-alexalbert__-072052.mp4)
+https://github.com/user-attachments/assets/7f118e6f-1a40-41a2-a39b-7725af626740
 
 ### 3. @aura_uniiiii
 
 [Original post](https://x.com/aura_uniiiii/status/2133194550382637326) · [Prompt](prompts/aura_uniiiii-637326.md)
 
-[![Video preview](assets/videos/03-aura_uniiiii-637326.jpg)](assets/videos/03-aura_uniiiii-637326.mp4)
-
-[Video file: assets/videos/03-aura_uniiiii-637326.mp4](assets/videos/03-aura_uniiiii-637326.mp4)
+https://github.com/user-attachments/assets/ac66395b-1632-4b50-8372-eb2495a4ac24
 
 ### 4. @athensxbt
 
 [Original post](https://x.com/athensxbt/status/2134325367271829713) · [Prompt](prompts/athensxbt-829713.md)
 
-[![Video preview](assets/videos/04-athensxbt-829713.jpg)](assets/videos/04-athensxbt-829713.mp4)
-
-[Video file: assets/videos/04-athensxbt-829713.mp4](assets/videos/04-athensxbt-829713.mp4)
+https://github.com/user-attachments/assets/4abb68bb-8d03-4158-89a4-150b620e4f27
 
 ### 5. @IryhaCodex
 
 [Original post](https://x.com/IryhaCodex/status/2134037209393320218) · [Prompt](prompts/iryhacodex-320218.md)
 
-[![Video preview](assets/videos/05-iryhacodex-320218.jpg)](assets/videos/05-iryhacodex-320218.mp4)
-
-[Video file: assets/videos/05-iryhacodex-320218.mp4](assets/videos/05-iryhacodex-320218.mp4)
+https://github.com/user-attachments/assets/92cfd326-d88b-4015-b35e-6d78069cc4c4
 
 ### 6. @studio_yebisu
 
 [Original post](https://x.com/studio_yebisu/status/2135173872207204415) · [Prompt](prompts/studio_yebisu-204415.md)
 
-[![Video preview](assets/videos/06-studio_yebisu-204415.jpg)](assets/videos/06-studio_yebisu-204415.mp4)
-
-[Video file: assets/videos/06-studio_yebisu-204415.mp4](assets/videos/06-studio_yebisu-204415.mp4)
+https://github.com/user-attachments/assets/c4443fb4-ab66-453c-b22b-c72f3b3df467
 
 ### 7. @evgenia_vibes
 
 [Original post](https://x.com/evgenia_vibes/status/2135107707115819052) · [Prompt](prompts/evgenia_vibes-819052.md)
 
-[![Video preview](assets/videos/07-evgenia_vibes-819052.jpg)](assets/videos/07-evgenia_vibes-819052.mp4)
-
-[Video file: assets/videos/07-evgenia_vibes-819052.mp4](assets/videos/07-evgenia_vibes-819052.mp4)
+https://github.com/user-attachments/assets/620e45a2-db23-460a-b2bd-3fce898b4ba2
 
 ### 8. @athensxbt
 
 [Original post](https://x.com/athensxbt/status/2133645075875819685) · [Prompt](prompts/athensxbt-819685.md)
 
-[![Video preview](assets/videos/08-athensxbt-819685.jpg)](assets/videos/08-athensxbt-819685.mp4)
-
-[Video file: assets/videos/08-athensxbt-819685.mp4](assets/videos/08-athensxbt-819685.mp4)
+https://github.com/user-attachments/assets/c6ea076f-6065-4afa-a15b-11f909c501b4
 
 ### 9. @athensxbt
 
 [Original post](https://x.com/athensxbt/status/2132913247372091699) · [Prompt](prompts/athensxbt-091699.md)
 
-[![Video preview](assets/videos/09-athensxbt-091699.jpg)](assets/videos/09-athensxbt-091699.mp4)
-
-[Video file: assets/videos/09-athensxbt-091699.mp4](assets/videos/09-athensxbt-091699.mp4)
+https://github.com/user-attachments/assets/f06525df-253a-486e-9e02-16ffe14cdc17
 
 ### 10. @tcballard
 
 [Original post](https://x.com/tcballard/status/2135112462630576395) · [Prompt](prompts/tcballard-576395.md)
 
-[![Video 1 preview](assets/videos/10-tcballard-576395.jpg)](assets/videos/10-tcballard-576395.mp4)
+https://github.com/user-attachments/assets/e0a9abb6-32ce-4ce1-ba3b-c73292a88232
 
-[Video 1 file: assets/videos/10-tcballard-576395.mp4](assets/videos/10-tcballard-576395.mp4)
+https://github.com/user-attachments/assets/ca7112bc-86f6-4f67-aba9-c839d1a54a92
 
-[![Video 2 preview](assets/videos/10-tcballard-576395-2.jpg)](assets/videos/10-tcballard-576395-2.mp4)
-
-[Video 2 file: assets/videos/10-tcballard-576395-2.mp4](assets/videos/10-tcballard-576395-2.mp4)
-
-[![Video 3 preview](assets/videos/10-tcballard-576395-3.jpg)](assets/videos/10-tcballard-576395-3.mp4)
-
-[Video 3 file: assets/videos/10-tcballard-576395-3.mp4](assets/videos/10-tcballard-576395-3.mp4)
+https://github.com/user-attachments/assets/38934f93-06db-4f3d-a9f3-e6c844127f2c
 
 ### 11. @eefecs
 
 [Original post](https://x.com/eefecs/status/2135112580427333670) · [Prompt](prompts/eefecs-333670.md)
 
-[![Video preview](assets/videos/11-eefecs-333670.jpg)](assets/videos/11-eefecs-333670.mp4)
-
-[Video file: assets/videos/11-eefecs-333670.mp4](assets/videos/11-eefecs-333670.mp4)
+https://github.com/user-attachments/assets/b1da0f35-156b-4eca-bdb2-a024b5863117
 
 ### 12. @zdz4vr
 
 [Original post](https://x.com/zdz4vr/status/2135175230503195072) · [Prompt](prompts/zdz4vr-195072.md)
 
-[![Video preview](assets/videos/12-zdz4vr-195072.jpg)](assets/videos/12-zdz4vr-195072.mp4)
-
-[Video file: assets/videos/12-zdz4vr-195072.mp4](assets/videos/12-zdz4vr-195072.mp4)
+https://github.com/user-attachments/assets/60bd86d3-5c84-48a5-b401-fc4e2c615d9b
 
 ### 13. @jun1228909
 
 [Original post](https://x.com/jun1228909/status/2135174255126126917) · [Prompt](prompts/jun1228909-126917.md)
 
-[![Video 1 preview](assets/videos/13-jun1228909-126917.jpg)](assets/videos/13-jun1228909-126917.mp4)
+https://github.com/user-attachments/assets/a9c47779-2f24-4984-a0b8-f6249820e44a
 
-[Video 1 file: assets/videos/13-jun1228909-126917.mp4](assets/videos/13-jun1228909-126917.mp4)
-
-[![Video 2 preview](assets/videos/13-jun1228909-126917-2.jpg)](assets/videos/13-jun1228909-126917-2.mp4)
-
-[Video 2 file: assets/videos/13-jun1228909-126917-2.mp4](assets/videos/13-jun1228909-126917-2.mp4)
+https://github.com/user-attachments/assets/06a8b254-2ccc-49c3-8eff-5f858528c0ed
 
 
 ## Cases with reverse-engineered prompts (反推 prompt)
@@ -168,9 +134,7 @@ Opus 5.6 is much better than Opus 5.5 at building simulations and visualizations
 
 提示词：[反推 prompt](prompts/claudeai-949001.md)
 
-[![claudeai-949001](assets/videos/02-claudeai-949001.jpg)](assets/videos/02-claudeai-949001.mp4)
-
-[Video file: assets/videos/02-claudeai-949001.mp4](assets/videos/02-claudeai-949001.mp4)
+https://github.com/user-attachments/assets/5b181e87-782e-4c1f-846b-c5f52407f96d
 
 ### 2. [@claudeai](https://x.com/claudeai/status/2135097195284324682)
 
@@ -178,9 +142,7 @@ Opus 5.6’s improvements in vision and spatial awareness also apply to computer
 
 提示词：[反推 prompt](prompts/claudeai-324682.md)
 
-[![claudeai-324682](assets/videos/04-claudeai-324682.jpg)](assets/videos/04-claudeai-324682.mp4)
-
-[Video file: assets/videos/04-claudeai-324682.mp4](assets/videos/04-claudeai-324682.mp4)
+https://github.com/user-attachments/assets/562dd9b0-de7e-455d-a0a8-62c8ed613f3a
 
 ### 3. [@claudeai](https://x.com/claudeai/status/2135145195868155910)
 
@@ -188,9 +150,7 @@ Some early experiments with Claude Opus 5.6 and Claude Sonnet 5.6: 26 letters te
 
 提示词：[反推 prompt](prompts/claudeai-155910.md)
 
-[![claudeai-155910](assets/videos/05-claudeai-155910.jpg)](assets/videos/05-claudeai-155910.mp4)
-
-[Video file: assets/videos/05-claudeai-155910.mp4](assets/videos/05-claudeai-155910.mp4)
+https://github.com/user-attachments/assets/de7c3c2d-cacd-479a-a6e6-215c04a79e43
 
 ### 4. [@theo](https://x.com/theo/status/2135100311656366451)
 
@@ -198,9 +158,7 @@ I made a thing (well, Opus 5.6 made a thing) https://t.co/bqkWRw4Psq
 
 提示词：[反推 prompt](prompts/theo-366451.md)
 
-[![theo-366451](assets/videos/06-theo-366451.jpg)](assets/videos/06-theo-366451.mp4)
-
-[Video file: assets/videos/06-theo-366451.mp4](assets/videos/06-theo-366451.mp4)
+https://github.com/user-attachments/assets/1587a370-9fdb-473f-a153-01005aa75998
 
 ### 5. [@ForwardEditor](https://x.com/ForwardEditor/status/2135105319038865833)
 
@@ -208,9 +166,7 @@ I had early access to Claude Opus 5.6 This ant sim absolutely mogged Astra 6.3 a
 
 提示词：[反推 prompt](prompts/forwardeditor-865833.md)
 
-[![forwardeditor-865833](assets/videos/07-forwardeditor-865833.jpg)](assets/videos/07-forwardeditor-865833.mp4)
-
-[Video file: assets/videos/07-forwardeditor-865833.mp4](assets/videos/07-forwardeditor-865833.mp4)
+https://github.com/user-attachments/assets/e8ffb818-4fce-4371-9b86-d91d042cda62
 
 ### 6. [@higgsfield_ai](https://x.com/higgsfield_ai/status/2135126951614689371)
 
@@ -218,13 +174,9 @@ Claude Opus 5.6 + Higgsfield MCP + Blender + Unreal Engine = AAA-level open-worl
 
 提示词：[反推 prompt](prompts/higgsfield_ai-689371.md)
 
-[![higgsfield_ai-689371](assets/videos/08-higgsfield_ai-689371-2.jpg)](assets/videos/08-higgsfield_ai-689371-2.mp4)
+https://github.com/user-attachments/assets/221a56e2-2c94-4e2f-9dbb-3cb597d5067c
 
-[Video file: assets/videos/08-higgsfield_ai-689371-2.mp4](assets/videos/08-higgsfield_ai-689371-2.mp4)
-
-[![higgsfield_ai-689371](assets/videos/08-higgsfield_ai-689371.jpg)](assets/videos/08-higgsfield_ai-689371.mp4)
-
-[Video file: assets/videos/08-higgsfield_ai-689371.mp4](assets/videos/08-higgsfield_ai-689371.mp4)
+https://github.com/user-attachments/assets/ea7eac00-260e-46dc-9479-895c8cc93280
 
 ### 7. [@ridark_eth](https://x.com/ridark_eth/status/2135116628467810666)
 
@@ -232,9 +184,7 @@ ok this gap is not normal ran Opus 5.6, Astra and Fable 5.2 on the same alpine p
 
 提示词：[反推 prompt](prompts/ridark_eth-810666.md)
 
-[![ridark_eth-810666](assets/videos/09-ridark_eth-810666.jpg)](assets/videos/09-ridark_eth-810666.mp4)
-
-[Video file: assets/videos/09-ridark_eth-810666.mp4](assets/videos/09-ridark_eth-810666.mp4)
+https://github.com/user-attachments/assets/5d6943bb-3e45-49a4-a1a1-abfadb133daf
 
 ### 8. [@RezAIT00](https://x.com/RezAIT00/status/2135098378572976608)
 
@@ -242,9 +192,7 @@ Opus 5.6 created this, THIS IS NOT A VIDEO. Opus 5.6 COOKED. Let's see ADA creat
 
 提示词：[反推 prompt](prompts/rezait00-976608.md)
 
-[![rezait00-976608](assets/videos/10-rezait00-976608.jpg)](assets/videos/10-rezait00-976608.mp4)
-
-[Video file: assets/videos/10-rezait00-976608.mp4](assets/videos/10-rezait00-976608.mp4)
+https://github.com/user-attachments/assets/b30047bc-752e-4129-97d0-046a34b50da7
 
 ### 9. [@MrTacticalX](https://x.com/MrTacticalX/status/2135123633106452937)
 
@@ -252,9 +200,7 @@ Opus 5.6 created this, THIS IS NOT A VIDEO. Opus 5.6 COOKED. Let's see ADA creat
 
 提示词：[反推 prompt](prompts/mrtacticalx-452937.md)
 
-[![mrtacticalx-452937](assets/videos/12-mrtacticalx-452937.jpg)](assets/videos/12-mrtacticalx-452937.mp4)
-
-[Video file: assets/videos/12-mrtacticalx-452937.mp4](assets/videos/12-mrtacticalx-452937.mp4)
+https://github.com/user-attachments/assets/7dc6ae6e-64ff-4b61-84e7-72a396291d17
 
 ### 10. [@PaoPaolord](https://x.com/PaoPaolord/status/2132715778981900441)
 
@@ -262,9 +208,7 @@ Opus 5.6 created this, THIS IS NOT A VIDEO. Opus 5.6 COOKED. Let's see ADA creat
 
 提示词：[反推 prompt](prompts/paopaolord-900441.md)
 
-[![paopaolord-900441](assets/videos/13-paopaolord-900441.jpg)](assets/videos/13-paopaolord-900441.mp4)
-
-[Video file: assets/videos/13-paopaolord-900441.mp4](assets/videos/13-paopaolord-900441.mp4)
+https://github.com/user-attachments/assets/df3d6dc5-9135-4b70-8db1-f60bbb600436
 
 ### 11. [@raredropstudio](https://x.com/raredropstudio/status/2133293562569576519)
 
@@ -272,9 +216,7 @@ New Claude OPUS 5.6 made me THIS. UNBELIEVABLE All this in ROBLOX STUDIO #ROBLOX
 
 提示词：[反推 prompt](prompts/raredropstudio-576519.md)
 
-[![raredropstudio-576519](assets/videos/15-raredropstudio-576519.jpg)](assets/videos/15-raredropstudio-576519.mp4)
-
-[Video file: assets/videos/15-raredropstudio-576519.mp4](assets/videos/15-raredropstudio-576519.mp4)
+https://github.com/user-attachments/assets/4b325556-ccd2-4d52-a171-bb4ac0427691
 
 ### 12. [@0xtobiet_](https://x.com/0xtobiet_/status/2132826749708734900)
 
@@ -282,9 +224,7 @@ this is why Anthropic hasn't released Opus 5.6 5 iteration, 18 mechanics with th
 
 提示词：[反推 prompt](prompts/0xtobiet_-734900.md)
 
-[![0xtobiet_-734900](assets/videos/16-0xtobiet_-734900.jpg)](assets/videos/16-0xtobiet_-734900.mp4)
-
-[Video file: assets/videos/16-0xtobiet_-734900.mp4](assets/videos/16-0xtobiet_-734900.mp4)
+https://github.com/user-attachments/assets/5c4ff8f0-8709-4b1a-843b-59b8be1dbe75
 
 ### 13. [@pr0mptcat](https://x.com/pr0mptcat/status/2133697537064534382)
 
@@ -292,9 +232,7 @@ What if even Opus 5.6 can't beat Astra 6.3? Astra 6.3 keeps pushing its limits. 
 
 提示词：[反推 prompt](prompts/pr0mptcat-534382.md)
 
-[![pr0mptcat-534382](assets/videos/17-pr0mptcat-534382.jpg)](assets/videos/17-pr0mptcat-534382.mp4)
-
-[Video file: assets/videos/17-pr0mptcat-534382.mp4](assets/videos/17-pr0mptcat-534382.mp4)
+https://github.com/user-attachments/assets/edc3b406-9894-45c0-becd-2b0c9608ca6c
 
 ### 14. [@RetroChainer](https://x.com/RetroChainer/status/2135108303512273152)
 
@@ -302,13 +240,9 @@ Opus 5.6 built a fire-breathing 3D dragon for $0.92 in under 6 minutes. Opus 5.5
 
 提示词：[反推 prompt](prompts/retrochainer-273152.md)
 
-[![retrochainer-273152](assets/videos/18-retrochainer-273152-2.jpg)](assets/videos/18-retrochainer-273152-2.mp4)
+https://github.com/user-attachments/assets/42c20664-6152-482e-b471-88804cc53948
 
-[Video file: assets/videos/18-retrochainer-273152-2.mp4](assets/videos/18-retrochainer-273152-2.mp4)
-
-[![retrochainer-273152](assets/videos/18-retrochainer-273152.jpg)](assets/videos/18-retrochainer-273152.mp4)
-
-[Video file: assets/videos/18-retrochainer-273152.mp4](assets/videos/18-retrochainer-273152.mp4)
+https://github.com/user-attachments/assets/cae0124a-498c-48c6-8172-3ed76b528d38
 
 ### 15. [@Bhavani_00007](https://x.com/Bhavani_00007/status/2135107862800236584)
 
@@ -316,9 +250,7 @@ No way, Opus 5.6 made this!! 🤯 Everything you are seeing is generated in code
 
 提示词：[反推 prompt](prompts/bhavani_00007-236584.md)
 
-[![bhavani_00007-236584](assets/videos/19-bhavani_00007-236584.jpg)](assets/videos/19-bhavani_00007-236584.mp4)
-
-[Video file: assets/videos/19-bhavani_00007-236584.mp4](assets/videos/19-bhavani_00007-236584.mp4)
+https://github.com/user-attachments/assets/8d66207c-9c5d-4342-8a82-999c4dcc6358
 
 ### 16. [@Dav338876](https://x.com/Dav338876/status/2133064931083956677)
 
@@ -326,9 +258,7 @@ No way, Opus 5.6 made this!! 🤯 Everything you are seeing is generated in code
 
 提示词：[反推 prompt](prompts/dav338876-956677.md)
 
-[![dav338876-956677](assets/videos/20-dav338876-956677.jpg)](assets/videos/20-dav338876-956677.mp4)
-
-[Video file: assets/videos/20-dav338876-956677.mp4](assets/videos/20-dav338876-956677.mp4)
+https://github.com/user-attachments/assets/e00bb77d-28de-48c3-96ba-86ba7375ba2b
 
 ### 17. [@EnvolDev](https://x.com/EnvolDev/status/2135148353919050235)
 
@@ -336,9 +266,7 @@ Opus 5.6 vs Sonnet 5.6 vs 𝗚𝗣𝗧-𝟲.𝟯 𝗔𝘀𝘁𝗿𝗮 vs Fable 5
 
 提示词：[反推 prompt](prompts/envoldev-050235.md)
 
-[![envoldev-050235](assets/videos/21-envoldev-050235.jpg)](assets/videos/21-envoldev-050235.mp4)
-
-[Video file: assets/videos/21-envoldev-050235.mp4](assets/videos/21-envoldev-050235.mp4)
+https://github.com/user-attachments/assets/04c250df-9866-4358-ae45-29906f172cdd
 
 ### 18. [@unvint](https://x.com/unvint/status/2134551031002599732)
 
@@ -346,13 +274,9 @@ I still don’t understand why people aren’t paying attention to this market. 
 
 提示词：[反推 prompt](prompts/unvint-599732.md)
 
-[![unvint-599732](assets/videos/22-unvint-599732-2.jpg)](assets/videos/22-unvint-599732-2.mp4)
+https://github.com/user-attachments/assets/fa95e90f-daf1-4fd0-9c4f-a92f8fa4a252
 
-[Video file: assets/videos/22-unvint-599732-2.mp4](assets/videos/22-unvint-599732-2.mp4)
-
-[![unvint-599732](assets/videos/22-unvint-599732.jpg)](assets/videos/22-unvint-599732.mp4)
-
-[Video file: assets/videos/22-unvint-599732.mp4](assets/videos/22-unvint-599732.mp4)
+https://github.com/user-attachments/assets/65ef520d-8e0b-443b-aa45-336695bd530f
 
 ### 19. [@0xtobiet_](https://x.com/0xtobiet_/status/2133219386773131635)
 
@@ -360,9 +284,7 @@ Opus 5.6 release will break the internet!! someone made this video on human evol
 
 提示词：[反推 prompt](prompts/0xtobiet_-131635.md)
 
-[![0xtobiet_-131635](assets/videos/23-0xtobiet_-131635.jpg)](assets/videos/23-0xtobiet_-131635.mp4)
-
-[Video file: assets/videos/23-0xtobiet_-131635.mp4](assets/videos/23-0xtobiet_-131635.mp4)
+https://github.com/user-attachments/assets/cb2fc2b0-2b31-4d7e-a439-30d1d93be414
 
 ### 20. [@adocomplete](https://x.com/adocomplete/status/2135120845806915703)
 
@@ -370,9 +292,7 @@ Opus 5.6 and Sonnet 5.6 are out today! To celebrate, here are 6 of my favorite t
 
 提示词：[反推 prompt](prompts/adocomplete-915703.md)
 
-[![adocomplete-915703](assets/videos/24-adocomplete-915703.jpg)](assets/videos/24-adocomplete-915703.mp4)
-
-[Video file: assets/videos/24-adocomplete-915703.mp4](assets/videos/24-adocomplete-915703.mp4)
+https://github.com/user-attachments/assets/2ad6f34c-8e09-40e3-af7c-3744b3f64b1d
 
 ### 21. [@AnikaCodes](https://x.com/AnikaCodes/status/2132829837102546975)
 
@@ -380,13 +300,9 @@ Same prompt, Sonnet 5.6 vs Opus 5.6. Looks like they finally fixed the horse's l
 
 提示词：[反推 prompt](prompts/anikacodes-546975.md)
 
-[![anikacodes-546975](assets/videos/25-anikacodes-546975-2.jpg)](assets/videos/25-anikacodes-546975-2.mp4)
+https://github.com/user-attachments/assets/39f8630e-84bc-45b9-9e1d-3342dfe35435
 
-[Video file: assets/videos/25-anikacodes-546975-2.mp4](assets/videos/25-anikacodes-546975-2.mp4)
-
-[![anikacodes-546975](assets/videos/25-anikacodes-546975.jpg)](assets/videos/25-anikacodes-546975.mp4)
-
-[Video file: assets/videos/25-anikacodes-546975.mp4](assets/videos/25-anikacodes-546975.mp4)
+https://github.com/user-attachments/assets/11eb62f6-5c10-461e-a00a-b74a6b9c1b69
 
 ### 22. [@TabetKevin](https://x.com/TabetKevin/status/2134008996096856266)
 
@@ -394,9 +310,7 @@ Les gars opus 5.6 arrive 🤯 👇🏽full 3d simulation s https://t.co/s0kqjvvW
 
 提示词：[反推 prompt](prompts/tabetkevin-856266.md)
 
-[![tabetkevin-856266](assets/videos/26-tabetkevin-856266.jpg)](assets/videos/26-tabetkevin-856266.mp4)
-
-[Video file: assets/videos/26-tabetkevin-856266.mp4](assets/videos/26-tabetkevin-856266.mp4)
+https://github.com/user-attachments/assets/b747b31e-09cb-4904-afe7-a48633f767ff
 
 ### 23. [@cfenghub](https://x.com/cfenghub/status/2134524698415219178)
 
@@ -404,9 +318,7 @@ Les gars opus 5.6 arrive 🤯 👇🏽full 3d simulation s https://t.co/s0kqjvvW
 
 提示词：[反推 prompt](prompts/cfenghub-219178.md)
 
-[![cfenghub-219178](assets/videos/27-cfenghub-219178.jpg)](assets/videos/27-cfenghub-219178.mp4)
-
-[Video file: assets/videos/27-cfenghub-219178.mp4](assets/videos/27-cfenghub-219178.mp4)
+https://github.com/user-attachments/assets/69faeb4b-48db-409c-9e94-4e4c9a998eb0
 
 ### 24. [@0xGatiti](https://x.com/0xGatiti/status/2132650096105832484)
 
@@ -414,13 +326,9 @@ Holy f*ck... Claude Opus 5.6 just built a full playable autumn rally stage in 35
 
 提示词：[反推 prompt](prompts/0xgatiti-832484.md)
 
-[![0xgatiti-832484](assets/videos/28-0xgatiti-832484-2.jpg)](assets/videos/28-0xgatiti-832484-2.mp4)
+https://github.com/user-attachments/assets/4c18f3e6-2d10-4195-858a-b0ae59fa24b1
 
-[Video file: assets/videos/28-0xgatiti-832484-2.mp4](assets/videos/28-0xgatiti-832484-2.mp4)
-
-[![0xgatiti-832484](assets/videos/28-0xgatiti-832484.jpg)](assets/videos/28-0xgatiti-832484.mp4)
-
-[Video file: assets/videos/28-0xgatiti-832484.mp4](assets/videos/28-0xgatiti-832484.mp4)
+https://github.com/user-attachments/assets/8cd77fbe-c222-4952-85ad-2b95865b8bca
 
 ### 25. [@pr0mptcat](https://x.com/pr0mptcat/status/2133941677148561797)
 
@@ -428,9 +336,7 @@ OpenAI bought all the RAM, but somehow I still have 4 sticks left. So I sent Ast
 
 提示词：[反推 prompt](prompts/pr0mptcat-561797.md)
 
-[![pr0mptcat-561797](assets/videos/29-pr0mptcat-561797.jpg)](assets/videos/29-pr0mptcat-561797.mp4)
-
-[Video file: assets/videos/29-pr0mptcat-561797.mp4](assets/videos/29-pr0mptcat-561797.mp4)
+https://github.com/user-attachments/assets/b3f226b0-cd03-4558-8334-df31b2728c5a
 
 ### 26. [@SolRishu](https://x.com/SolRishu/status/2135116486264107255)
 
@@ -438,17 +344,11 @@ claude opus 5.6 vs gpt-6.3 astra same prompt. one shot. zero retries. &gt; opus 
 
 提示词：[反推 prompt](prompts/solrishu-107255.md)
 
-[![solrishu-107255](assets/videos/31-solrishu-107255-2.jpg)](assets/videos/31-solrishu-107255-2.mp4)
+https://github.com/user-attachments/assets/6aada119-d05a-4396-96af-2a223c927505
 
-[Video file: assets/videos/31-solrishu-107255-2.mp4](assets/videos/31-solrishu-107255-2.mp4)
+https://github.com/user-attachments/assets/a1c76613-5ee9-4c5e-b709-5406660ee651
 
-[![solrishu-107255](assets/videos/31-solrishu-107255-3.jpg)](assets/videos/31-solrishu-107255-3.mp4)
-
-[Video file: assets/videos/31-solrishu-107255-3.mp4](assets/videos/31-solrishu-107255-3.mp4)
-
-[![solrishu-107255](assets/videos/31-solrishu-107255.jpg)](assets/videos/31-solrishu-107255.mp4)
-
-[Video file: assets/videos/31-solrishu-107255.mp4](assets/videos/31-solrishu-107255.mp4)
+https://github.com/user-attachments/assets/ff45a037-bd87-42d8-8229-b8715cd26d0b
 
 ### 27. [@adhirajranjann](https://x.com/adhirajranjann/status/2133185523510386812)
 
@@ -456,9 +356,7 @@ Okay, now I see why Anthropic hasn't dropped Opus 5.6 yet 😭 Someone built thi
 
 提示词：[反推 prompt](prompts/adhirajranjann-386812.md)
 
-[![adhirajranjann-386812](assets/videos/33-adhirajranjann-386812.jpg)](assets/videos/33-adhirajranjann-386812.mp4)
-
-[Video file: assets/videos/33-adhirajranjann-386812.mp4](assets/videos/33-adhirajranjann-386812.mp4)
+https://github.com/user-attachments/assets/1bd56d35-a6dc-4f04-aecd-22898ff7c859
 
 ### 28. [@Avenoxai](https://x.com/Avenoxai/status/2135175044351537641)
 
@@ -466,9 +364,7 @@ Gerçekten ThreeJS yerine C++ motoru ile renderlamak mantıklı mı diye yayınd
 
 提示词：[反推 prompt](prompts/avenoxai-537641.md)
 
-[![avenoxai-537641](assets/videos/34-avenoxai-537641.jpg)](assets/videos/34-avenoxai-537641.mp4)
-
-[Video file: assets/videos/34-avenoxai-537641.mp4](assets/videos/34-avenoxai-537641.mp4)
+https://github.com/user-attachments/assets/0c0ecec7-8473-4aaa-b165-c4b09c78fdc1
 
 ### 29. [@Akayashuuu](https://x.com/Akayashuuu/status/2134749856740585545)
 
@@ -476,13 +372,9 @@ claude opus 5.6 #AGI #SI #ClaudeCode https://t.co/Q6i7hERIH9 https://t.co/ivdB0h
 
 提示词：[反推 prompt](prompts/akayashuuu-585545.md)
 
-[![akayashuuu-585545](assets/videos/35-akayashuuu-585545-2.jpg)](assets/videos/35-akayashuuu-585545-2.mp4)
+https://github.com/user-attachments/assets/db310321-cf28-4b9b-ab8e-aa8490bc0484
 
-[Video file: assets/videos/35-akayashuuu-585545-2.mp4](assets/videos/35-akayashuuu-585545-2.mp4)
-
-[![akayashuuu-585545](assets/videos/35-akayashuuu-585545.jpg)](assets/videos/35-akayashuuu-585545.mp4)
-
-[Video file: assets/videos/35-akayashuuu-585545.mp4](assets/videos/35-akayashuuu-585545.mp4)
+https://github.com/user-attachments/assets/c0bc5159-8551-404c-8530-4f10c59d686f
 
 ### 30. [@xie_Dl](https://x.com/xie_Dl/status/2135112276080541893)
 
@@ -490,9 +382,7 @@ Anthropic发布新模型Claude Opus5.6和Sonnet 5.6 全球开发者正在掀起�
 
 提示词：[反推 prompt](prompts/xie_dl-541893.md)
 
-[![xie_dl-541893](assets/videos/36-xie_dl-541893.jpg)](assets/videos/36-xie_dl-541893.mp4)
-
-[Video file: assets/videos/36-xie_dl-541893.mp4](assets/videos/36-xie_dl-541893.mp4)
+https://github.com/user-attachments/assets/3a5eab54-814e-415d-836a-c7d6414b9541
 
 ### 31. [@0xRayber](https://x.com/0xRayber/status/2132889233132003695)
 
@@ -500,9 +390,7 @@ Claude Opus 5.6 just built an underwater London in 41 minutes and it looks like 
 
 提示词：[反推 prompt](prompts/0xrayber-003695.md)
 
-[![0xrayber-003695](assets/videos/37-0xrayber-003695.jpg)](assets/videos/37-0xrayber-003695.mp4)
-
-[Video file: assets/videos/37-0xrayber-003695.mp4](assets/videos/37-0xrayber-003695.mp4)
+https://github.com/user-attachments/assets/d89a4ca5-95c5-4712-a811-baa2d5f7fb11
 
 ### 32. [@KRISLOPERJAMES](https://x.com/KRISLOPERJAMES/status/2133777170590011433)
 
@@ -510,9 +398,7 @@ GPT-6.3 Astra vs Claude Opus 5.6 Better graphics, richer environments, half the 
 
 提示词：[反推 prompt](prompts/krisloperjames-011433.md)
 
-[![krisloperjames-011433](assets/videos/39-krisloperjames-011433.jpg)](assets/videos/39-krisloperjames-011433.mp4)
-
-[Video file: assets/videos/39-krisloperjames-011433.mp4](assets/videos/39-krisloperjames-011433.mp4)
+https://github.com/user-attachments/assets/a7c325b9-770f-4c91-94ba-30badf4e76a7
 
 ### 33. [@RowWhisper](https://x.com/RowWhisper/status/2132643401606574479)
 
@@ -520,9 +406,7 @@ Claude Opus 5.6 vs GPT-6.3 Astra Who’s your money on? 🍿 https://t.co/GmZ5x2
 
 提示词：[反推 prompt](prompts/rowwhisper-574479.md)
 
-[![rowwhisper-574479](assets/videos/41-rowwhisper-574479.jpg)](assets/videos/41-rowwhisper-574479.mp4)
-
-[Video file: assets/videos/41-rowwhisper-574479.mp4](assets/videos/41-rowwhisper-574479.mp4)
+https://github.com/user-attachments/assets/e3540643-9e73-4cd7-86ed-2055f9420131
 
 ### 34. [@heokonn](https://x.com/heokonn/status/2133200624263065885)
 
@@ -530,9 +414,7 @@ Claude Opus 5.6 vs GPT-6.3 Astra Who’s your money on? 🍿 https://t.co/GmZ5x2
 
 提示词：[反推 prompt](prompts/heokonn-065885.md)
 
-[![heokonn-065885](assets/videos/42-heokonn-065885.jpg)](assets/videos/42-heokonn-065885.mp4)
-
-[Video file: assets/videos/42-heokonn-065885.mp4](assets/videos/42-heokonn-065885.mp4)
+https://github.com/user-attachments/assets/f4b7312b-bfe4-4997-a3c1-d84684a221c0
 
 ### 35. [@x_xShin](https://x.com/x_xShin/status/2132900648060379455)
 
@@ -540,9 +422,7 @@ what the f*ck. claude opus 5.6 and gpt astra 6.3 got the same cat girl. only one
 
 提示词：[反推 prompt](prompts/x_xshin-379455.md)
 
-[![x_xshin-379455](assets/videos/43-x_xshin-379455.jpg)](assets/videos/43-x_xshin-379455.mp4)
-
-[Video file: assets/videos/43-x_xshin-379455.mp4](assets/videos/43-x_xshin-379455.mp4)
+https://github.com/user-attachments/assets/6505355f-5777-4c8e-978f-b3a0002ae2b4
 
 ### 36. [@Beaver_0x](https://x.com/Beaver_0x/status/2133651910208991327)
 
@@ -550,9 +430,7 @@ Claude Opus 5.6 absolutely destroyed Astra 6.2 in Blender Here's my take on a Bl
 
 提示词：[反推 prompt](prompts/beaver_0x-991327.md)
 
-[![beaver_0x-991327](assets/videos/44-beaver_0x-991327.jpg)](assets/videos/44-beaver_0x-991327.mp4)
-
-[Video file: assets/videos/44-beaver_0x-991327.mp4](assets/videos/44-beaver_0x-991327.mp4)
+https://github.com/user-attachments/assets/b3c57540-a492-40de-be8d-c6b68da28e42
 
 ### 37. [@Beaver_0x](https://x.com/Beaver_0x/status/2133580927607394752)
 
@@ -560,9 +438,7 @@ Claude Opus 5.6 vs Astra 6.2 in Blender: rebuild WALL-E from clay One reference.
 
 提示词：[反推 prompt](prompts/beaver_0x-394752.md)
 
-[![beaver_0x-394752](assets/videos/46-beaver_0x-394752.jpg)](assets/videos/46-beaver_0x-394752.mp4)
-
-[Video file: assets/videos/46-beaver_0x-394752.mp4](assets/videos/46-beaver_0x-394752.mp4)
+https://github.com/user-attachments/assets/0d6d53b5-182d-4773-8543-4a3367500855
 
 ### 38. [@menrva33](https://x.com/menrva33/status/2132777285648318682)
 
@@ -570,17 +446,11 @@ Billion-euro budget. Beginner-tutorial Blender animation. lol The first 3 second
 
 提示词：[反推 prompt](prompts/menrva33-318682.md)
 
-[![menrva33-318682](assets/videos/47-menrva33-318682-2.jpg)](assets/videos/47-menrva33-318682-2.mp4)
+https://github.com/user-attachments/assets/0507cef2-d03c-4535-9667-ed2e5ffc610e
 
-[Video file: assets/videos/47-menrva33-318682-2.mp4](assets/videos/47-menrva33-318682-2.mp4)
+https://github.com/user-attachments/assets/61e9d7b0-28b2-4eb4-996c-126c97b855a4
 
-[![menrva33-318682](assets/videos/47-menrva33-318682-3.jpg)](assets/videos/47-menrva33-318682-3.mp4)
-
-[Video file: assets/videos/47-menrva33-318682-3.mp4](assets/videos/47-menrva33-318682-3.mp4)
-
-[![menrva33-318682](assets/videos/47-menrva33-318682.jpg)](assets/videos/47-menrva33-318682.mp4)
-
-[Video file: assets/videos/47-menrva33-318682.mp4](assets/videos/47-menrva33-318682.mp4)
+https://github.com/user-attachments/assets/083e4423-0879-4bf6-8a40-b127d58ab221
 
 ### 39. [@XuanTech](https://x.com/XuanTech/status/2133757632137888099)
 
@@ -588,9 +458,7 @@ What if even Opus 5.6 can't beat Astra 6.3? Astra 6.3 keeps pushing its limits. 
 
 提示词：[反推 prompt](prompts/xuantech-888099.md)
 
-[![xuantech-888099](assets/videos/48-xuantech-888099.jpg)](assets/videos/48-xuantech-888099.mp4)
-
-[Video file: assets/videos/48-xuantech-888099.mp4](assets/videos/48-xuantech-888099.mp4)
+https://github.com/user-attachments/assets/8e55fe5c-fc83-43db-9514-f6c2b0fe67dc
 
 ### 40. [@BreezeOg1](https://x.com/BreezeOg1/status/2132815676897104210)
 
@@ -598,9 +466,7 @@ GPT-6.3 Astra is so cracked and ahead in 3D This Japanese Dojo scene was entirel
 
 提示词：[反推 prompt](prompts/breezeog1-104210.md)
 
-[![breezeog1-104210](assets/videos/49-breezeog1-104210.jpg)](assets/videos/49-breezeog1-104210.mp4)
-
-[Video file: assets/videos/49-breezeog1-104210.mp4](assets/videos/49-breezeog1-104210.mp4)
+https://github.com/user-attachments/assets/c6c9a0ab-4e8a-4036-b489-32d1c7976335
 
 ### 41. [@TheMysteryDrop](https://x.com/TheMysteryDrop/status/2132881150335172905)
 
@@ -608,9 +474,7 @@ Opus 5.6 making a land o' lakes infinite recursion physics simulation https://t.
 
 提示词：[反推 prompt](prompts/themysterydrop-172905.md)
 
-[![themysterydrop-172905](assets/videos/51-themysterydrop-172905.jpg)](assets/videos/51-themysterydrop-172905.mp4)
-
-[Video file: assets/videos/51-themysterydrop-172905.mp4](assets/videos/51-themysterydrop-172905.mp4)
+https://github.com/user-attachments/assets/24b8f5d0-ed3c-4f83-8d9f-415a8313a47c
 
 ### 42. [@Shorya_codes](https://x.com/Shorya_codes/status/2134214171244015941)
 
@@ -618,9 +482,7 @@ Opus 5.6 x Blender A robbery scene https://t.co/vu2RIzIs9s
 
 提示词：[反推 prompt](prompts/shorya_codes-015941.md)
 
-[![shorya_codes-015941](assets/videos/52-shorya_codes-015941.jpg)](assets/videos/52-shorya_codes-015941.mp4)
-
-[Video file: assets/videos/52-shorya_codes-015941.mp4](assets/videos/52-shorya_codes-015941.mp4)
+https://github.com/user-attachments/assets/408b1b83-a35c-4d7c-89e1-fc0a18897d79
 
 ### 43. [@0xjakke](https://x.com/0xjakke/status/2133985327886774549)
 
@@ -628,9 +490,7 @@ so basically Astra 6.3 low &gt; Opus 5.6 max in 3D same prompt, same 3 museum ph
 
 提示词：[反推 prompt](prompts/0xjakke-774549.md)
 
-[![0xjakke-774549](assets/videos/53-0xjakke-774549.jpg)](assets/videos/53-0xjakke-774549.mp4)
-
-[Video file: assets/videos/53-0xjakke-774549.mp4](assets/videos/53-0xjakke-774549.mp4)
+https://github.com/user-attachments/assets/16e21a1b-f93d-4d33-928d-b91230c8f5d1
 
 ### 44. [@Monetrix1](https://x.com/Monetrix1/status/2132856803239088410)
 
@@ -638,9 +498,7 @@ astra 6.3 vs opus 5.6, both hooked up to blender, recreated as an animation. sam
 
 提示词：[反推 prompt](prompts/monetrix1-088410.md)
 
-[![monetrix1-088410](assets/videos/54-monetrix1-088410.jpg)](assets/videos/54-monetrix1-088410.mp4)
-
-[Video file: assets/videos/54-monetrix1-088410.mp4](assets/videos/54-monetrix1-088410.mp4)
+https://github.com/user-attachments/assets/015cca0a-c622-483c-a16d-097f76a8ad70
 
 ### 45. [@manngamaromeru](https://x.com/manngamaromeru/status/2135107062527058360)
 
@@ -648,9 +506,7 @@ astra 6.3 vs opus 5.6, both hooked up to blender, recreated as an animation. sam
 
 提示词：[反推 prompt](prompts/manngamaromeru-058360.md)
 
-[![manngamaromeru-058360](assets/videos/55-manngamaromeru-058360.jpg)](assets/videos/55-manngamaromeru-058360.mp4)
-
-[Video file: assets/videos/55-manngamaromeru-058360.mp4](assets/videos/55-manngamaromeru-058360.mp4)
+https://github.com/user-attachments/assets/be5945ac-daf8-4efa-aa69-8c7b71773b8e
 
 ### 46. [@meent0](https://x.com/meent0/status/2134333440031903790)
 
@@ -658,13 +514,9 @@ gpt-6.3 astra vs opus 5.6. same prompt, one shot: build an interactive snow glob
 
 提示词：[反推 prompt](prompts/meent0-903790.md)
 
-[![meent0-903790](assets/videos/56-meent0-903790-2.jpg)](assets/videos/56-meent0-903790-2.mp4)
+https://github.com/user-attachments/assets/96beae0a-9ce2-4e93-bee0-d4de65790c27
 
-[Video file: assets/videos/56-meent0-903790-2.mp4](assets/videos/56-meent0-903790-2.mp4)
-
-[![meent0-903790](assets/videos/56-meent0-903790.jpg)](assets/videos/56-meent0-903790.mp4)
-
-[Video file: assets/videos/56-meent0-903790.mp4](assets/videos/56-meent0-903790.mp4)
+https://github.com/user-attachments/assets/93dcd646-0f42-4fa4-a06f-937ce3a8a1fc
 
 ### 47. [@jinhuaachen](https://x.com/jinhuaachen/status/2134440258079211754)
 
@@ -672,9 +524,7 @@ AI日报：Claude Opus 5.6将至！Anthropic给Claude上锁，谷歌Gemini Heliu
 
 提示词：[反推 prompt](prompts/jinhuaachen-211754.md)
 
-[![jinhuaachen-211754](assets/videos/57-jinhuaachen-211754.jpg)](assets/videos/57-jinhuaachen-211754.mp4)
-
-[Video file: assets/videos/57-jinhuaachen-211754.mp4](assets/videos/57-jinhuaachen-211754.mp4)
+https://github.com/user-attachments/assets/ea8017e1-77e9-4897-acf1-bdd6f3d3edca
 
 ### 48. [@amin_postik](https://x.com/amin_postik/status/2135153371799494815)
 
@@ -682,9 +532,7 @@ ok this gap is not normal ran Opus 5.6 and Opus 5.5 on the same tank prompt, one
 
 提示词：[反推 prompt](prompts/amin_postik-494815.md)
 
-[![amin_postik-494815](assets/videos/58-amin_postik-494815.jpg)](assets/videos/58-amin_postik-494815.mp4)
-
-[Video file: assets/videos/58-amin_postik-494815.mp4](assets/videos/58-amin_postik-494815.mp4)
+https://github.com/user-attachments/assets/bbf4366b-dcc2-4eee-bea6-f3f0463a6418
 
 ### 49. [@ianiketnagapure](https://x.com/ianiketnagapure/status/2133892887532429628)
 
@@ -692,9 +540,7 @@ OPUS 5.6 (routing) built this with one prompt in threejs no blender used. Absolu
 
 提示词：[反推 prompt](prompts/ianiketnagapure-429628.md)
 
-[![ianiketnagapure-429628](assets/videos/59-ianiketnagapure-429628.jpg)](assets/videos/59-ianiketnagapure-429628.mp4)
-
-[Video file: assets/videos/59-ianiketnagapure-429628.mp4](assets/videos/59-ianiketnagapure-429628.mp4)
+https://github.com/user-attachments/assets/1fa990da-d5ce-465f-9abb-ed3c79a3d785
 
 ### 50. [@ScarletKc](https://x.com/ScarletKc/status/2135175344487543136)
 
@@ -702,9 +548,7 @@ OPUS 5.6 (routing) built this with one prompt in threejs no blender used. Absolu
 
 提示词：[反推 prompt](prompts/scarletkc-543136.md)
 
-[![scarletkc-543136](assets/videos/60-scarletkc-543136.jpg)](assets/videos/60-scarletkc-543136.mp4)
-
-[Video file: assets/videos/60-scarletkc-543136.mp4](assets/videos/60-scarletkc-543136.mp4)
+https://github.com/user-attachments/assets/ac29cd30-e4ea-49f4-9b21-cda8cf2127bd
 
 ### 51. [@Henrylin0925](https://x.com/Henrylin0925/status/2133800010928288152)
 
@@ -712,9 +556,7 @@ Opus 5.6 灰测 全部场景由 three.js 制作 我已经完全看不出是代�
 
 提示词：[反推 prompt](prompts/henrylin0925-288152.md)
 
-[![henrylin0925-288152](assets/videos/61-henrylin0925-288152.jpg)](assets/videos/61-henrylin0925-288152.mp4)
-
-[Video file: assets/videos/61-henrylin0925-288152.mp4](assets/videos/61-henrylin0925-288152.mp4)
+https://github.com/user-attachments/assets/50a3b6a8-9dde-4f87-a548-92a9ccedb592
 
 ### 52. [@yurshevv](https://x.com/yurshevv/status/2135168004014940232)
 
@@ -722,9 +564,7 @@ Claude Opus 5.6 just beat Opus 5.5 at a 144-piece jigsaw puzzle. mouse only. no 
 
 提示词：[反推 prompt](prompts/yurshevv-940232.md)
 
-[![yurshevv-940232](assets/videos/62-yurshevv-940232.jpg)](assets/videos/62-yurshevv-940232.mp4)
-
-[Video file: assets/videos/62-yurshevv-940232.mp4](assets/videos/62-yurshevv-940232.mp4)
+https://github.com/user-attachments/assets/8393ba59-ec41-4264-a412-d47010937213
 
 ### 53. [@0x0SojalSec](https://x.com/0x0SojalSec/status/2135173850530996695)
 
@@ -732,9 +572,7 @@ This race scene generated by Opus 5.6 in Code. 😭 https://t.co/avwrAbE4vr
 
 提示词：[反推 prompt](prompts/0x0sojalsec-996695.md)
 
-[![0x0sojalsec-996695](assets/videos/63-0x0sojalsec-996695.jpg)](assets/videos/63-0x0sojalsec-996695.mp4)
-
-[Video file: assets/videos/63-0x0sojalsec-996695.mp4](assets/videos/63-0x0sojalsec-996695.mp4)
+https://github.com/user-attachments/assets/f7bf8186-d0e3-4a59-aa5d-daddbfad6f97
 
 ### 54. [@devtoolboxnews](https://x.com/devtoolboxnews/status/2135175604295082191)
 
@@ -742,9 +580,7 @@ GitHub made Claude Opus 5.6 and Claude Sonnet 5.6 generally available in GitHub 
 
 提示词：[反推 prompt](prompts/devtoolboxnews-082191.md)
 
-[![devtoolboxnews-082191](assets/videos/64-devtoolboxnews-082191.jpg)](assets/videos/64-devtoolboxnews-082191.mp4)
-
-[Video file: assets/videos/64-devtoolboxnews-082191.mp4](assets/videos/64-devtoolboxnews-082191.mp4)
+https://github.com/user-attachments/assets/eae06ffb-e94b-485d-9074-332783367fcf
 
 ### 55. [@0x_mohsin](https://x.com/0x_mohsin/status/2135102132454133924)
 
@@ -752,9 +588,7 @@ ANTHROPIC JUST DROPPED 2 NEW MODELS AND YOU NEED TO TRY THEM RN 😱 Claude Opus
 
 提示词：[反推 prompt](prompts/0x_mohsin-133924.md)
 
-[![0x_mohsin-133924](assets/videos/65-0x_mohsin-133924.jpg)](assets/videos/65-0x_mohsin-133924.mp4)
-
-[Video file: assets/videos/65-0x_mohsin-133924.mp4](assets/videos/65-0x_mohsin-133924.mp4)
+https://github.com/user-attachments/assets/bc194c7b-966a-4826-82c6-c73ab1c3606e
 
 ### 56. [@gmi_cloud](https://x.com/gmi_cloud/status/2135174405257076875)
 
@@ -762,13 +596,9 @@ We rebuilt Sakura Crossing with Opus 5.6 and GPT-6.3 Astra In 3 months, models c
 
 提示词：[反推 prompt](prompts/gmi_cloud-076875.md)
 
-[![gmi_cloud-076875](assets/videos/66-gmi_cloud-076875-2.jpg)](assets/videos/66-gmi_cloud-076875-2.mp4)
+https://github.com/user-attachments/assets/19bd20b1-a926-405a-86f1-82bed6f66ad2
 
-[Video file: assets/videos/66-gmi_cloud-076875-2.mp4](assets/videos/66-gmi_cloud-076875-2.mp4)
-
-[![gmi_cloud-076875](assets/videos/66-gmi_cloud-076875.jpg)](assets/videos/66-gmi_cloud-076875.mp4)
-
-[Video file: assets/videos/66-gmi_cloud-076875.mp4](assets/videos/66-gmi_cloud-076875.mp4)
+https://github.com/user-attachments/assets/3178d826-5443-439b-880e-5497b48c6a7b
 
 ### 57. [@Tim_nlfr](https://x.com/Tim_nlfr/status/2133448505276395753)
 
@@ -776,9 +606,7 @@ GPT 6.3 Astra just made a full Claude Opus 5.6 release intro 🤯 21 min 43 sec.
 
 提示词：[反推 prompt](prompts/tim_nlfr-395753.md)
 
-[![tim_nlfr-395753](assets/videos/67-tim_nlfr-395753.jpg)](assets/videos/67-tim_nlfr-395753.mp4)
-
-[Video file: assets/videos/67-tim_nlfr-395753.mp4](assets/videos/67-tim_nlfr-395753.mp4)
+https://github.com/user-attachments/assets/549b8c4f-4be1-48dc-a4a7-1b379e698fd1
 
 ### 58. [@jumperz](https://x.com/jumperz/status/2135175478512152856)
 
@@ -786,13 +614,9 @@ opus 5.6 high since it can't generate pictures, it went full 3d instead.. honest
 
 提示词：[反推 prompt](prompts/jumperz-152856.md)
 
-[![jumperz-152856](assets/videos/68-jumperz-152856-2.jpg)](assets/videos/68-jumperz-152856-2.mp4)
+https://github.com/user-attachments/assets/2341aefe-0900-4373-9a52-9ac434cb9d43
 
-[Video file: assets/videos/68-jumperz-152856-2.mp4](assets/videos/68-jumperz-152856-2.mp4)
-
-[![jumperz-152856](assets/videos/68-jumperz-152856.jpg)](assets/videos/68-jumperz-152856.mp4)
-
-[Video file: assets/videos/68-jumperz-152856.mp4](assets/videos/68-jumperz-152856.mp4)
+https://github.com/user-attachments/assets/af193dea-a594-4070-92b1-8309417a21db
 
 ### 59. [@Decoded08](https://x.com/Decoded08/status/2135175570363486651)
 
@@ -800,9 +624,7 @@ Opus 5.6 vs GPT 6.3 Same prompt. Same difficulty. Medium reasoning only. The dif
 
 提示词：[反推 prompt](prompts/decoded08-486651.md)
 
-[![decoded08-486651](assets/videos/69-decoded08-486651.jpg)](assets/videos/69-decoded08-486651.mp4)
-
-[Video file: assets/videos/69-decoded08-486651.mp4](assets/videos/69-decoded08-486651.mp4)
+https://github.com/user-attachments/assets/79ff7ff1-b0c5-4cbe-9a3e-38b5d692fa34
 
 ### 60. [@ndemoss28](https://x.com/ndemoss28/status/2132655245171757057)
 
@@ -810,9 +632,7 @@ Opus 5.6 launch vid generated with Astra 6.3 https://t.co/H8TxXogJQi
 
 提示词：[反推 prompt](prompts/ndemoss28-757057.md)
 
-[![ndemoss28-757057](assets/videos/70-ndemoss28-757057.jpg)](assets/videos/70-ndemoss28-757057.mp4)
-
-[Video file: assets/videos/70-ndemoss28-757057.mp4](assets/videos/70-ndemoss28-757057.mp4)
+https://github.com/user-attachments/assets/3a5b667b-9c8c-4bb1-8c67-b056ad2bd763
 
 ### 61. [@Phavorable](https://x.com/Phavorable/status/2133409031259926828)
 
@@ -820,9 +640,7 @@ Opus 5.6 lights a scene like it went to art school GPT-6.2 Astra vs Opus 5.6, sa
 
 提示词：[反推 prompt](prompts/phavorable-926828.md)
 
-[![phavorable-926828](assets/videos/71-phavorable-926828.jpg)](assets/videos/71-phavorable-926828.mp4)
-
-[Video file: assets/videos/71-phavorable-926828.mp4](assets/videos/71-phavorable-926828.mp4)
+https://github.com/user-attachments/assets/c64ac7b2-178d-4d30-b261-06157f2e8bf9
 
 ### 62. [@gaoyy9](https://x.com/gaoyy9/status/2135174296112898288)
 
@@ -830,9 +648,7 @@ Opus 5.6 lights a scene like it went to art school GPT-6.2 Astra vs Opus 5.6, sa
 
 提示词：[反推 prompt](prompts/gaoyy9-898288.md)
 
-[![gaoyy9-898288](assets/videos/72-gaoyy9-898288.jpg)](assets/videos/72-gaoyy9-898288.mp4)
-
-[Video file: assets/videos/72-gaoyy9-898288.mp4](assets/videos/72-gaoyy9-898288.mp4)
+https://github.com/user-attachments/assets/86caf021-9f5d-48e3-a3b6-372bd6eae8af
 
 ### 63. [@solyatic](https://x.com/solyatic/status/2135173736898699738)
 
@@ -840,9 +656,7 @@ claude opus5.6 is genuinely INSANE!! built an entire AAA level game in one SINGL
 
 提示词：[反推 prompt](prompts/solyatic-699738.md)
 
-[![solyatic-699738](assets/videos/73-solyatic-699738.jpg)](assets/videos/73-solyatic-699738.mp4)
-
-[Video file: assets/videos/73-solyatic-699738.mp4](assets/videos/73-solyatic-699738.mp4)
+https://github.com/user-attachments/assets/3d57c146-33f5-4b24-a327-5d8976e8807a
 
 ### 64. [@Nixtrodamis](https://x.com/Nixtrodamis/status/2135117442544267351)
 
@@ -850,9 +664,7 @@ Holy smokes!!! Opus 5.6 is definitely an upgrade from 5.5! Opus 5.5 made other m
 
 提示词：[反推 prompt](prompts/nixtrodamis-267351.md)
 
-[![nixtrodamis-267351](assets/videos/74-nixtrodamis-267351.jpg)](assets/videos/74-nixtrodamis-267351.mp4)
-
-[Video file: assets/videos/74-nixtrodamis-267351.mp4](assets/videos/74-nixtrodamis-267351.mp4)
+https://github.com/user-attachments/assets/f605d889-6095-483e-8c94-f16931ca7560
 
 ### 65. [@qingzhoucloud](https://x.com/qingzhoucloud/status/2134445531820879951)
 
@@ -860,9 +672,7 @@ Holy smokes!!! Opus 5.6 is definitely an upgrade from 5.5! Opus 5.5 made other m
 
 提示词：[反推 prompt](prompts/qingzhoucloud-879951.md)
 
-[![qingzhoucloud-879951](assets/videos/75-qingzhoucloud-879951.jpg)](assets/videos/75-qingzhoucloud-879951.mp4)
-
-[Video file: assets/videos/75-qingzhoucloud-879951.mp4](assets/videos/75-qingzhoucloud-879951.mp4)
+https://github.com/user-attachments/assets/9fe7920f-1d0a-4432-a2ff-90d41fc1946e
 
 ### 66. [@robertiuoras](https://x.com/robertiuoras/status/2135130686717931644)
 
@@ -870,9 +680,7 @@ Tested Claude Opus 5.6 on the viral 3D volleyball sim. Inspired by @leonvz's vir
 
 提示词：[反推 prompt](prompts/robertiuoras-931644.md)
 
-[![robertiuoras-931644](assets/videos/76-robertiuoras-931644.jpg)](assets/videos/76-robertiuoras-931644.mp4)
-
-[Video file: assets/videos/76-robertiuoras-931644.mp4](assets/videos/76-robertiuoras-931644.mp4)
+https://github.com/user-attachments/assets/e43b4409-0d02-41f3-9b4f-8ccaee3aff8b
 
 ### 67. [@0xthugger444](https://x.com/0xthugger444/status/2135174054801703079)
 
@@ -880,9 +688,7 @@ $70 and 5 hours vs $9 and 16 minutes. ran Opus 5.6, GPT-6.3 Astra and Fable 5.2 
 
 提示词：[反推 prompt](prompts/0xthugger444-703079.md)
 
-[![0xthugger444-703079](assets/videos/77-0xthugger444-703079.jpg)](assets/videos/77-0xthugger444-703079.mp4)
-
-[Video file: assets/videos/77-0xthugger444-703079.mp4](assets/videos/77-0xthugger444-703079.mp4)
+https://github.com/user-attachments/assets/9ab8d5db-29a3-4b9b-8ff0-78a3004b45d7
 
 ### 68. [@Wangxiaoyulrwf](https://x.com/Wangxiaoyulrwf/status/2135174732492177450)
 
@@ -890,9 +696,7 @@ $70 and 5 hours vs $9 and 16 minutes. ran Opus 5.6, GPT-6.3 Astra and Fable 5.2 
 
 提示词：[反推 prompt](prompts/wangxiaoyulrwf-177450.md)
 
-[![wangxiaoyulrwf-177450](assets/videos/78-wangxiaoyulrwf-177450.jpg)](assets/videos/78-wangxiaoyulrwf-177450.mp4)
-
-[Video file: assets/videos/78-wangxiaoyulrwf-177450.mp4](assets/videos/78-wangxiaoyulrwf-177450.mp4)
+https://github.com/user-attachments/assets/6ebf4530-c1a2-4837-899a-1c3d18c8256f
 
 ### 69. [@That1AiGuy](https://x.com/That1AiGuy/status/2135173943816327547)
 
@@ -900,9 +704,7 @@ Got some heat cooking up with Opus 5.6 Decided to throw a light prompt at it fir
 
 提示词：[反推 prompt](prompts/that1aiguy-327547.md)
 
-[![that1aiguy-327547](assets/videos/79-that1aiguy-327547.jpg)](assets/videos/79-that1aiguy-327547.mp4)
-
-[Video file: assets/videos/79-that1aiguy-327547.mp4](assets/videos/79-that1aiguy-327547.mp4)
+https://github.com/user-attachments/assets/38a2faf3-6c1a-4e2a-b265-894ddc4ef3cf
 
 ### 70. [@stichtechnology](https://x.com/stichtechnology/status/2133541753815027796)
 
@@ -910,9 +712,7 @@ Same SpongeBob. Same Blender. Two very different sponges 🧽 Top: labeled "Opus
 
 提示词：[反推 prompt](prompts/stichtechnology-027796.md)
 
-[![stichtechnology-027796](assets/videos/81-stichtechnology-027796.jpg)](assets/videos/81-stichtechnology-027796.mp4)
-
-[Video file: assets/videos/81-stichtechnology-027796.mp4](assets/videos/81-stichtechnology-027796.mp4)
+https://github.com/user-attachments/assets/2f60b8bf-8197-4323-9167-4e7f6690a006
 
 ### 71. [@DegenOfWar](https://x.com/DegenOfWar/status/2135138928542015969)
 
@@ -920,9 +720,7 @@ I Gave the new opus 5.6 only 1 single prompt to test its one shot capabilities, 
 
 提示词：[反推 prompt](prompts/degenofwar-015969.md)
 
-[![degenofwar-015969](assets/videos/82-degenofwar-015969.jpg)](assets/videos/82-degenofwar-015969.mp4)
-
-[Video file: assets/videos/82-degenofwar-015969.mp4](assets/videos/82-degenofwar-015969.mp4)
+https://github.com/user-attachments/assets/d7dbb7a2-be60-4e2e-a692-8fedfe2f8ef7
 
 ### 72. [@MacroMatrix1](https://x.com/MacroMatrix1/status/2135177442700804461)
 
@@ -930,9 +728,7 @@ Anthropic just released Claude Opus 5.6 model and it is insane. https://t.co/6tU
 
 提示词：[反推 prompt](prompts/macromatrix1-804461.md)
 
-[![macromatrix1-804461](assets/videos/84-macromatrix1-804461.jpg)](assets/videos/84-macromatrix1-804461.mp4)
-
-[Video file: assets/videos/84-macromatrix1-804461.mp4](assets/videos/84-macromatrix1-804461.mp4)
+https://github.com/user-attachments/assets/b6d1547a-545d-4ffc-bcaf-6473900095f0
 
 ### 73. [@minheo93698092](https://x.com/minheo93698092/status/2135176605534450116)
 
@@ -940,9 +736,7 @@ Anthropic just released Claude Opus 5.6 model and it is insane. https://t.co/6tU
 
 提示词：[反推 prompt](prompts/minheo93698092-450116.md)
 
-[![minheo93698092-450116](assets/videos/85-minheo93698092-450116.jpg)](assets/videos/85-minheo93698092-450116.mp4)
-
-[Video file: assets/videos/85-minheo93698092-450116.mp4](assets/videos/85-minheo93698092-450116.mp4)
+https://github.com/user-attachments/assets/b3b79a4e-5a96-432c-be3b-c4ef452eb5e7
 
 ### 74. [@my189](https://x.com/my189/status/2135174907202089001)
 
@@ -950,9 +744,7 @@ Claude 5.6 刚发完，我看了眼数据直接人麻了。 Anthropic 这次不�
 
 提示词：[反推 prompt](prompts/my189-089001.md)
 
-[![my189-089001](assets/videos/86-my189-089001.jpg)](assets/videos/86-my189-089001.mp4)
-
-[Video file: assets/videos/86-my189-089001.mp4](assets/videos/86-my189-089001.mp4)
+https://github.com/user-attachments/assets/e3796c0b-32ed-465e-9580-faedc4777f16
 
 ### 75. [@ruutaq](https://x.com/ruutaq/status/2135176924838477846)
 
@@ -960,9 +752,7 @@ Opus5.6 一回ポン出しでテスト、作ったモデルで、blenderで動�
 
 提示词：[反推 prompt](prompts/ruutaq-477846.md)
 
-[![ruutaq-477846](assets/videos/87-ruutaq-477846.jpg)](assets/videos/87-ruutaq-477846.mp4)
-
-[Video file: assets/videos/87-ruutaq-477846.mp4](assets/videos/87-ruutaq-477846.mp4)
+https://github.com/user-attachments/assets/240fca7f-14da-48e3-b9c3-f84796f6cf89
 
 ### 76. [@Nexuessy](https://x.com/Nexuessy/status/2135175117873594591)
 
@@ -970,9 +760,7 @@ Opus5.6 一回ポン出しでテスト、作ったモデルで、blenderで動�
 
 提示词：[反推 prompt](prompts/nexuessy-594591.md)
 
-[![nexuessy-594591](assets/videos/88-nexuessy-594591.jpg)](assets/videos/88-nexuessy-594591.mp4)
-
-[Video file: assets/videos/88-nexuessy-594591.mp4](assets/videos/88-nexuessy-594591.mp4)
+https://github.com/user-attachments/assets/967ac4af-9349-4dda-9ea3-ad8bac0a397a
 
 ### 77. [@photonstorm](https://x.com/photonstorm/status/2135175339370254455)
 
@@ -980,9 +768,7 @@ Gave Opus 5.6 my Pong test. One prompt, zero creative direction, 25mins to build
 
 提示词：[反推 prompt](prompts/photonstorm-254455.md)
 
-[![photonstorm-254455](assets/videos/89-photonstorm-254455.jpg)](assets/videos/89-photonstorm-254455.mp4)
-
-[Video file: assets/videos/89-photonstorm-254455.mp4](assets/videos/89-photonstorm-254455.mp4)
+https://github.com/user-attachments/assets/5ce1411b-7c5f-44f0-9853-4e2a0f878ebf
 
 ### 78. [@matthewabides](https://x.com/matthewabides/status/2135179211610390818)
 
@@ -998,9 +784,7 @@ opus 5.6 completely mogs this and you don't have to fill out a form to use it go
 
 提示词：[反推 prompt](prompts/manuco22-635276.md)
 
-[![manuco22-635276](assets/videos/92-manuco22-635276.jpg)](assets/videos/92-manuco22-635276.mp4)
-
-[Video file: assets/videos/92-manuco22-635276.mp4](assets/videos/92-manuco22-635276.mp4)
+https://github.com/user-attachments/assets/901f8216-a334-4566-b1a9-e53c6a5673d9
 
 ### 80. [@morbianai](https://x.com/morbianai/status/2135176901564170737)
 
@@ -1008,9 +792,7 @@ New Claude Opus 5.6 vs Tom Holland &amp; Zendaya Imagine asking AI what was goin
 
 提示词：[反推 prompt](prompts/morbianai-170737.md)
 
-[![morbianai-170737](assets/videos/93-morbianai-170737.jpg)](assets/videos/93-morbianai-170737.mp4)
-
-[Video file: assets/videos/93-morbianai-170737.mp4](assets/videos/93-morbianai-170737.mp4)
+https://github.com/user-attachments/assets/e378293f-a6ef-4160-8657-d40224c2a372
 
 ### 81. [@lycpush](https://x.com/lycpush/status/2135175817311453418)
 
@@ -1018,9 +800,7 @@ opus5.6 一句话生成的鹈鹕测试 史诗级加强 所以我们还要不要�
 
 提示词：[反推 prompt](prompts/lycpush-453418.md)
 
-[![lycpush-453418](assets/videos/94-lycpush-453418.jpg)](assets/videos/94-lycpush-453418.mp4)
-
-[Video file: assets/videos/94-lycpush-453418.mp4](assets/videos/94-lycpush-453418.mp4)
+https://github.com/user-attachments/assets/7aec1cc6-640b-4e36-b6e9-5d969db5b626
 
 ### 82. [@imalankai](https://x.com/imalankai/status/2132793582721601942)
 
@@ -1028,13 +808,9 @@ opus5.6 一句话生成的鹈鹕测试 史诗级加强 所以我们还要不要�
 
 提示词：[反推 prompt](prompts/imalankai-601942.md)
 
-[![imalankai-601942](assets/videos/95-imalankai-601942-2.jpg)](assets/videos/95-imalankai-601942-2.mp4)
+https://github.com/user-attachments/assets/42b48609-5c6a-437e-9416-5ca64566316c
 
-[Video file: assets/videos/95-imalankai-601942-2.mp4](assets/videos/95-imalankai-601942-2.mp4)
-
-[![imalankai-601942](assets/videos/95-imalankai-601942.jpg)](assets/videos/95-imalankai-601942.mp4)
-
-[Video file: assets/videos/95-imalankai-601942.mp4](assets/videos/95-imalankai-601942.mp4)
+https://github.com/user-attachments/assets/3dde3590-2981-48f3-8ae7-67635e0085cc
 
 ### 83. [@wonggangberich](https://x.com/wonggangberich/status/2135176367121842451)
 
@@ -1042,9 +818,7 @@ opus5.6 一句话生成的鹈鹕测试 史诗级加强 所以我们还要不要�
 
 提示词：[反推 prompt](prompts/wonggangberich-842451.md)
 
-[![wonggangberich-842451](assets/videos/96-wonggangberich-842451.jpg)](assets/videos/96-wonggangberich-842451.mp4)
-
-[Video file: assets/videos/96-wonggangberich-842451.mp4](assets/videos/96-wonggangberich-842451.mp4)
+https://github.com/user-attachments/assets/77537f59-b364-413f-9609-81f88f457bea
 
 ### 84. [@ZazaGDev](https://x.com/ZazaGDev/status/2135176275681542353)
 
@@ -1052,9 +826,7 @@ Claude Opus 5.6 VS Gemini 4 Neon Not even a competition at this point Opus 5.6, 
 
 提示词：[反推 prompt](prompts/zazagdev-542353.md)
 
-[![zazagdev-542353](assets/videos/97-zazagdev-542353.jpg)](assets/videos/97-zazagdev-542353.mp4)
-
-[Video file: assets/videos/97-zazagdev-542353.mp4](assets/videos/97-zazagdev-542353.mp4)
+https://github.com/user-attachments/assets/0a450bcb-29e7-4367-8b31-90722e4aec11
 
 ### 85. [@futatabi_rojode](https://x.com/futatabi_rojode/status/2135174945986740732)
 
@@ -1062,13 +834,9 @@ Claude Opus 5.6 VS Gemini 4 Neon Not even a competition at this point Opus 5.6, 
 
 提示词：[反推 prompt](prompts/futatabi_rojode-740732.md)
 
-[![futatabi_rojode-740732](assets/videos/98-futatabi_rojode-740732-2.jpg)](assets/videos/98-futatabi_rojode-740732-2.mp4)
+https://github.com/user-attachments/assets/1e76c62a-a042-4a78-be1a-7afadf44d7c5
 
-[Video file: assets/videos/98-futatabi_rojode-740732-2.mp4](assets/videos/98-futatabi_rojode-740732-2.mp4)
-
-[![futatabi_rojode-740732](assets/videos/98-futatabi_rojode-740732.jpg)](assets/videos/98-futatabi_rojode-740732.mp4)
-
-[Video file: assets/videos/98-futatabi_rojode-740732.mp4](assets/videos/98-futatabi_rojode-740732.mp4)
+https://github.com/user-attachments/assets/982973d7-85df-47e1-bc4d-d6b72944917d
 
 ### 86. [@Trorram](https://x.com/Trorram/status/2135155568536867047)
 
@@ -1076,9 +844,7 @@ A Anthropic anunciou hoje (21/12/2026) o Claude Opus 5.6 e o Claude Sonnet 5.6, 
 
 提示词：[反推 prompt](prompts/trorram-867047.md)
 
-[![trorram-867047](assets/videos/99-trorram-867047.jpg)](assets/videos/99-trorram-867047.mp4)
-
-[Video file: assets/videos/99-trorram-867047.mp4](assets/videos/99-trorram-867047.mp4)
+https://github.com/user-attachments/assets/5dd5bd84-3375-4b9d-b94c-2c3b3a706917
 
 ### 87. [@Creator_Toolbox](https://x.com/Creator_Toolbox/status/2135177617888436547)
 
@@ -1086,9 +852,7 @@ GitHub Copilot now supports Claude Opus 5.6 and Claude Sonnet 5.6 for everyone. 
 
 提示词：[反推 prompt](prompts/creator_toolbox-436547.md)
 
-[![creator_toolbox-436547](assets/videos/100-creator_toolbox-436547.jpg)](assets/videos/100-creator_toolbox-436547.mp4)
-
-[Video file: assets/videos/100-creator_toolbox-436547.mp4](assets/videos/100-creator_toolbox-436547.mp4)
+https://github.com/user-attachments/assets/3bc34b16-a856-46ef-b428-b0d12b6d7530
 
 
 ## How prompts are handled

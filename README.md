@@ -50,3 +50,29 @@ Open a PR with:
 ## License
 
 MIT. Original videos and prompts remain with their creators.
+
+## Embed test
+
+A video tag:
+
+<video src="assets/videos/03-aura_uniiiii-637326.mp4" controls></video>
+
+B blob url alone:
+
+https://github.com/KinGao294/awesome-opus5-6-videos/blob/video-embed-test/assets/videos/03-aura_uniiiii-637326.mp4
+
+C raw url alone:
+
+https://github.com/KinGao294/awesome-opus5-6-videos/raw/video-embed-test/assets/videos/03-aura_uniiiii-637326.mp4
+
+D relative path alone:
+
+assets/videos/03-aura_uniiiii-637326.mp4
+
+E image syntax:
+
+![video](assets/videos/03-aura_uniiiii-637326.mp4)
+
+F relative blob link alone:
+
+[assets/videos/03-aura_uniiiii-637326.mp4](assets/videos/03-aura_uniiiii-637326.mp4)

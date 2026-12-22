@@ -392,7 +392,7 @@ https://github.com/user-attachments/assets/f1470cc9-6d53-4b9c-9732-587819ae0d0e
 
 发挥你的全部能力，制作一个介绍Opus5.6的视频，尽情展示，大家觉得效果如何 https://t.co/9oE1s81bKd
 
-[125-pluvio9yte-806656.mp4](assets/videos/125-pluvio9yte-806656.mp4)
+https://github.com/user-attachments/assets/636e5032-f102-4fe5-b762-e4167373b68b
 
 ### 126. @studio_yebisu
 
@@ -400,7 +400,7 @@ https://github.com/user-attachments/assets/f1470cc9-6d53-4b9c-9732-587819ae0d0e
 
 Kimi K3.2 Flash、Wokerにめっちゃいいわ！ 安すぎて「40体並べて殴る」使い方が成立してしまった。 この60秒ワンカットのThree.js映像（画像・3Dモデル・実写素材ゼロ / 約455万ポリゴン）、制作時間は約1時間24分。 役割と費用（API定価換算）はこんな感じです。 ・監督：Opus 5.6（1体）＝ 6,539円 ・職人：Kim
 
-[126-studio_yebisu-126133.mp4](assets/videos/126-studio_yebisu-126133.mp4)
+https://github.com/user-attachments/assets/c758ddec-a710-444d-946b-ca17efc953f2
 
 ### 127. @banteg
 
@@ -408,7 +408,7 @@ Kimi K3.2 Flash、Wokerにめっちゃいいわ！ 安すぎて「40体並べて
 
 claude opus 5.6 takes the crown on sokoban eval all 66 rooms in 59:07, first keys-only finish under an hour. second place took 2:49:49 98 replies, 44 rooms solved in a single one, 
 
-[127-banteg-800722.mp4](assets/videos/127-banteg-800722.mp4)
+https://github.com/user-attachments/assets/26ee2617-2c77-4994-81c1-3c856e44ce6c
 
 ### 128. @clairevo
 
@@ -416,7 +416,7 @@ claude opus 5.6 takes the crown on sokoban eval all 66 rooms in 59:07, first key
 
 a 🧵 of hype videos for all the BS I built with Opus 5.6, starting with World of Wrapcraft: a MMORPG where UPS drivers, a tired mom, and a kid named Kevin take on Krampus https://t.
 
-[128-clairevo-988600.mp4](assets/videos/128-clairevo-988600.mp4)
+https://github.com/user-attachments/assets/263bbd6d-4c18-412e-8399-e87c9381fc14
 
 ### 129. @trevortombe
 
@@ -424,7 +424,7 @@ a 🧵 of hype videos for all the BS I built with Opus 5.6, starting with World 
 
 AI for teaching is getting better and better. Super impressed with Opus 5.6. I teach indifference curves as contours on "Mount Happiness". But hard to draw (for me)! Some prompting
 
-[129-trevortombe-120276.mp4](assets/videos/129-trevortombe-120276.mp4)
+https://github.com/user-attachments/assets/1e1d85e7-41b8-4742-bd6a-7aaa33852765
 
 ### 130. @itsPolloAI
 
@@ -432,7 +432,7 @@ AI for teaching is getting better and better. Super impressed with Opus 5.6. I t
 
 Claude Opus 5.6 vs GPT-6.3 Astra 🎬 Who’s the better AI director? Same idea. Same video model. Full creative freedom. Both directed a 15-second anime fight scene using Kling 4.5 via
 
-[130-itspolloai-336272.mp4](assets/videos/130-itspolloai-336272.mp4)
+https://github.com/user-attachments/assets/e05a3019-1f31-4897-b5a9-e04d05593d7a
 
 ### 131. @Rasmic
 
@@ -440,7 +440,7 @@ Claude Opus 5.6 vs GPT-6.3 Astra 🎬 Who’s the better AI director? Same idea.
 
 one mega prompt with opus 5.6 xhigh built this game i legit was getting cooked while recording this video https://t.co/mtBIcouah2
 
-[131-rasmic-611763.mp4](assets/videos/131-rasmic-611763.mp4)
+https://github.com/user-attachments/assets/f8d78c4c-4675-4715-abed-a112c7c56659
 
 ### 132. @kevin_t_ngo
 
@@ -448,7 +448,7 @@ one mega prompt with opus 5.6 xhigh built this game i legit was getting cooked w
 
 opus 5.6 and fal were used to make this game demo, playable in the browser it's a boat ride through 8 worlds. characters modeled and animated with code and blender https://t.co/AIc
 
-[132-kevin_t_ngo-271552.mp4](assets/videos/132-kevin_t_ngo-271552.mp4)
+https://github.com/user-attachments/assets/59b4e55e-7d81-44fd-9cf4-0e3438983599
 
 ### 133. @billtheinvestor
 
@@ -456,7 +456,7 @@ opus 5.6 and fal were used to make this game demo, playable in the browser it's 
 
 我们和AI真生活在同一个宇宙？ 我让Opus 5.6天马行空制作一个它觉得最能触动人类心灵的视频，于是它耗时约 2 小时 3 分钟，消耗约 887 万 token，制作出这个视频，并配以下文字（视频最后一句话是对人类的最后警告吗）： 在宇宙的某个地方，孔子还活着。 真的。2515 光年外，要是有人正拿望远镜看地球，看到的就是他还在赶路的样子。 950 光年外
 
-[133-billtheinvestor-567519.mp4](assets/videos/133-billtheinvestor-567519.mp4)
+https://github.com/user-attachments/assets/a75ed06b-b062-41fd-bbf8-f00a873f4baf
 
 ### 134. @iEziz
 
@@ -464,7 +464,7 @@ opus 5.6 and fal were used to make this game demo, playable in the browser it's 
 
 طلبت من نموذج كلود opus 5.6 ان يضع مراجعتي لفيلم الأوديسة في مقطع أنميشن قصير مستمد من الأوديسة فكانت هذه النتيجة المدهشة .. وهناك مقطعين قبل هذا سأنشرها اسفل التغريدة https://t.co
 
-[134-ieziz-763390.mp4](assets/videos/134-ieziz-763390.mp4)
+https://github.com/user-attachments/assets/aae43cf1-9996-4791-952c-1747e557fb97
 
 ### 135. @de_nier_ai
 
@@ -472,7 +472,7 @@ opus 5.6 and fal were used to make this game demo, playable in the browser it's 
 
 Opus5.6に、教室を作ってもらいました！ んー、これはもう、ささっと3Dアセットを自分で用意できちゃう時代がきましたね…エグぃ……😳 こちらはThree.jsです。あとでアセットをゲームエンジンに持って行って、どうなるかも検証したいと思います。 https://t.co/830VKdJPKl
 
-[135-de_nier_ai-364726.mp4](assets/videos/135-de_nier_ai-364726.mp4)
+https://github.com/user-attachments/assets/86b5f4c7-2e9c-463e-a193-8eda2f67a416
 
 ### 136. @leo114119
 
@@ -480,7 +480,7 @@ Opus5.6に、教室を作ってもらいました！ んー、これはもう、
 
 巅峰对比：Opus 5.6 vs GPT-6.3 Astra 生成的 3D 雨夜便利店！ 上面的 Opus 5.6 格局更大，把隔壁民居、斑马线、电线杆和躲雨的三花猫全塞进去了，街角烟火气拉满。 下面的 GPT-6.3 Astra 走的是精致微缩手办风，暖光质感很稳，门口还加了个撑透明伞的小人。这波确实各有千秋，真要选的话我个人稍微偏爱上面一点，细节实在太密
 
-[136-leo114119-968857.mp4](assets/videos/136-leo114119-968857.mp4)
+https://github.com/user-attachments/assets/14ce635d-2dd6-40fb-9cee-086ccb3d7eca
 
 ### 137. @mukuarchives
 
@@ -488,7 +488,7 @@ Opus5.6に、教室を作ってもらいました！ んー、これはもう、
 
 claude opus 5.6 is fucking insane i typed on my desk, just my fingers hitting the table and gave claude the video and asked what i typed... > it read my fingers and accurately gues
 
-[137-mukuarchives-943509.mp4](assets/videos/137-mukuarchives-943509.mp4)
+https://github.com/user-attachments/assets/9d273fe8-b73e-4fdf-9de5-3fc80fe4abda
 
 ### 138. @eter_inquirer
 
@@ -496,7 +496,7 @@ claude opus 5.6 is fucking insane i typed on my desk, just my fingers hitting th
 
 2027 will be the year of video this is proof - made with Blender Opus 5.6 vs 5.5 is like a 100X difference https://t.co/I4wpQBCIU3
 
-[138-eter_inquirer-300484.mp4](assets/videos/138-eter_inquirer-300484.mp4)
+https://github.com/user-attachments/assets/b5ed1b3a-eafc-4b9f-bfac-7af763a17276
 
 ### 139. @MianSasil9Raim
 
@@ -504,7 +504,7 @@ claude opus 5.6 is fucking insane i typed on my desk, just my fingers hitting th
 
 @AnthropicAI opus 5.6 은 혁명이다 그들의 기술이 너무 뛰어나 쥐줌마 야구게임이 만들어졌다 https://t.co/xBgsB5kpp3
 
-[139-miansasil9raim-941221.mp4](assets/videos/139-miansasil9raim-941221.mp4)
+https://github.com/user-attachments/assets/80c52ca8-6a81-4bcc-9a26-934278e4665a
 
 ### 140. @0xtobiet_
 
@@ -512,7 +512,7 @@ claude opus 5.6 is fucking insane i typed on my desk, just my fingers hitting th
 
 gave Opus 5.6 a simple prompt to make a sailing pirate ship with real sea wave physics what's impressive is how it made and rendered this on a device with no graphics card https://
 
-[140-0xtobiet_-226717.mp4](assets/videos/140-0xtobiet_-226717.mp4)
+https://github.com/user-attachments/assets/dc935b0a-d4c4-4063-9884-3e7ca895058a
 
 ### 141. @Kezzardrix
 
@@ -520,11 +520,11 @@ gave Opus 5.6 a simple prompt to make a sailing pirate ship with real sea wave p
 
 ベンチマークで、Astra6.3とOpus5.6とFable5.2に、ローカルのビート生成器とシンセとC++とGLSLを使い、陰鬱なIDMで這いつくばってる人間の映像、という指示を与えて作らさせてみた。Astra、Opus、Fableの順。なんとなくOpus5.6 &gt; Fable5.2な気がする。 https://t.co/U2pXsSL1J6
 
-[141-kezzardrix-171348.mp4](assets/videos/141-kezzardrix-171348.mp4)
+https://github.com/user-attachments/assets/088daf9c-f6f9-4f09-a473-496c212cbcff
 
-[141-kezzardrix-171348-2.mp4](assets/videos/141-kezzardrix-171348-2.mp4)
+https://github.com/user-attachments/assets/18931ceb-b5f4-4f2f-a4e2-d1f8100709b5
 
-[141-kezzardrix-171348-3.mp4](assets/videos/141-kezzardrix-171348-3.mp4)
+https://github.com/user-attachments/assets/c7186a46-ee34-49ad-a590-b55df0fbee1d
 
 ### 142. @kabumaru555
 
@@ -532,7 +532,7 @@ gave Opus 5.6 a simple prompt to make a sailing pirate ship with real sea wave p
 
 やべええええええええええええええ‼️ Opus 5.6に「風神録のMVをリメイクして」とだけ頼んだら、とんでもないものが出来上がった🔥 東方風神録「神さびた古戦場 ～ Suwa Foughten Field」 いや……お見事です😎 こういうのを待っていたんだよ‼️ ワイはずっと、話のわかるAIを待っていたんだよ😭 新しいAIが登場するたびに、同じ楽曲でMVを
 
-[142-kabumaru555-346180.mp4](assets/videos/142-kabumaru555-346180.mp4)
+https://github.com/user-attachments/assets/e97832db-a96b-42e5-831a-c7cee788e82c
 
 ### 143. @aigeboku
 
@@ -540,7 +540,7 @@ gave Opus 5.6 a simple prompt to make a sailing pirate ship with real sea wave p
 
 Opus5.6でGTA風のゲームPR作らせたんだけどしゅごい😎笑 もちろんプレイできるyo！ まだ制作途中… https://t.co/K2QHPmZDOx
 
-[143-aigeboku-286556.mp4](assets/videos/143-aigeboku-286556.mp4)
+https://github.com/user-attachments/assets/b71e63d1-3e39-4132-a091-1e3040fa0c98
 
 ### 144. @kale243222
 
@@ -548,7 +548,7 @@ Opus5.6でGTA風のゲームPR作らせたんだけどしゅごい😎笑 もち
 
 Opus 5.6 确实猛，10 分钟就用纯代码搓出了这么一个 3D 空战游戏。 结果一看额度，直接干掉了我 12% 的 pro 周额度。 这还是在双倍额度的情况下😂 https://t.co/znZ2POJN37
 
-[144-kale243222-147524.mp4](assets/videos/144-kale243222-147524.mp4)
+https://github.com/user-attachments/assets/3b9e17bd-800e-4e39-a05b-b638aea28e03
 
 ### 145. @soeda00078
 
@@ -556,7 +556,7 @@ Opus 5.6 确实猛，10 分钟就用纯代码搓出了这么一个 3D 空战游�
 
 ソニーのFEレンズ61本を 焦点距離順に並べた図解動画ができた 広角8mmから超望遠800mmまで 最後の一覧表は一時停止で見られます 作ったのはClaude Opus 5.6 https://t.co/JQzqd4CKMJ
 
-[145-soeda00078-550253.mp4](assets/videos/145-soeda00078-550253.mp4)
+https://github.com/user-attachments/assets/06388c16-7dfb-4f06-9be1-8fd6ba4463f7
 
 ### 146. @oiharshit
 
@@ -564,7 +564,7 @@ Opus 5.6 确实猛，10 分钟就用纯代码搓出了这么一个 3D 空战游�
 
 Opus 5.6 is genuinely unreal You can literally one-shot mobile components like these in code now https://t.co/DTLgRXsEAw
 
-[146-oiharshit-395650.mp4](assets/videos/146-oiharshit-395650.mp4)
+https://github.com/user-attachments/assets/27bdaf68-11b2-4002-88d8-8218021927f8
 
 ### 147. @takamasa045
 
@@ -572,7 +572,7 @@ Opus 5.6 is genuinely unreal You can literally one-shot mobile components like t
 
 早速Claude Opus 5.6で、いつもの「安土桃山の城下町」プロンプトを試してみた。 HTMLとThree.jsだけで、鍛冶場・機織り・市場・茶室・商家の中まで覗ける3D箱庭になって、最後に天守の外壁がスライドして黄金の内部が開く演出まで🏯 同じプロンプトでこれまでに5モデル試してきて、これで6モデル目。 Opus5.6が1番良い？ 過去作をツリーにま
 
-[147-takamasa045-594686.mp4](assets/videos/147-takamasa045-594686.mp4)
+https://github.com/user-attachments/assets/2e42e607-532a-4fa5-a63b-f4830c4bf081
 
 ### 148. @alexboge
 
@@ -580,7 +580,7 @@ Opus 5.6 is genuinely unreal You can literally one-shot mobile components like t
 
 Prompt: Make a short film with sound, in one shot, no questions: "A dot. Make me care about it." Claude Opus 5.6 Medium https://t.co/LIuWK2XyPl
 
-[148-alexboge-807586.mp4](assets/videos/148-alexboge-807586.mp4)
+https://github.com/user-attachments/assets/85a23637-b15a-4ee9-b1fe-35b0591c975f
 
 ### 149. @mgrczyk
 
@@ -588,7 +588,7 @@ Prompt: Make a short film with sound, in one shot, no questions: "A dot. Make me
 
 Opus 5.6 is excellent at spatial reasoning and making short form video For example I gave it four photos from Reddit r/interiordecorating and asked it to make a video explaining ho
 
-[149-mgrczyk-678455.mp4](assets/videos/149-mgrczyk-678455.mp4)
+https://github.com/user-attachments/assets/9b112534-7389-4b1f-b9c2-213d55c55ff9
 
 ### 150. @kurabelab
 
@@ -596,7 +596,7 @@ Opus 5.6 is excellent at spatial reasoning and making short form video For examp
 
 お店やイベントのモニターに。Opus 5.6に1回頼んだら、3Dのスノードームが丸ごと動いた。 5,500粒の雪が舞って、屋根や木に積もる。逆さにすると天井側へ落ちて、また降り直す。正直驚いた。 指示文は返信に置いておきます。 #Claude #クリスマス https://t.co/r00NmaMYDN
 
-[150-kurabelab-592051.mp4](assets/videos/150-kurabelab-592051.mp4)
+https://github.com/user-attachments/assets/a5470e04-1f26-4ba1-8ffb-3e1fdb9c6651
 
 ## Cases with reverse-engineered prompts (反推 prompt)
 

@@ -6,7 +6,7 @@ This repo is inspired by the structure of [awesome-opus5-5-videos](https://githu
 
 - **150 video demo cases** in [data/videos.json](data/videos.json): the first 100 are sorted by views, and later hourly additions are appended after them
 - Of the first 100: 13 with the creator's published prompt, 87 with a prompt inferred from the video frames
-- Hourly additions on 2026-12-22: **50** new cases, **15** with the creator's published prompt, **35** marked 未找到提示词
+- Hourly additions on 2026-12-22: **50** new cases, **15** with the creator's published prompt, **35** with a prompt inferred from the video frames (反推 prompt)
 - **150** prompt files in [prompts/](prompts/)
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Metrics pulled from the X public API on **2026-12-22** (Beijing time)
@@ -37,56 +37,56 @@ This repo is inspired by the structure of [awesome-opus5-5-videos](https://githu
 
 ## Hourly additions
 
-New Opus 5.6 video cases found after the first batch. Prompts are the creator's published text, or 未找到提示词 when the creator did not publish one. These additions are not reverse-engineered.
+New Opus 5.6 video cases found after the first batch. Prompts are the creator's published text where it exists; the other 35 are inferred from the video frames and labeled 反推 prompt.
 
 | # | Author | Case | Views | Posted (北京时间) | Prompt | Video |
 | --- | --- | --- | ---: | --- | --- | --- |
-| 101 | [@xQc_dailyy](https://x.com/xQc_dailyy) | [xQc tests Opus 5.6 vs Astra 6.3 by giving them the same prompt to make a Mouse](https://x.com/xQc_dailyy/status/2135212480498639228) | 61,097 | 2026-12-22 11:15 | [未找到提示词](prompts/xqc_dailyy-639228.md) | [video](assets/videos/101-xqc_dailyy-639228.mp4) |
-| 102 | [@emollick](https://x.com/emollick) | [This series of hard science fiction space combat films, entirely generated in ](https://x.com/emollick/status/2135215799455383837) | 8,974 | 2026-12-22 11:28 | [未找到提示词](prompts/emollick-383837.md) | [video 1](assets/videos/102-emollick-383837.mp4) · [video 2](assets/videos/102-emollick-383837-2.mp4) · [video 3](assets/videos/102-emollick-383837-3.mp4) |
-| 103 | [@EmperorYTA](https://x.com/EmperorYTA) | [one-shotted with opus 5.6 pt.2 https://t.co/JneL41IHnM https://t.co/xGGy9oBmuA](https://x.com/EmperorYTA/status/2135211998971355445) | 6,127 | 2026-12-22 11:13 | [未找到提示词](prompts/emperoryta-355445.md) | [video](assets/videos/103-emperoryta-355445.mp4) |
-| 104 | [@ChrisGPT](https://x.com/ChrisGPT) | [I wanted to test Opus 5.6 on its how fast it could re create a GTA 6 screensho](https://x.com/ChrisGPT/status/2135212507333566910) | 3,328 | 2026-12-22 11:15 | [未找到提示词](prompts/chrisgpt-566910.md) | [video](assets/videos/104-chrisgpt-566910.mp4) |
+| 101 | [@xQc_dailyy](https://x.com/xQc_dailyy) | [xQc tests Opus 5.6 vs Astra 6.3 by giving them the same prompt to make a Mouse](https://x.com/xQc_dailyy/status/2135212480498639228) | 61,097 | 2026-12-22 11:15 | [反推 prompt](prompts/xqc_dailyy-639228.md) | [video](assets/videos/101-xqc_dailyy-639228.mp4) |
+| 102 | [@emollick](https://x.com/emollick) | [This series of hard science fiction space combat films, entirely generated in ](https://x.com/emollick/status/2135215799455383837) | 8,974 | 2026-12-22 11:28 | [反推 prompt](prompts/emollick-383837.md) | [video 1](assets/videos/102-emollick-383837.mp4) · [video 2](assets/videos/102-emollick-383837-2.mp4) · [video 3](assets/videos/102-emollick-383837-3.mp4) |
+| 103 | [@EmperorYTA](https://x.com/EmperorYTA) | [one-shotted with opus 5.6 pt.2 https://t.co/JneL41IHnM https://t.co/xGGy9oBmuA](https://x.com/EmperorYTA/status/2135211998971355445) | 6,127 | 2026-12-22 11:13 | [反推 prompt](prompts/emperoryta-355445.md) | [video](assets/videos/103-emperoryta-355445.mp4) |
+| 104 | [@ChrisGPT](https://x.com/ChrisGPT) | [I wanted to test Opus 5.6 on its how fast it could re create a GTA 6 screensho](https://x.com/ChrisGPT/status/2135212507333566910) | 3,328 | 2026-12-22 11:15 | [反推 prompt](prompts/chrisgpt-566910.md) | [video](assets/videos/104-chrisgpt-566910.mp4) |
 | 105 | [@nayuengin](https://x.com/nayuengin) | [だんだん感覚麻痺ってきたな… Opus 5.6 に、物語つきの作品をBlenderで作って出してくださいって言っただけでもうこれよ。 物語の内容もモデリング](https://x.com/nayuengin/status/2135210108762341820) | 2,722 | 2026-12-22 11:05 | [Prompt (partial)](prompts/nayuengin-341820.md) | [video](assets/videos/105-nayuengin-341820.mp4) |
 | 106 | [@spade3yasu](https://x.com/spade3yasu) | [ソフトクリームの物理挙動をベンチマーク兼ねてOpus5.6に改善してもらいました ソフトクリームの特徴的な造形、照り、陰影、とろけ具合などが改善されてより美](https://x.com/spade3yasu/status/2135211645937000746) | 1,602 | 2026-12-22 11:11 | [Prompt](prompts/spade3yasu-000746.md) | [video](assets/videos/106-spade3yasu-000746.mp4) |
-| 107 | [@koziii](https://x.com/koziii) | [株価の点の中を1分で見せる。 いい会社なのに下がる日がある。 点の内側にあるのは 商品・お客・強み・利益。 点の外側にあるのは ほかの株・金利・原油・お金の](https://x.com/koziii/status/2135208715330478491) | 1,468 | 2026-12-22 11:00 | [未找到提示词](prompts/koziii-478491.md) | [video](assets/videos/107-koziii-478491.mp4) |
-| 108 | [@Leo_Elory](https://x.com/Leo_Elory) | [I asked Opus 5.6 to build me a dark fantasy boss fight game 3 hours of work No](https://x.com/Leo_Elory/status/2135219553596743873) | 1,229 | 2026-12-22 11:43 | [未找到提示词](prompts/leo_elory-743873.md) | [video](assets/videos/108-leo_elory-743873.mp4) |
+| 107 | [@koziii](https://x.com/koziii) | [株価の点の中を1分で見せる。 いい会社なのに下がる日がある。 点の内側にあるのは 商品・お客・強み・利益。 点の外側にあるのは ほかの株・金利・原油・お金の](https://x.com/koziii/status/2135208715330478491) | 1,468 | 2026-12-22 11:00 | [反推 prompt](prompts/koziii-478491.md) | [video](assets/videos/107-koziii-478491.mp4) |
+| 108 | [@Leo_Elory](https://x.com/Leo_Elory) | [I asked Opus 5.6 to build me a dark fantasy boss fight game 3 hours of work No](https://x.com/Leo_Elory/status/2135219553596743873) | 1,229 | 2026-12-22 11:43 | [反推 prompt](prompts/leo_elory-743873.md) | [video](assets/videos/108-leo_elory-743873.mp4) |
 | 109 | [@ZryMiller](https://x.com/ZryMiller) | [WOW just WOW. I think its over guys. Opus 5.6 is it for 3D modeling at least. ](https://x.com/ZryMiller/status/2135213370483921091) | 1,082 | 2026-12-22 11:18 | [Prompt](prompts/zrymiller-921091.md) | [video](assets/videos/109-zrymiller-921091.mp4) |
-| 110 | [@HeyGenComputer](https://x.com/HeyGenComputer) | [We told Claude Opus 5.6 to make GTA 6, but in the middle of a space war It bui](https://x.com/HeyGenComputer/status/2135210136524529869) | 842 | 2026-12-22 11:05 | [未找到提示词](prompts/heygencomputer-529869.md) | [video](assets/videos/110-heygencomputer-529869.mp4) |
-| 111 | [@MinLiBuilds](https://x.com/MinLiBuilds) | [Opus 5.6 做动画有点封神了！ 同一个 Prompt，让 5.6 和 5.5 各做一条 15 秒动画，用一个圆串联瞳孔、唱片、月球、咖啡、空间站和黑洞](https://x.com/MinLiBuilds/status/2135213298199196023) | 837 | 2026-12-22 11:18 | [未找到提示词](prompts/minlibuilds-196023.md) | [video](assets/videos/111-minlibuilds-196023.mp4) |
-| 112 | [@MaximLevoshin](https://x.com/MaximLevoshin) | [Holy shit, Opus 5.6 made a snowboarding game and I can't stop watching this ba](https://x.com/MaximLevoshin/status/2135216418526511345) | 803 | 2026-12-22 11:30 | [未找到提示词](prompts/maximlevoshin-511345.md) | [video](assets/videos/112-maximlevoshin-511345.mp4) |
-| 113 | [@servasyy_ai](https://x.com/servasyy_ai) | [Claude Opus 5.6 写纯代码做 3D 到底有多离谱？ 我让刚发的 Opus 5.6（高思考档）直接加码，上古罗马斗兽场和罗马广场。 条件：0 外](https://x.com/servasyy_ai/status/2135215369724055619) | 720 | 2026-12-22 11:26 | [未找到提示词](prompts/servasyy_ai-055619.md) | [video](assets/videos/113-servasyy_ai-055619.mp4) |
-| 114 | [@AI_masaou](https://x.com/AI_masaou) | [左上: Claude Sonnet 5.6 右上: Claude Opus 5.6 左下: Claude Opus 5.5 右下: GPT 6.3 Astr](https://x.com/AI_masaou/status/2135220609164697600) | 709 | 2026-12-22 11:47 | [未找到提示词](prompts/ai_masaou-697600.md) | [video](assets/videos/114-ai_masaou-697600.mp4) |
-| 115 | [@gkisokay](https://x.com/gkisokay) | [A true one-prompt test for Astra 6.3 vs Opus 5.6. The goal is to map out the R](https://x.com/gkisokay/status/2135214115912286267) | 683 | 2026-12-22 11:21 | [未找到提示词](prompts/gkisokay-286267.md) | [video 1](assets/videos/115-gkisokay-286267.mp4) · [video 2](assets/videos/115-gkisokay-286267-2.mp4) |
+| 110 | [@HeyGenComputer](https://x.com/HeyGenComputer) | [We told Claude Opus 5.6 to make GTA 6, but in the middle of a space war It bui](https://x.com/HeyGenComputer/status/2135210136524529869) | 842 | 2026-12-22 11:05 | [反推 prompt](prompts/heygencomputer-529869.md) | [video](assets/videos/110-heygencomputer-529869.mp4) |
+| 111 | [@MinLiBuilds](https://x.com/MinLiBuilds) | [Opus 5.6 做动画有点封神了！ 同一个 Prompt，让 5.6 和 5.5 各做一条 15 秒动画，用一个圆串联瞳孔、唱片、月球、咖啡、空间站和黑洞](https://x.com/MinLiBuilds/status/2135213298199196023) | 837 | 2026-12-22 11:18 | [反推 prompt](prompts/minlibuilds-196023.md) | [video](assets/videos/111-minlibuilds-196023.mp4) |
+| 112 | [@MaximLevoshin](https://x.com/MaximLevoshin) | [Holy shit, Opus 5.6 made a snowboarding game and I can't stop watching this ba](https://x.com/MaximLevoshin/status/2135216418526511345) | 803 | 2026-12-22 11:30 | [反推 prompt](prompts/maximlevoshin-511345.md) | [video](assets/videos/112-maximlevoshin-511345.mp4) |
+| 113 | [@servasyy_ai](https://x.com/servasyy_ai) | [Claude Opus 5.6 写纯代码做 3D 到底有多离谱？ 我让刚发的 Opus 5.6（高思考档）直接加码，上古罗马斗兽场和罗马广场。 条件：0 外](https://x.com/servasyy_ai/status/2135215369724055619) | 720 | 2026-12-22 11:26 | [反推 prompt](prompts/servasyy_ai-055619.md) | [video](assets/videos/113-servasyy_ai-055619.mp4) |
+| 114 | [@AI_masaou](https://x.com/AI_masaou) | [左上: Claude Sonnet 5.6 右上: Claude Opus 5.6 左下: Claude Opus 5.5 右下: GPT 6.3 Astr](https://x.com/AI_masaou/status/2135220609164697600) | 709 | 2026-12-22 11:47 | [反推 prompt](prompts/ai_masaou-697600.md) | [video](assets/videos/114-ai_masaou-697600.mp4) |
+| 115 | [@gkisokay](https://x.com/gkisokay) | [A true one-prompt test for Astra 6.3 vs Opus 5.6. The goal is to map out the R](https://x.com/gkisokay/status/2135214115912286267) | 683 | 2026-12-22 11:21 | [反推 prompt](prompts/gkisokay-286267.md) | [video 1](assets/videos/115-gkisokay-286267.mp4) · [video 2](assets/videos/115-gkisokay-286267-2.mp4) |
 | 116 | [@tkisrage](https://x.com/tkisrage) | [4 hrs 5 min 38 sec Opus 5.6 Max took that long to make this. I gave it a highl](https://x.com/tkisrage/status/2135217102537511298) | 614 | 2026-12-22 11:33 | [Prompt](prompts/tkisrage-511298.md) | [video](assets/videos/116-tkisrage-511298.mp4) |
-| 117 | [@_conjone](https://x.com/_conjone) | [opus 5.6 deu one shot nisso beleza? https://t.co/tVKYJjDdPu](https://x.com/_conjone/status/2135209532150432107) | 577 | 2026-12-22 11:03 | [未找到提示词](prompts/_conjone-432107.md) | [video](assets/videos/117-_conjone-432107.mp4) |
-| 118 | [@DaxiaZ92304](https://x.com/DaxiaZ92304) | [Fair enough. I've replaced the driver with a praying mantis. Opus 5.6 + Blende](https://x.com/DaxiaZ92304/status/2135216464164798934) | 554 | 2026-12-22 11:30 | [未找到提示词](prompts/daxiaz92304-798934.md) | [video](assets/videos/118-daxiaz92304-798934.mp4) |
-| 119 | [@GosuCoder](https://x.com/GosuCoder) | [Okay so Opus 5.6 is freaking awesome fully with Opus 5.6 extra high. It used G](https://x.com/GosuCoder/status/2135208910369792393) | 421 | 2026-12-22 11:00 | [未找到提示词](prompts/gosucoder-792393.md) | [video](assets/videos/119-gosucoder-792393.mp4) |
+| 117 | [@_conjone](https://x.com/_conjone) | [opus 5.6 deu one shot nisso beleza? https://t.co/tVKYJjDdPu](https://x.com/_conjone/status/2135209532150432107) | 577 | 2026-12-22 11:03 | [反推 prompt](prompts/_conjone-432107.md) | [video](assets/videos/117-_conjone-432107.mp4) |
+| 118 | [@DaxiaZ92304](https://x.com/DaxiaZ92304) | [Fair enough. I've replaced the driver with a praying mantis. Opus 5.6 + Blende](https://x.com/DaxiaZ92304/status/2135216464164798934) | 554 | 2026-12-22 11:30 | [反推 prompt](prompts/daxiaz92304-798934.md) | [video](assets/videos/118-daxiaz92304-798934.mp4) |
+| 119 | [@GosuCoder](https://x.com/GosuCoder) | [Okay so Opus 5.6 is freaking awesome fully with Opus 5.6 extra high. It used G](https://x.com/GosuCoder/status/2135208910369792393) | 421 | 2026-12-22 11:00 | [反推 prompt](prompts/gosucoder-792393.md) | [video](assets/videos/119-gosucoder-792393.mp4) |
 | 120 | [@aura_uniiiii](https://x.com/aura_uniiiii) | [Blue Morpho collaborated with Opus 5.6 xhigh breathtaking visual effects pure ](https://x.com/aura_uniiiii/status/2135212773445640576) | 407 | 2026-12-22 11:16 | [Prompt](prompts/aura_uniiiii-640576.md) | [video](assets/videos/120-aura_uniiiii-640576.mp4) |
 | 121 | [@openmys](https://x.com/openmys) | [WTF… Opus 5.6 is unreal. I gave it one lazy prompt: "build a cool infinite can](https://x.com/openmys/status/2135208909904453987) | 367 | 2026-12-22 11:00 | [Prompt](prompts/openmys-453987.md) | [video](assets/videos/121-openmys-453987.mp4) |
 | 122 | [@ishiki_emo](https://x.com/ishiki_emo) | [Opus5.6(中)で「本気で、現代のメガデモ的なものを作ってください。フル3Dで」ってお願いして20分ちょっとで出来たもの。 Opusさんこんなに3Dの扱](https://x.com/ishiki_emo/status/2135209109452620054) | 365 | 2026-12-22 11:01 | [Prompt](prompts/ishiki_emo-620054.md) | [video](assets/videos/122-ishiki_emo-620054.mp4) |
-| 123 | [@mycndota](https://x.com/mycndota) | [Claude opus 5.6 出来了，先体验了下视觉效果，做了一个一镜到底的《千里江山》画卷，接下来： 1、没有复杂提示词，没有进行打磨，就一句话； 2、](https://x.com/mycndota/status/2135215440595222538) | 165 | 2026-12-22 11:26 | [未找到提示词](prompts/mycndota-222538.md) | [video](assets/videos/123-mycndota-222538.mp4) |
-| 124 | [@Leviwoyun](https://x.com/Leviwoyun) | [Opus 5.6 one-shot 测试, 《Break The Frame》 A hand-drawn comic mv https://t.co/Ehu](https://x.com/Leviwoyun/status/2135214859193290950) | 158 | 2026-12-22 11:24 | [未找到提示词](prompts/leviwoyun-290950.md) | [video](assets/videos/124-leviwoyun-290950.mp4) |
+| 123 | [@mycndota](https://x.com/mycndota) | [Claude opus 5.6 出来了，先体验了下视觉效果，做了一个一镜到底的《千里江山》画卷，接下来： 1、没有复杂提示词，没有进行打磨，就一句话； 2、](https://x.com/mycndota/status/2135215440595222538) | 165 | 2026-12-22 11:26 | [反推 prompt](prompts/mycndota-222538.md) | [video](assets/videos/123-mycndota-222538.mp4) |
+| 124 | [@Leviwoyun](https://x.com/Leviwoyun) | [Opus 5.6 one-shot 测试, 《Break The Frame》 A hand-drawn comic mv https://t.co/Ehu](https://x.com/Leviwoyun/status/2135214859193290950) | 158 | 2026-12-22 11:24 | [反推 prompt](prompts/leviwoyun-290950.md) | [video](assets/videos/124-leviwoyun-290950.mp4) |
 | 125 | [@Pluvio9yte](https://x.com/Pluvio9yte) | [发挥你的全部能力，制作一个介绍Opus5.6的视频，尽情展示，大家觉得效果如何 https://t.co/9oE1s81bKd](https://x.com/Pluvio9yte/status/2135222213804806656) | 1,922 | 2026-12-22 11:53 | [Prompt](prompts/pluvio9yte-806656.md) | [video](assets/videos/125-pluvio9yte-806656.mp4) |
-| 126 | [@studio_yebisu](https://x.com/studio_yebisu) | [Kimi K3.2 Flash、Wokerにめっちゃいいわ！ 安すぎて「40体並べて殴る」使い方が成立してしまった。 この60秒ワンカットのThree.js](https://x.com/studio_yebisu/status/2135232298434126133) | 1,673 | 2026-12-22 12:33 | [未找到提示词](prompts/studio_yebisu-126133.md) | [video](assets/videos/126-studio_yebisu-126133.mp4) |
-| 127 | [@banteg](https://x.com/banteg) | [claude opus 5.6 takes the crown on sokoban eval all 66 rooms in 59:07, first k](https://x.com/banteg/status/2135229636690800722) | 1,531 | 2026-12-22 12:23 | [未找到提示词](prompts/banteg-800722.md) | [video](assets/videos/127-banteg-800722.mp4) |
-| 128 | [@clairevo](https://x.com/clairevo) | [a 🧵 of hype videos for all the BS I built with Opus 5.6, starting with World o](https://x.com/clairevo/status/2135223936979988600) | 1,266 | 2026-12-22 12:00 | [未找到提示词](prompts/clairevo-988600.md) | [video](assets/videos/128-clairevo-988600.mp4) |
-| 129 | [@trevortombe](https://x.com/trevortombe) | [AI for teaching is getting better and better. Super impressed with Opus 5.6. I](https://x.com/trevortombe/status/2135227830611120276) | 914 | 2026-12-22 12:16 | [未找到提示词](prompts/trevortombe-120276.md) | [video](assets/videos/129-trevortombe-120276.mp4) |
+| 126 | [@studio_yebisu](https://x.com/studio_yebisu) | [Kimi K3.2 Flash、Wokerにめっちゃいいわ！ 安すぎて「40体並べて殴る」使い方が成立してしまった。 この60秒ワンカットのThree.js](https://x.com/studio_yebisu/status/2135232298434126133) | 1,673 | 2026-12-22 12:33 | [反推 prompt](prompts/studio_yebisu-126133.md) | [video](assets/videos/126-studio_yebisu-126133.mp4) |
+| 127 | [@banteg](https://x.com/banteg) | [claude opus 5.6 takes the crown on sokoban eval all 66 rooms in 59:07, first k](https://x.com/banteg/status/2135229636690800722) | 1,531 | 2026-12-22 12:23 | [反推 prompt](prompts/banteg-800722.md) | [video](assets/videos/127-banteg-800722.mp4) |
+| 128 | [@clairevo](https://x.com/clairevo) | [a 🧵 of hype videos for all the BS I built with Opus 5.6, starting with World o](https://x.com/clairevo/status/2135223936979988600) | 1,266 | 2026-12-22 12:00 | [反推 prompt](prompts/clairevo-988600.md) | [video](assets/videos/128-clairevo-988600.mp4) |
+| 129 | [@trevortombe](https://x.com/trevortombe) | [AI for teaching is getting better and better. Super impressed with Opus 5.6. I](https://x.com/trevortombe/status/2135227830611120276) | 914 | 2026-12-22 12:16 | [反推 prompt](prompts/trevortombe-120276.md) | [video](assets/videos/129-trevortombe-120276.mp4) |
 | 130 | [@itsPolloAI](https://x.com/itsPolloAI) | [Claude Opus 5.6 vs GPT-6.3 Astra 🎬 Who’s the better AI director? Same idea. Sa](https://x.com/itsPolloAI/status/2135221932224336272) | 891 | 2026-12-22 11:52 | [Prompt](prompts/itspolloai-336272.md) | [video](assets/videos/130-itspolloai-336272.mp4) |
-| 131 | [@Rasmic](https://x.com/Rasmic) | [one mega prompt with opus 5.6 xhigh built this game i legit was getting cooked](https://x.com/Rasmic/status/2135232441719611763) | 777 | 2026-12-22 12:34 | [未找到提示词](prompts/rasmic-611763.md) | [video](assets/videos/131-rasmic-611763.mp4) |
-| 132 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [opus 5.6 and fal were used to make this game demo, playable in the browser it'](https://x.com/kevin_t_ngo/status/2135235385257271552) | 758 | 2026-12-22 12:46 | [未找到提示词](prompts/kevin_t_ngo-271552.md) | [video](assets/videos/132-kevin_t_ngo-271552.mp4) |
-| 133 | [@billtheinvestor](https://x.com/billtheinvestor) | [我们和AI真生活在同一个宇宙？ 我让Opus 5.6天马行空制作一个它觉得最能触动人类心灵的视频，于是它耗时约 2 小时 3 分钟，消耗约 887 万 to](https://x.com/billtheinvestor/status/2135226798866567519) | 631 | 2026-12-22 12:11 | [未找到提示词](prompts/billtheinvestor-567519.md) | [video](assets/videos/133-billtheinvestor-567519.mp4) |
-| 134 | [@iEziz](https://x.com/iEziz) | [طلبت من نموذج كلود opus 5.6 ان يضع مراجعتي لفيلم الأوديسة في مقطع أنميشن قصير ](https://x.com/iEziz/status/2135226458259763390) | 629 | 2026-12-22 12:10 | [未找到提示词](prompts/ieziz-763390.md) | [video](assets/videos/134-ieziz-763390.mp4) |
-| 135 | [@de_nier_ai](https://x.com/de_nier_ai) | [Opus5.6に、教室を作ってもらいました！ んー、これはもう、ささっと3Dアセットを自分で用意できちゃう時代がきましたね…エグぃ……😳 こちらはThree](https://x.com/de_nier_ai/status/2135226707762364726) | 510 | 2026-12-22 12:11 | [未找到提示词](prompts/de_nier_ai-364726.md) | [video](assets/videos/135-de_nier_ai-364726.mp4) |
-| 136 | [@leo114119](https://x.com/leo114119) | [巅峰对比：Opus 5.6 vs GPT-6.3 Astra 生成的 3D 雨夜便利店！ 上面的 Opus 5.6 格局更大，把隔壁民居、斑马线、电线杆和躲](https://x.com/leo114119/status/2135227579908968857) | 474 | 2026-12-22 12:15 | [未找到提示词](prompts/leo114119-968857.md) | [video](assets/videos/136-leo114119-968857.mp4) |
-| 137 | [@mukuarchives](https://x.com/mukuarchives) | [claude opus 5.6 is fucking insane i typed on my desk, just my fingers hitting ](https://x.com/mukuarchives/status/2135226955347943509) | 434 | 2026-12-22 12:12 | [未找到提示词](prompts/mukuarchives-943509.md) | [video](assets/videos/137-mukuarchives-943509.mp4) |
-| 138 | [@eter_inquirer](https://x.com/eter_inquirer) | [2027 will be the year of video this is proof - made with Blender Opus 5.6 vs 5](https://x.com/eter_inquirer/status/2135226576602300484) | 405 | 2026-12-22 12:11 | [未找到提示词](prompts/eter_inquirer-300484.md) | [video](assets/videos/138-eter_inquirer-300484.mp4) |
-| 139 | [@MianSasil9Raim](https://x.com/MianSasil9Raim) | [@AnthropicAI opus 5.6 은 혁명이다 그들의 기술이 너무 뛰어나 쥐줌마 야구게임이 만들어졌다 https://t.co/xBgsB](https://x.com/MianSasil9Raim/status/2135234561709941221) | 370 | 2026-12-22 12:42 | [未找到提示词](prompts/miansasil9raim-941221.md) | [video](assets/videos/139-miansasil9raim-941221.mp4) |
-| 140 | [@0xtobiet_](https://x.com/0xtobiet_) | [gave Opus 5.6 a simple prompt to make a sailing pirate ship with real sea wave](https://x.com/0xtobiet_/status/2135237344240226717) | 342 | 2026-12-22 12:53 | [未找到提示词](prompts/0xtobiet_-226717.md) | [video](assets/videos/140-0xtobiet_-226717.mp4) |
+| 131 | [@Rasmic](https://x.com/Rasmic) | [one mega prompt with opus 5.6 xhigh built this game i legit was getting cooked](https://x.com/Rasmic/status/2135232441719611763) | 777 | 2026-12-22 12:34 | [反推 prompt](prompts/rasmic-611763.md) | [video](assets/videos/131-rasmic-611763.mp4) |
+| 132 | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [opus 5.6 and fal were used to make this game demo, playable in the browser it'](https://x.com/kevin_t_ngo/status/2135235385257271552) | 758 | 2026-12-22 12:46 | [反推 prompt](prompts/kevin_t_ngo-271552.md) | [video](assets/videos/132-kevin_t_ngo-271552.mp4) |
+| 133 | [@billtheinvestor](https://x.com/billtheinvestor) | [我们和AI真生活在同一个宇宙？ 我让Opus 5.6天马行空制作一个它觉得最能触动人类心灵的视频，于是它耗时约 2 小时 3 分钟，消耗约 887 万 to](https://x.com/billtheinvestor/status/2135226798866567519) | 631 | 2026-12-22 12:11 | [反推 prompt](prompts/billtheinvestor-567519.md) | [video](assets/videos/133-billtheinvestor-567519.mp4) |
+| 134 | [@iEziz](https://x.com/iEziz) | [طلبت من نموذج كلود opus 5.6 ان يضع مراجعتي لفيلم الأوديسة في مقطع أنميشن قصير ](https://x.com/iEziz/status/2135226458259763390) | 629 | 2026-12-22 12:10 | [反推 prompt](prompts/ieziz-763390.md) | [video](assets/videos/134-ieziz-763390.mp4) |
+| 135 | [@de_nier_ai](https://x.com/de_nier_ai) | [Opus5.6に、教室を作ってもらいました！ んー、これはもう、ささっと3Dアセットを自分で用意できちゃう時代がきましたね…エグぃ……😳 こちらはThree](https://x.com/de_nier_ai/status/2135226707762364726) | 510 | 2026-12-22 12:11 | [反推 prompt](prompts/de_nier_ai-364726.md) | [video](assets/videos/135-de_nier_ai-364726.mp4) |
+| 136 | [@leo114119](https://x.com/leo114119) | [巅峰对比：Opus 5.6 vs GPT-6.3 Astra 生成的 3D 雨夜便利店！ 上面的 Opus 5.6 格局更大，把隔壁民居、斑马线、电线杆和躲](https://x.com/leo114119/status/2135227579908968857) | 474 | 2026-12-22 12:15 | [反推 prompt](prompts/leo114119-968857.md) | [video](assets/videos/136-leo114119-968857.mp4) |
+| 137 | [@mukuarchives](https://x.com/mukuarchives) | [claude opus 5.6 is fucking insane i typed on my desk, just my fingers hitting ](https://x.com/mukuarchives/status/2135226955347943509) | 434 | 2026-12-22 12:12 | [反推 prompt](prompts/mukuarchives-943509.md) | [video](assets/videos/137-mukuarchives-943509.mp4) |
+| 138 | [@eter_inquirer](https://x.com/eter_inquirer) | [2027 will be the year of video this is proof - made with Blender Opus 5.6 vs 5](https://x.com/eter_inquirer/status/2135226576602300484) | 405 | 2026-12-22 12:11 | [反推 prompt](prompts/eter_inquirer-300484.md) | [video](assets/videos/138-eter_inquirer-300484.mp4) |
+| 139 | [@MianSasil9Raim](https://x.com/MianSasil9Raim) | [@AnthropicAI opus 5.6 은 혁명이다 그들의 기술이 너무 뛰어나 쥐줌마 야구게임이 만들어졌다 https://t.co/xBgsB](https://x.com/MianSasil9Raim/status/2135234561709941221) | 370 | 2026-12-22 12:42 | [反推 prompt](prompts/miansasil9raim-941221.md) | [video](assets/videos/139-miansasil9raim-941221.mp4) |
+| 140 | [@0xtobiet_](https://x.com/0xtobiet_) | [gave Opus 5.6 a simple prompt to make a sailing pirate ship with real sea wave](https://x.com/0xtobiet_/status/2135237344240226717) | 342 | 2026-12-22 12:53 | [反推 prompt](prompts/0xtobiet_-226717.md) | [video](assets/videos/140-0xtobiet_-226717.mp4) |
 | 141 | [@Kezzardrix](https://x.com/Kezzardrix) | [ベンチマークで、Astra6.3とOpus5.6とFable5.2に、ローカルのビート生成器とシンセとC++とGLSLを使い、陰鬱なIDMで這いつくばってる](https://x.com/Kezzardrix/status/2135231570697171348) | 298 | 2026-12-22 12:30 | [Prompt (partial)](prompts/kezzardrix-171348.md) | [video 1](assets/videos/141-kezzardrix-171348.mp4) · [video 2](assets/videos/141-kezzardrix-171348-2.mp4) · [video 3](assets/videos/141-kezzardrix-171348-3.mp4) |
 | 142 | [@kabumaru555](https://x.com/kabumaru555) | [やべええええええええええええええ‼️ Opus 5.6に「風神録のMVをリメイクして」とだけ頼んだら、とんでもないものが出来上がった🔥 東方風神録「神さびた](https://x.com/kabumaru555/status/2135219526518346180) | 291 | 2026-12-22 11:43 | [Prompt](prompts/kabumaru555-346180.md) | [video](assets/videos/142-kabumaru555-346180.mp4) |
-| 143 | [@aigeboku](https://x.com/aigeboku) | [Opus5.6でGTA風のゲームPR作らせたんだけどしゅごい😎笑 もちろんプレイできるyo！ まだ制作途中… https://t.co/K2QHPmZDOx](https://x.com/aigeboku/status/2135227008456286556) | 285 | 2026-12-22 12:12 | [未找到提示词](prompts/aigeboku-286556.md) | [video](assets/videos/143-aigeboku-286556.mp4) |
-| 144 | [@kale243222](https://x.com/kale243222) | [Opus 5.6 确实猛，10 分钟就用纯代码搓出了这么一个 3D 空战游戏。 结果一看额度，直接干掉了我 12% 的 pro 周额度。 这还是在双倍额度的](https://x.com/kale243222/status/2135228304278147524) | 276 | 2026-12-22 12:17 | [未找到提示词](prompts/kale243222-147524.md) | [video](assets/videos/144-kale243222-147524.mp4) |
-| 145 | [@soeda00078](https://x.com/soeda00078) | [ソニーのFEレンズ61本を 焦点距離順に並べた図解動画ができた 広角8mmから超望遠800mmまで 最後の一覧表は一時停止で見られます 作ったのはClaud](https://x.com/soeda00078/status/2135227426309550253) | 210 | 2026-12-22 12:14 | [未找到提示词](prompts/soeda00078-550253.md) | [video](assets/videos/145-soeda00078-550253.mp4) |
-| 146 | [@oiharshit](https://x.com/oiharshit) | [Opus 5.6 is genuinely unreal You can literally one-shot mobile components like](https://x.com/oiharshit/status/2135232713632395650) | 190 | 2026-12-22 12:35 | [未找到提示词](prompts/oiharshit-395650.md) | [video](assets/videos/146-oiharshit-395650.mp4) |
+| 143 | [@aigeboku](https://x.com/aigeboku) | [Opus5.6でGTA風のゲームPR作らせたんだけどしゅごい😎笑 もちろんプレイできるyo！ まだ制作途中… https://t.co/K2QHPmZDOx](https://x.com/aigeboku/status/2135227008456286556) | 285 | 2026-12-22 12:12 | [反推 prompt](prompts/aigeboku-286556.md) | [video](assets/videos/143-aigeboku-286556.mp4) |
+| 144 | [@kale243222](https://x.com/kale243222) | [Opus 5.6 确实猛，10 分钟就用纯代码搓出了这么一个 3D 空战游戏。 结果一看额度，直接干掉了我 12% 的 pro 周额度。 这还是在双倍额度的](https://x.com/kale243222/status/2135228304278147524) | 276 | 2026-12-22 12:17 | [反推 prompt](prompts/kale243222-147524.md) | [video](assets/videos/144-kale243222-147524.mp4) |
+| 145 | [@soeda00078](https://x.com/soeda00078) | [ソニーのFEレンズ61本を 焦点距離順に並べた図解動画ができた 広角8mmから超望遠800mmまで 最後の一覧表は一時停止で見られます 作ったのはClaud](https://x.com/soeda00078/status/2135227426309550253) | 210 | 2026-12-22 12:14 | [反推 prompt](prompts/soeda00078-550253.md) | [video](assets/videos/145-soeda00078-550253.mp4) |
+| 146 | [@oiharshit](https://x.com/oiharshit) | [Opus 5.6 is genuinely unreal You can literally one-shot mobile components like](https://x.com/oiharshit/status/2135232713632395650) | 190 | 2026-12-22 12:35 | [反推 prompt](prompts/oiharshit-395650.md) | [video](assets/videos/146-oiharshit-395650.mp4) |
 | 147 | [@takamasa045](https://x.com/takamasa045) | [早速Claude Opus 5.6で、いつもの「安土桃山の城下町」プロンプトを試してみた。 HTMLとThree.jsだけで、鍛冶場・機織り・市場・茶室・商](https://x.com/takamasa045/status/2135229071487594686) | 189 | 2026-12-22 12:20 | [Prompt](prompts/takamasa045-594686.md) | [video](assets/videos/147-takamasa045-594686.mp4) |
 | 148 | [@alexboge](https://x.com/alexboge) | [Prompt: Make a short film with sound, in one shot, no questions: "A dot. Make ](https://x.com/alexboge/status/2135227287167807586) | 184 | 2026-12-22 12:13 | [Prompt](prompts/alexboge-807586.md) | [video](assets/videos/148-alexboge-807586.mp4) |
 | 149 | [@mgrczyk](https://x.com/mgrczyk) | [Opus 5.6 is excellent at spatial reasoning and making short form video For exa](https://x.com/mgrczyk/status/2135232698570678455) | 110 | 2026-12-22 12:35 | [Prompt](prompts/mgrczyk-678455.md) | [video](assets/videos/149-mgrczyk-678455.mp4) |
@@ -189,7 +189,7 @@ Each video below plays directly on this page.
 
 ### 101. @xQc_dailyy
 
-[Original post](https://x.com/xQc_dailyy/status/2135212480498639228) · [未找到提示词](prompts/xqc_dailyy-639228.md)
+[Original post](https://x.com/xQc_dailyy/status/2135212480498639228) · [反推 prompt](prompts/xqc_dailyy-639228.md)
 
 xQc tests Opus 5.6 vs Astra 6.3 by giving them the same prompt to make a Mouse on a Cheese Wheel game 😭🐀🧀 https://t.co/PRjBJq8euD
 
@@ -197,7 +197,7 @@ https://github.com/user-attachments/assets/a4cc9804-56b8-4bbf-8ab5-9e6c3c84a8a9
 
 ### 102. @emollick
 
-[Original post](https://x.com/emollick/status/2135215799455383837) · [未找到提示词](prompts/emollick-383837.md)
+[Original post](https://x.com/emollick/status/2135215799455383837) · [反推 prompt](prompts/emollick-383837.md)
 
 This series of hard science fiction space combat films, entirely generated in code by Claude Opus 5.6 with guidance from me, came out quite well. First, I let Opus 5.6 come up with
 
@@ -209,7 +209,7 @@ https://github.com/user-attachments/assets/b7f3d0ec-0e73-4be3-b735-18dfcc59ca64
 
 ### 103. @EmperorYTA
 
-[Original post](https://x.com/EmperorYTA/status/2135211998971355445) · [未找到提示词](prompts/emperoryta-355445.md)
+[Original post](https://x.com/EmperorYTA/status/2135211998971355445) · [反推 prompt](prompts/emperoryta-355445.md)
 
 one-shotted with opus 5.6 pt.2 https://t.co/JneL41IHnM https://t.co/xGGy9oBmuA
 
@@ -217,7 +217,7 @@ https://github.com/user-attachments/assets/f22afc15-2c6c-4db2-b6a0-ef0e3e4482df
 
 ### 104. @ChrisGPT
 
-[Original post](https://x.com/ChrisGPT/status/2135212507333566910) · [未找到提示词](prompts/chrisgpt-566910.md)
+[Original post](https://x.com/ChrisGPT/status/2135212507333566910) · [反推 prompt](prompts/chrisgpt-566910.md)
 
 I wanted to test Opus 5.6 on its how fast it could re create a GTA 6 screenshot in 3JS No Unreal, no game engine, just Three.js and one picture I found online to go off of. You can
 
@@ -241,7 +241,7 @@ https://github.com/user-attachments/assets/52e91f93-3b5c-4ecc-a4af-9c40caaa1d20
 
 ### 107. @koziii
 
-[Original post](https://x.com/koziii/status/2135208715330478491) · [未找到提示词](prompts/koziii-478491.md)
+[Original post](https://x.com/koziii/status/2135208715330478491) · [反推 prompt](prompts/koziii-478491.md)
 
 株価の点の中を1分で見せる。 いい会社なのに下がる日がある。 点の内側にあるのは 商品・お客・強み・利益。 点の外側にあるのは ほかの株・金利・原油・お金の流れ。 両方わかるとニュースがつながります。 先に見るのは、内側？ 外側？ ↓Opus5.6でポン出しで動画作ってみたので見てみて https://t.co/gJqTZWoMrA
 
@@ -249,7 +249,7 @@ https://github.com/user-attachments/assets/f670aebc-5bf1-4ed4-b59d-a37173faecf6
 
 ### 108. @Leo_Elory
 
-[Original post](https://x.com/Leo_Elory/status/2135219553596743873) · [未找到提示词](prompts/leo_elory-743873.md)
+[Original post](https://x.com/Leo_Elory/status/2135219553596743873) · [反推 prompt](prompts/leo_elory-743873.md)
 
 I asked Opus 5.6 to build me a dark fantasy boss fight game 3 hours of work No Unity or Unreal Just Three.js and custom shaders Every 3D model generated from code Runs in the brows
 
@@ -265,7 +265,7 @@ https://github.com/user-attachments/assets/21de8308-447a-47ba-a701-0b8c1d1e5278
 
 ### 110. @HeyGenComputer
 
-[Original post](https://x.com/HeyGenComputer/status/2135210136524529869) · [未找到提示词](prompts/heygencomputer-529869.md)
+[Original post](https://x.com/HeyGenComputer/status/2135210136524529869) · [反推 prompt](prompts/heygencomputer-529869.md)
 
 We told Claude Opus 5.6 to make GTA 6, but in the middle of a space war It built the whole game using HeyGen MCP and Unreal Engine 6 hours and 88 million tokens from first prompt t
 
@@ -273,7 +273,7 @@ https://github.com/user-attachments/assets/9d640780-e0c3-425c-8ae9-d470b1c0c3f5
 
 ### 111. @MinLiBuilds
 
-[Original post](https://x.com/MinLiBuilds/status/2135213298199196023) · [未找到提示词](prompts/minlibuilds-196023.md)
+[Original post](https://x.com/MinLiBuilds/status/2135213298199196023) · [反推 prompt](prompts/minlibuilds-196023.md)
 
 Opus 5.6 做动画有点封神了！ 同一个 Prompt，让 5.6 和 5.5 各做一条 15 秒动画，用一个圆串联瞳孔、唱片、月球、咖啡、空间站和黑洞。 纯代码实现。 几个明显的差距： - 节奏：5.5 匀速切换，5.6 不断加速，最后形成视觉高潮。 - 运镜：5.5 直接切换画面，5.6 通过镜头推进自然衔接。 - 创意：5.6 主动加入了时钟、日全
 
@@ -281,7 +281,7 @@ https://github.com/user-attachments/assets/fc075137-d1a2-492c-9cdf-9485623b40ea
 
 ### 112. @MaximLevoshin
 
-[Original post](https://x.com/MaximLevoshin/status/2135216418526511345) · [未找到提示词](prompts/maximlevoshin-511345.md)
+[Original post](https://x.com/MaximLevoshin/status/2135216418526511345) · [反推 prompt](prompts/maximlevoshin-511345.md)
 
 Holy shit, Opus 5.6 made a snowboarding game and I can't stop watching this backflip 💀 Powder run, cliff jump, full 360° backflip in slow-mo, and a stomped landing right on the bea
 
@@ -289,7 +289,7 @@ https://github.com/user-attachments/assets/c981f583-4e79-4c4f-8431-759f72113be4
 
 ### 113. @servasyy_ai
 
-[Original post](https://x.com/servasyy_ai/status/2135215369724055619) · [未找到提示词](prompts/servasyy_ai-055619.md)
+[Original post](https://x.com/servasyy_ai/status/2135215369724055619) · [反推 prompt](prompts/servasyy_ai-055619.md)
 
 Claude Opus 5.6 写纯代码做 3D 到底有多离谱？ 我让刚发的 Opus 5.6（高思考档）直接加码，上古罗马斗兽场和罗马广场。 条件：0 外部模型、0 贴图、0 HDRI、0 现成配乐，全程一行代码不改、一个素材不允许喂。 交卷实数： 1，3,698 行纯 Python 代码 2，15,477 个对象、2,787 万顶点、36 套程序化材质 
 
@@ -297,7 +297,7 @@ https://github.com/user-attachments/assets/e311fa4c-219e-473b-9868-70ce93aab0f8
 
 ### 114. @AI_masaou
 
-[Original post](https://x.com/AI_masaou/status/2135220609164697600) · [未找到提示词](prompts/ai_masaou-697600.md)
+[Original post](https://x.com/AI_masaou/status/2135220609164697600) · [反推 prompt](prompts/ai_masaou-697600.md)
 
 左上: Claude Sonnet 5.6 右上: Claude Opus 5.6 左下: Claude Opus 5.5 右下: GPT 6.3 Astra さまざまなデモを���じプロンプトで実行した結果... Opus5.6強すぎて最高すぎて涙出ました https://t.co/TUCyTc4qaW
 
@@ -305,7 +305,7 @@ https://github.com/user-attachments/assets/58e3cca2-fd58-4d3c-904f-b935fb352d84
 
 ### 115. @gkisokay
 
-[Original post](https://x.com/gkisokay/status/2135214115912286267) · [未找到提示词](prompts/gkisokay-286267.md)
+[Original post](https://x.com/gkisokay/status/2135214115912286267) · [反推 prompt](prompts/gkisokay-286267.md)
 
 A true one-prompt test for Astra 6.3 vs Opus 5.6. The goal is to map out the Robinhood ecosystem as if it were a city. Which one do you prefer? 1. Astra 6.3 2. Fable 5.6 https://t.
 
@@ -323,7 +323,7 @@ https://github.com/user-attachments/assets/cd433d21-d3ad-4583-8742-fe68a6904a75
 
 ### 117. @_conjone
 
-[Original post](https://x.com/_conjone/status/2135209532150432107) · [未找到提示词](prompts/_conjone-432107.md)
+[Original post](https://x.com/_conjone/status/2135209532150432107) · [反推 prompt](prompts/_conjone-432107.md)
 
 opus 5.6 deu one shot nisso beleza? https://t.co/tVKYJjDdPu
 
@@ -331,7 +331,7 @@ https://github.com/user-attachments/assets/7249dab4-fdfe-4c33-8128-2d5f88456bdb
 
 ### 118. @DaxiaZ92304
 
-[Original post](https://x.com/DaxiaZ92304/status/2135216464164798934) · [未找到提示词](prompts/daxiaz92304-798934.md)
+[Original post](https://x.com/DaxiaZ92304/status/2135216464164798934) · [反推 prompt](prompts/daxiaz92304-798934.md)
 
 Fair enough. I've replaced the driver with a praying mantis. Opus 5.6 + Blender. https://t.co/D4uTG9uZml https://t.co/9N1gHGs4XQ
 
@@ -339,7 +339,7 @@ https://github.com/user-attachments/assets/01ced43e-c3c5-4b6e-8d6b-05e574ce51ca
 
 ### 119. @GosuCoder
 
-[Original post](https://x.com/GosuCoder/status/2135208910369792393) · [未找到提示词](prompts/gosucoder-792393.md)
+[Original post](https://x.com/GosuCoder/status/2135208910369792393) · [反推 prompt](prompts/gosucoder-792393.md)
 
 Okay so Opus 5.6 is freaking awesome fully with Opus 5.6 extra high. It used Godot, but I had it write its own net code and voxel terrain system. I call it Cratershock its on build
 
@@ -371,7 +371,7 @@ https://github.com/user-attachments/assets/97ee9899-4f9c-48bf-9910-1d9848bed58e
 
 ### 123. @mycndota
 
-[Original post](https://x.com/mycndota/status/2135215440595222538) · [未找到提示词](prompts/mycndota-222538.md)
+[Original post](https://x.com/mycndota/status/2135215440595222538) · [反推 prompt](prompts/mycndota-222538.md)
 
 Claude opus 5.6 出来了，先体验了下视觉效果，做了一个一镜到底的《千里江山》画卷，接下来： 1、没有复杂提示词，没有进行打磨，就一句话； 2、这是个 90KB 的 HTML，不是 AI 生成； 3、它顺便做了进入画卷的游戏功能。。。 整体来说没经过打磨的还算接受，我是比较喜欢这类风格的，接下来去尝试使用 blender 画一个真实历史画卷再体验
 
@@ -379,7 +379,7 @@ https://github.com/user-attachments/assets/17ee406c-35ba-4ce6-9f45-c39f8ae1e9f8
 
 ### 124. @Leviwoyun
 
-[Original post](https://x.com/Leviwoyun/status/2135214859193290950) · [未找到提示词](prompts/leviwoyun-290950.md)
+[Original post](https://x.com/Leviwoyun/status/2135214859193290950) · [反推 prompt](prompts/leviwoyun-290950.md)
 
 Opus 5.6 one-shot 测试, 《Break The Frame》 A hand-drawn comic mv https://t.co/EhuknJ5uZ4
 
@@ -396,7 +396,7 @@ https://github.com/user-attachments/assets/636e5032-f102-4fe5-b762-e4167373b68b
 
 ### 126. @studio_yebisu
 
-[Original post](https://x.com/studio_yebisu/status/2135232298434126133) · [未找到提示词](prompts/studio_yebisu-126133.md)
+[Original post](https://x.com/studio_yebisu/status/2135232298434126133) · [反推 prompt](prompts/studio_yebisu-126133.md)
 
 Kimi K3.2 Flash、Wokerにめっちゃいいわ！ 安すぎて「40体並べて殴る」使い方が成立してしまった。 この60秒ワンカットのThree.js映像（画像・3Dモデル・実写素材ゼロ / 約455万ポリゴン）、制作時間は約1時間24分。 役割と費用（API定価換算）はこんな感じです。 ・監督：Opus 5.6（1体）＝ 6,539円 ・職人：Kim
 
@@ -404,7 +404,7 @@ https://github.com/user-attachments/assets/c758ddec-a710-444d-946b-ca17efc953f2
 
 ### 127. @banteg
 
-[Original post](https://x.com/banteg/status/2135229636690800722) · [未找到提示词](prompts/banteg-800722.md)
+[Original post](https://x.com/banteg/status/2135229636690800722) · [反推 prompt](prompts/banteg-800722.md)
 
 claude opus 5.6 takes the crown on sokoban eval all 66 rooms in 59:07, first keys-only finish under an hour. second place took 2:49:49 98 replies, 44 rooms solved in a single one, 
 
@@ -412,7 +412,7 @@ https://github.com/user-attachments/assets/26ee2617-2c77-4994-81c1-3c856e44ce6c
 
 ### 128. @clairevo
 
-[Original post](https://x.com/clairevo/status/2135223936979988600) · [未找到提示词](prompts/clairevo-988600.md)
+[Original post](https://x.com/clairevo/status/2135223936979988600) · [反推 prompt](prompts/clairevo-988600.md)
 
 a 🧵 of hype videos for all the BS I built with Opus 5.6, starting with World of Wrapcraft: a MMORPG where UPS drivers, a tired mom, and a kid named Kevin take on Krampus https://t.
 
@@ -420,7 +420,7 @@ https://github.com/user-attachments/assets/263bbd6d-4c18-412e-8399-e87c9381fc14
 
 ### 129. @trevortombe
 
-[Original post](https://x.com/trevortombe/status/2135227830611120276) · [未找到提示词](prompts/trevortombe-120276.md)
+[Original post](https://x.com/trevortombe/status/2135227830611120276) · [反推 prompt](prompts/trevortombe-120276.md)
 
 AI for teaching is getting better and better. Super impressed with Opus 5.6. I teach indifference curves as contours on "Mount Happiness". But hard to draw (for me)! Some prompting
 
@@ -436,7 +436,7 @@ https://github.com/user-attachments/assets/e05a3019-1f31-4897-b5a9-e04d05593d7a
 
 ### 131. @Rasmic
 
-[Original post](https://x.com/Rasmic/status/2135232441719611763) · [未找到提示词](prompts/rasmic-611763.md)
+[Original post](https://x.com/Rasmic/status/2135232441719611763) · [反推 prompt](prompts/rasmic-611763.md)
 
 one mega prompt with opus 5.6 xhigh built this game i legit was getting cooked while recording this video https://t.co/mtBIcouah2
 
@@ -444,7 +444,7 @@ https://github.com/user-attachments/assets/f8d78c4c-4675-4715-abed-a112c7c56659
 
 ### 132. @kevin_t_ngo
 
-[Original post](https://x.com/kevin_t_ngo/status/2135235385257271552) · [未找到提示词](prompts/kevin_t_ngo-271552.md)
+[Original post](https://x.com/kevin_t_ngo/status/2135235385257271552) · [反推 prompt](prompts/kevin_t_ngo-271552.md)
 
 opus 5.6 and fal were used to make this game demo, playable in the browser it's a boat ride through 8 worlds. characters modeled and animated with code and blender https://t.co/AIc
 
@@ -452,7 +452,7 @@ https://github.com/user-attachments/assets/59b4e55e-7d81-44fd-9cf4-0e3438983599
 
 ### 133. @billtheinvestor
 
-[Original post](https://x.com/billtheinvestor/status/2135226798866567519) · [未找到提示词](prompts/billtheinvestor-567519.md)
+[Original post](https://x.com/billtheinvestor/status/2135226798866567519) · [反推 prompt](prompts/billtheinvestor-567519.md)
 
 我们和AI真生活在同一个宇宙？ 我让Opus 5.6天马行空制作一个它觉得最能触动人类心灵的视频，于是它耗时约 2 小时 3 分钟，消耗约 887 万 token，制作出这个视频，并配以下文字（视频最后一句话是对人类的最后警告吗）： 在宇宙的某个地方，孔子还活着。 真的。2515 光年外，要是有人正拿望远镜看地球，看到的就是他还在赶路的样子。 950 光年外
 
@@ -460,7 +460,7 @@ https://github.com/user-attachments/assets/a75ed06b-b062-41fd-bbf8-f00a873f4baf
 
 ### 134. @iEziz
 
-[Original post](https://x.com/iEziz/status/2135226458259763390) · [未找到提示词](prompts/ieziz-763390.md)
+[Original post](https://x.com/iEziz/status/2135226458259763390) · [反推 prompt](prompts/ieziz-763390.md)
 
 طلبت من نموذج كلود opus 5.6 ان يضع مراجعتي لفيلم الأوديسة في مقطع أنميشن قصير مستمد من الأوديسة فكانت هذه النتيجة المدهشة .. وهناك مقطعين قبل هذا سأنشرها اسفل التغريدة https://t.co
 
@@ -468,7 +468,7 @@ https://github.com/user-attachments/assets/aae43cf1-9996-4791-952c-1747e557fb97
 
 ### 135. @de_nier_ai
 
-[Original post](https://x.com/de_nier_ai/status/2135226707762364726) · [未找到提示词](prompts/de_nier_ai-364726.md)
+[Original post](https://x.com/de_nier_ai/status/2135226707762364726) · [反推 prompt](prompts/de_nier_ai-364726.md)
 
 Opus5.6に、教室を作ってもらいました！ んー、これはもう、ささっと3Dアセットを自分で用意できちゃう時代がきましたね…エグぃ……😳 こちらはThree.jsです。あとでアセットをゲームエンジンに持って行って、どうなるかも検証したいと思います。 https://t.co/830VKdJPKl
 
@@ -476,7 +476,7 @@ https://github.com/user-attachments/assets/86b5f4c7-2e9c-463e-a193-8eda2f67a416
 
 ### 136. @leo114119
 
-[Original post](https://x.com/leo114119/status/2135227579908968857) · [未找到提示词](prompts/leo114119-968857.md)
+[Original post](https://x.com/leo114119/status/2135227579908968857) · [反推 prompt](prompts/leo114119-968857.md)
 
 巅峰对比：Opus 5.6 vs GPT-6.3 Astra 生成的 3D 雨夜便利店！ 上面的 Opus 5.6 格局更大，把隔壁民居、斑马线、电线杆和躲雨的三花猫全塞进去了，街角烟火气拉满。 下面的 GPT-6.3 Astra 走的是精致微缩手办风，暖光质感很稳，门口还加了个撑透明伞的小人。这波确实各有千秋，真要选的话我个人稍微偏爱上面一点，细节实在太密
 
@@ -484,7 +484,7 @@ https://github.com/user-attachments/assets/14ce635d-2dd6-40fb-9cee-086ccb3d7eca
 
 ### 137. @mukuarchives
 
-[Original post](https://x.com/mukuarchives/status/2135226955347943509) · [未找到提示词](prompts/mukuarchives-943509.md)
+[Original post](https://x.com/mukuarchives/status/2135226955347943509) · [反推 prompt](prompts/mukuarchives-943509.md)
 
 claude opus 5.6 is fucking insane i typed on my desk, just my fingers hitting the table and gave claude the video and asked what i typed... > it read my fingers and accurately gues
 
@@ -492,7 +492,7 @@ https://github.com/user-attachments/assets/9d273fe8-b73e-4fdf-9de5-3fc80fe4abda
 
 ### 138. @eter_inquirer
 
-[Original post](https://x.com/eter_inquirer/status/2135226576602300484) · [未找到提示词](prompts/eter_inquirer-300484.md)
+[Original post](https://x.com/eter_inquirer/status/2135226576602300484) · [反推 prompt](prompts/eter_inquirer-300484.md)
 
 2027 will be the year of video this is proof - made with Blender Opus 5.6 vs 5.5 is like a 100X difference https://t.co/I4wpQBCIU3
 
@@ -500,7 +500,7 @@ https://github.com/user-attachments/assets/b5ed1b3a-eafc-4b9f-bfac-7af763a17276
 
 ### 139. @MianSasil9Raim
 
-[Original post](https://x.com/MianSasil9Raim/status/2135234561709941221) · [未找到提示词](prompts/miansasil9raim-941221.md)
+[Original post](https://x.com/MianSasil9Raim/status/2135234561709941221) · [反推 prompt](prompts/miansasil9raim-941221.md)
 
 @AnthropicAI opus 5.6 은 혁명이다 그들의 기술이 너무 뛰어나 쥐줌마 야구게임이 만들어졌다 https://t.co/xBgsB5kpp3
 
@@ -508,7 +508,7 @@ https://github.com/user-attachments/assets/80c52ca8-6a81-4bcc-9a26-934278e4665a
 
 ### 140. @0xtobiet_
 
-[Original post](https://x.com/0xtobiet_/status/2135237344240226717) · [未找到提示词](prompts/0xtobiet_-226717.md)
+[Original post](https://x.com/0xtobiet_/status/2135237344240226717) · [反推 prompt](prompts/0xtobiet_-226717.md)
 
 gave Opus 5.6 a simple prompt to make a sailing pirate ship with real sea wave physics what's impressive is how it made and rendered this on a device with no graphics card https://
 
@@ -536,7 +536,7 @@ https://github.com/user-attachments/assets/e97832db-a96b-42e5-831a-c7cee788e82c
 
 ### 143. @aigeboku
 
-[Original post](https://x.com/aigeboku/status/2135227008456286556) · [未找到提示词](prompts/aigeboku-286556.md)
+[Original post](https://x.com/aigeboku/status/2135227008456286556) · [反推 prompt](prompts/aigeboku-286556.md)
 
 Opus5.6でGTA風のゲームPR作らせたんだけどしゅごい😎笑 もちろんプレイできるyo！ まだ制作途中… https://t.co/K2QHPmZDOx
 
@@ -544,7 +544,7 @@ https://github.com/user-attachments/assets/b71e63d1-3e39-4132-a091-1e3040fa0c98
 
 ### 144. @kale243222
 
-[Original post](https://x.com/kale243222/status/2135228304278147524) · [未找到提示词](prompts/kale243222-147524.md)
+[Original post](https://x.com/kale243222/status/2135228304278147524) · [反推 prompt](prompts/kale243222-147524.md)
 
 Opus 5.6 确实猛，10 分钟就用纯代码搓出了这么一个 3D 空战游戏。 结果一看额度，直接干掉了我 12% 的 pro 周额度。 这还是在双倍额度的情况下😂 https://t.co/znZ2POJN37
 
@@ -552,7 +552,7 @@ https://github.com/user-attachments/assets/3b9e17bd-800e-4e39-a05b-b638aea28e03
 
 ### 145. @soeda00078
 
-[Original post](https://x.com/soeda00078/status/2135227426309550253) · [未找到提示词](prompts/soeda00078-550253.md)
+[Original post](https://x.com/soeda00078/status/2135227426309550253) · [反推 prompt](prompts/soeda00078-550253.md)
 
 ソニーのFEレンズ61本を 焦点距離順に並べた図解動画ができた 広角8mmから超望遠800mmまで 最後の一覧表は一時停止で見られます 作ったのはClaude Opus 5.6 https://t.co/JQzqd4CKMJ
 
@@ -560,7 +560,7 @@ https://github.com/user-attachments/assets/06388c16-7dfb-4f06-9be1-8fd6ba4463f7
 
 ### 146. @oiharshit
 
-[Original post](https://x.com/oiharshit/status/2135232713632395650) · [未找到提示词](prompts/oiharshit-395650.md)
+[Original post](https://x.com/oiharshit/status/2135232713632395650) · [反推 prompt](prompts/oiharshit-395650.md)
 
 Opus 5.6 is genuinely unreal You can literally one-shot mobile components like these in code now https://t.co/DTLgRXsEAw
 
@@ -1334,7 +1334,7 @@ https://github.com/user-attachments/assets/3bc34b16-a856-46ef-b428-b0d12b6d7530
 1. Prefer the prompt text the creator published in the post, a reply, a long note, or a linked thread.
 2. Reproduce it verbatim and link the source.
 3. When the creator did not publish the prompt, infer one from the video frames and label it 反推 prompt, so it is never presented as the creator's original text.
-4. Hourly additions after the first 100 do not add inferred prompts. If the creator did not publish a prompt, the case is marked 未找到提示词.
+4. The same rule applies to every case, including the hourly additions after the first 100: when no creator-published prompt exists, the case gets a prompt inferred from the video frames, labeled 反推 prompt.
 
 ## Contribute
 

@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:47 (北京时间)
 - **Metrics:** 381 views · 5 likes · 0 reposts · 1 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 作者在原帖里只概括了要求：「要疯狂，要高质量，外行也能看懂，用什么技术随它」，并提到一百万颗球、橙色球、Python 和自写 GPU 流体模拟。下面的分镜由这些信息和三张抽帧扩写；时长、声音为建议。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 作者在原帖里只概括了要求：「要疯狂，要高质量，外行也能看懂，用什么技术随它」，并提到一百万颗球、橙色球、Python 和自写 GPU 流体模拟。下面的分镜由这些信息和三张抽帧扩写；时长、声音为建议。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 做一条让人看了会倒吸一口气的短片。要疯狂，要高质量，外行也能一眼看懂。用什么技术随你。

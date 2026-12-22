@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 04:16 (北京时间)
 - **Metrics:** 491 views · 1 likes · 0 reposts · 1 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 尺・コマ数・ブロック数・Three.js／Python 音声合成は投稿本文、画面の文言と数値は抽出フレームに基づく。フレーム間のつなぎと音の演出は推測。数値の正確性は未検証。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 尺・コマ数・ブロック数・Three.js／Python 音声合成は投稿本文、画面の文言と数値は抽出フレームに基づく。フレーム間のつなぎと音の演出は推測。数値の正確性は未検証。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Claude Opus 5.6 の登場を紹介する、19.5秒の日本語解説動画を作ってください。1920×1080、30fps、全585フレーム、BGMと効果音付きのMP4で納品してください。

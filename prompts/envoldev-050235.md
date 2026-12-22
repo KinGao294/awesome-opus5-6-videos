@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 07:00 (北京时间)
 - **Metrics:** 5,771 views · 29 likes · 4 reposts · 10 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a 2x2 comparison of four models on the same task, which the post calls "Emerald Wave". This prompt is for the single scene, not the comparison layout. The rendering technology is not stated in the available text; Three.js is a guess.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a 2x2 comparison of four models on the same task, which the post calls "Emerald Wave". This prompt is for the single scene, not the comparison layout. The rendering technology is not stated in the available text; Three.js is a guess.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Create "Emerald Wave": a 25 second cinematic shot of a surfer riding a perfect barrel off a tropical island. Real-time 3D in Three.js, everything procedural, no external assets.

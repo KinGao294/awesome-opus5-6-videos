@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:55 (北京时间)
 - **Metrics:** 71 views · 1 likes · 0 reposts · 1 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a 2:41 vertical talking-head news short. The presenter is real camera footage and the clips shown above them are other people's posts, two of them labelled "Created by Claude Opus 5.6". The prompt therefore covers the edit and assumes the footage is supplied.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a 2:41 vertical talking-head news short. The presenter is real camera footage and the clips shown above them are other people's posts, two of them labelled "Created by Claude Opus 5.6". The prompt therefore covers the edit and assumes the footage is supplied.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Edit my talking-head recording into a vertical news short about the Claude Opus 5.6 release. 720x1280, about 2 minutes 40 seconds. I'm giving you the camera footage and a folder of post clips with their author names, handles and avatars. Use HTML for the graphics and ffmpeg for the assembly.

@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 09:02 (北京时间)
 - **Metrics:** 59 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. Only the preview image was available (no video frames), so camera movement, timing beyond the 44.8 second length, and sound are guesses. The post says Opus built every 3D model in the scene itself, at max effort, in about 5 hours.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. Only the preview image was available (no video frames), so camera movement, timing beyond the 44.8 second length, and sound are guesses. The post says Opus built every 3D model in the scene itself, at max effort, in about 5 hours.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make a photorealistic 45 second onboard shot from inside a rally car on a wet autumn stage. Build every 3D model in the scene yourself. No downloaded assets, no AI video or image generators. Use Blender with Cycles and render to 1920x1080 MP4.

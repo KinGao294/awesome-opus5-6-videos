@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-17 20:36 (北京时间)
 - **Metrics:** 86 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video compares two Blender sculpts; this prompt targets the top panel. The author puts its "Opus 5.6" label in quotation marks, so that attribution is unconfirmed. The step order follows the small on-screen captions ("Pull a sphere into a sponge block", "Shape the nose and carve the smile", "Inspect the clay"); steps between them are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video compares two Blender sculpts; this prompt targets the top panel. The author puts its "Opus 5.6" label in quotation marks, so that attribution is unconfirmed. The step order follows the small on-screen captions ("Pull a sphere into a sponge block", "Shape the nose and carve the smile", "Inspect the clay"); steps between them are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Here is a reference render of SpongeBob sitting down. Recreate him in Blender as a sculpt, matching the reference as closely as you can, and record the whole process as a video.

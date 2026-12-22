@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:41 (北京时间)
 - **Metrics:** 98 views · 4 likes · 1 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The author calls it "a light prompt", so this is kept short. The post mentions a beat, but only still frames were reviewed, so the music direction and the duration are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The author calls it "a light prompt", so this is kept short. The post mentions a beat, but only still frames were reviewed, so the music direction and the duration are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make me a 20-second pixel art music video, square, all in code, with an original beat you synthesize yourself.

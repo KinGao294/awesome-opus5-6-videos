@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:18 (北京时间)
 - **Metrics:** 345 views · 9 likes · 0 reposts · 4 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a side-by-side recording of two models solving a puzzle, so the prompt below is the task each model was probably given, not a request to render the video. The split screen, labels, timer and piece counter look like they were added for the comparison.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a side-by-side recording of two models solving a puzzle, so the prompt below is the task each model was probably given, not a request to render the video. The split screen, labels, timer and piece counter look like they were added for the comparison.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 There is a 144-piece jigsaw puzzle open on the screen. Solve it.

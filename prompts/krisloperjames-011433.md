@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-18 12:11 (北京时间)
 - **Metrics:** 955 views · 15 likes · 7 reposts · 7 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a stacked comparison (GPT-6.3 Astra on top, "Claude Opus 5.6 (routed)" below); this prompt describes the scene both panels share. That the car was supplied as a ready-made model is an assumption based on "same car" in the post. Duration is a suggestion.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a stacked comparison (GPT-6.3 Astra on top, "Claude Opus 5.6 (routed)" below); this prompt describes the scene both panels share. That the car was supplied as a ready-made model is an assumption based on "same car" in the post. Duration is a suggestion.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Using the attached car model (white off-road sports coupe, black centre stripe, gold multi-spoke wheels, chunky tyres, roof rack with strapped luggage), build a cinematic driving film in Three.js. About 20 seconds, looping, running in real time in the browser.

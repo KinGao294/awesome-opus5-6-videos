@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:53 (北京时间)
 - **Metrics:** 52 views · 2 likes · 0 reposts · 2 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The original overlays simulated gaze lines and invented thoughts on real interview footage of two actors, with a joke about where they look. This version deliberately departs from the video: it keeps the format, layout and timing but uses two fictional animated characters and a harmless punchline.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The original overlays simulated gaze lines and invented thoughts on real interview footage of two actors, with a joke about where they look. This version deliberately departs from the video: it keeps the format, layout and timing but uses two fictional animated characters and a harmless punchline.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make a 12 second vertical comedy clip called "Mind Reader", 1080x1350. A fake analysis tool tracks where two people look during an interview and reads their thoughts. Build all of it in code and render to MP4.

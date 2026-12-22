@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 06:22 (北京时间)
 - **Metrics:** 82 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post itself describes the brief: one prompt, Three.js and WebGL only, monochrome look, a Forza Horizon x Batman Arkham Knight gameplay loop, plus a cinematic trailer. The rest comes from three frames of the 30 second trailer; gameplay controls are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post itself describes the brief: one prompt, Three.js and WebGL only, monochrome look, a Forza Horizon x Batman Arkham Knight gameplay loop, plus a cinematic trailer. The rest comes from three frames of the 30 second trailer; gameplay controls are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make a complete open-world driving game in Three.js and WebGL only, then cut a 30 second cinematic trailer from it. No external models, textures or game engines. Everything is built in code.

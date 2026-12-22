@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-20 08:06 (北京时间)
 - **Metrics:** 443 views · 1 likes · 1 reposts · 1 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 原片是一条 AI 新闻日报，画面标注「素材来自网络」，由多段网络素材、对比录屏和推文截图加字幕剪成；原帖也没有说它由 Opus 5.6 生成，Opus 5.6 只是新闻话题。因此这里推测的是「制作同类日报视频」的提示词。新闻要点取自原帖，未核实；配音、时长为建议。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 原片是一条 AI 新闻日报，画面标注「素材来自网络」，由多段网络素材、对比录屏和推文截图加字幕剪成；原帖也没有说它由 Opus 5.6 生成，Opus 5.6 只是新闻话题。因此这里推测的是「制作同类日报视频」的提示词。新闻要点取自原帖，未核实；配音、时长为建议。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 帮我做一条 AI 日报短视频，横屏 16:9，1080p，90 秒左右，中文配音加字幕。素材我放在 assets 文件夹，包括各家演示视频、对比录屏和推文截图，用代码完成剪辑、包装和合成。

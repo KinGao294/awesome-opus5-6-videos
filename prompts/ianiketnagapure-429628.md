@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-18 19:51 (北京时间)
 - **Metrics:** 415 views · 1 likes · 1 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says it was built with one prompt in three.js, without Blender. The fighters, setting and effects come from the frames; the choreography between them and the duration are inferred.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says it was built with one prompt in three.js, without Blender. The fighters, setting and effects come from the frames; the choreography between them and the duration are inferred.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build a cinematic anime-style fight scene in three.js. No Blender, no imported models, everything generated in code. Vertical 9:16, about 20 seconds.

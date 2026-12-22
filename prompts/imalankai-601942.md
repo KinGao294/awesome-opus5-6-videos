@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-15 19:03 (北京时间)
 - **Metrics:** 51 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 作者在原帖中说明该视频用 Gemini + Blender 制作，并非 Opus 5.6 作品（画面副标题也写着 "Built with Antigravity"）；下文是为了用 Opus 5.6 复现同类效果而写的提示词。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 作者在原帖中说明该视频用 Gemini + Blender 制作，并非 Opus 5.6 作品（画面副标题也写着 "Built with Antigravity"）；下文是为了用 Opus 5.6 复现同类效果而写的提示词。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 用 Blender 建模、three.js 展示，做一个可以在网页里交互的体素城堡微缩景观，名字叫「AURELIA KEEP」，副标题 "The citadel above the lake"。

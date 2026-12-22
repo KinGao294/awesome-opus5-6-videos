@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 07:28 (北京时间)
 - **Metrics:** 42 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 原帖是 Opus 5.6 / Sonnet 5.6 的发布新闻，视频看起来是品牌宣传片，没有证据表明由 Opus 5.6 生成；三张抽帧较抽象，镜头之间的衔接为推测。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 原帖是 Opus 5.6 / Sonnet 5.6 的发布新闻，视频看起来是品牌宣传片，没有证据表明由 Opus 5.6 生成；三张抽帧较抽象，镜头之间的衔接为推测。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Crie um filme curto de lançamento para o Claude, com cara de colagem de arquivo científico: abstrato, tátil e hipnótico, sem narração e sem texto explicativo.

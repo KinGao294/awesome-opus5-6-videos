@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-17 14:25 (北京时间)
 - **Metrics:** 209 views · 1 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. According to the post, this video was made by GPT 6.3 Astra, not Opus 5.6; Opus 5.6 is the subject of the intro. The prompt is written so it can be given to Opus 5.6 to make a similar video. Duration, sound and the shots between the three frames are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. According to the post, this video was made by GPT 6.3 Astra, not Opus 5.6; Opus 5.6 is the subject of the intro. The prompt is written so it can be given to Opus 5.6 to make a similar video. Duration, sound and the shots between the three frames are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Create a cinematic release intro for Claude Opus 5.6, about 20 seconds long, made entirely in code. No stock footage, no AI image or video models.

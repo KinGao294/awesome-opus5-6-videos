@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 03:36 (北京时间)
 - **Metrics:** 541,313 views · 3,812 likes · 134 reposts · 355 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The clip is a sped-up computer-use recording, not a generated animation. The prompt therefore covers the puzzle task plus the side-by-side edit; the split screen may have been made separately.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The clip is a sped-up computer-use recording, not a generated animation. The prompt therefore covers the puzzle task plus the side-by-side edit; the split screen may have been made separately.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 There is a 144-piece jigsaw puzzle open on this computer. The pieces are scattered over a dark table. Solve it using only the screen and the mouse: take screenshots, look at the pieces, drag them into place. Don't read the page source, call the app's internals or script the solution.

@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 04:54 (北京时间)
 - **Metrics:** 95,756 views · 223 likes · 9 reposts · 129 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says all three models got the same one-shot alpine prompt, which was not in the material available here. This describes the shared scene, leaning on the Opus 5.6 panel, and leaves out the comparison layout.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says all three models got the same one-shot alpine prompt, which was not in the material available here. This describes the shared scene, leaning on the Opus 5.6 panel, and leaves out the comparison layout.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Create a cinematic 3D scene in three.js: a red Swiss-style rotary snowplow train clearing a mountain railway in the Alps. One shot at it, single HTML file, everything procedural, no external assets. 25-second loop.

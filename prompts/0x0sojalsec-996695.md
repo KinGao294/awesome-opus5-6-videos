@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:41 (北京时间)
 - **Metrics:** 324 views · 1 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The scene closely matches the rain race clip whose partial prompt @alexalbert__ published, so this may be a repost of that video. The shot details below come from the frames; duration, sound and toolchain are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The scene closely matches the rain race clip whose partial prompt @alexalbert__ published, so this may be a repost of that video. The shot details below come from the frames; duration, sound and toolchain are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make a 30 second clip of two invented open-wheel cars fighting for the win on the last lap, at night, in heavy rain. It should look like a real TV broadcast of the race. Build everything in code: cars, track, rain, spray, crowd and sound. Blender and other open-source tools are fine, no stock footage and no AI video models.

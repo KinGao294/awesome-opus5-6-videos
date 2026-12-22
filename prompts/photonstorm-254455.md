@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:47 (北京时间)
 - **Metrics:** 61 views · 2 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The author says it was one prompt with zero creative direction, so the real prompt was probably much shorter and did not specify this theme. The sun/ages-of-history idea is read from three frames and the "Daylight Saving" end card; the rules are a guess.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The author says it was one prompt with zero creative direction, so the real prompt was probably much shorter and did not specify this theme. The sun/ages-of-history idea is read from three frames and the "Daylight Saving" end card; the rules are a guess.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make Pong. But take it somewhere nobody expects. One browser game, fully playable, built and finished in one go.

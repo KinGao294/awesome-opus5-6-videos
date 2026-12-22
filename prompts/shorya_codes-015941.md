@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-19 17:08 (北京时间)
 - **Metrics:** 575 views · 8 likes · 0 reposts · 2 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post only says "Opus 5.6 x Blender" and "A robbery scene". No people appear in the three sampled frames, so the prompt tells the robbery through the space; the shot order follows the frames and the duration is a suggestion.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post only says "Opus 5.6 x Blender" and "A robbery scene". No people appear in the three sampled frames, so the prompt tells the robbery through the space; the shot order follows the frames and the duration is a suggestion.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Create a bank robbery scene in Blender. Tell it entirely through the camera moving through the building, first person, one continuous take, about 20 seconds. No characters on screen: the crew has just been here.

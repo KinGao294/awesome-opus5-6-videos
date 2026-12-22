@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 04:53 (北京时间)
 - **Metrics:** 1,638 views · 11 likes · 2 reposts · 6 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post has two 10-second videos, one from Opus 5.6 and one from GPT-6.3 Astra, made with the same prompt. The sampled frames come from one of them and carry no model label, so it is not certain which model made it. The use of Three.js is an assumption.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post has two 10-second videos, one from Opus 5.6 and one from GPT-6.3 Astra, made with the same prompt. The sampled frames come from one of them and carry no model label, so it is not certain which model made it. The use of Three.js is an assumption.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build an interactive isometric city diorama in Three.js, in a single HTML file. One shot, make it feel finished.

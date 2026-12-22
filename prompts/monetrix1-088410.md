@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-15 23:14 (北京时间)
 - **Metrics:** 532 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video stacks two models (Astra 6.3 top, Opus 5.6 bottom), each with the reference on the left and the build on the right; this prompt targets the Opus 5.6 panel. The build stages come from the on-screen captions ("block-in: 76/106 balls of clay", "fit: pull out what is missing, +1269 blobs", "final sculpt, 360°").
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video stacks two models (Astra 6.3 top, Opus 5.6 bottom), each with the reference on the left and the build on the right; this prompt targets the Opus 5.6 panel. The build stages come from the on-screen captions ("block-in: 76/106 balls of clay", "fit: pull out what is missing, +1269 blobs", "final sculpt, 360°").
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Sculpt this character in Blender. The attached turntable is the reference; match it from every angle.

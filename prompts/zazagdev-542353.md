@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:51 (北京时间)
 - **Metrics:** 50 views · 1 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a side-by-side comparison of Claude Opus 5.6 and Gemini 4 Neon; this prompt targets the scene itself, mainly the Opus 5.6 side, not the split-screen edit.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a side-by-side comparison of Claude Opus 5.6 and Gemini 4 Neon; this prompt targets the scene itself, mainly the Opus 5.6 side, not the split-screen edit.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build an explorable 3D underwater world in the browser with three.js: the ruins of a sunken ancient city, reclaimed by the sea.

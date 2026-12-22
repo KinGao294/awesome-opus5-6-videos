@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:51 (北京时间)
 - **Metrics:** 50 views · 1 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 做一段中世纪攻城大战的 3D 过场动画，要有 3A 游戏开场 CG 的规模和完成度。

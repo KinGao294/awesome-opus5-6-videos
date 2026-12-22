@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-17 04:09 (北京时间)
 - **Metrics:** 21,137 views · 249 likes · 9 reposts · 119 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post only says it was made in Roblox Studio and tags ElevenLabs; the order of events between the sampled shots and the audio directions are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post only says it was made in Roblox Studio and tags ElevenLabs; the order of events between the sampled shots and the audio directions are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build a cinematic first-person cutscene in Roblox Studio, about 80 seconds, where an ordinary evening on a farm turns into the end of the world. Do all of it with Luau scripts, parts, meshes, particles, beams and lighting. No pre-rendered video.

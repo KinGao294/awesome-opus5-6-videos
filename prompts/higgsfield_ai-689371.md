@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 05:35 (北京时间)
 - **Metrics:** 115,966 views · 1,859 likes · 307 reposts · 977 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. Tools, workflow and scale (Higgsfield MCP, Blender, Unreal Engine, 779 NPCs, custom vehicle physics) come from the post text; the setting and HUD come from the frames. Place and mission names are read off the HUD.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. Tools, workflow and scale (Higgsfield MCP, Blender, Unreal Engine, 779 NPCs, custom vehicle physics) come from the post text; the setting and HUD come from the frames. Place and mission names are read off the HUD.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build a playable AAA-quality open-world courier game in Unreal Engine, then capture a 35-second gameplay trailer from it.

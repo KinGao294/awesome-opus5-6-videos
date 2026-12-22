@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:46 (北京时间)
 - **Metrics:** 1,304 views · 16 likes · 1 reposts · 9 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. Film süresi (27 saniye, 1620 kare), etiketler ve karşılaştırma düzeni karelerdeki yazılardan alındı. Videodaki sonuçlar C++ için 1,1 kat hız ve 2,1 kat daha az RAM; istemde bunlar bilerek verilmedi, çünkü ölçülmeleri gerekiyor. Filmin kareler arasındaki akışı tahmindir.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. Film süresi (27 saniye, 1620 kare), etiketler ve karşılaştırma düzeni karelerdeki yazılardan alındı. Videodaki sonuçlar C++ için 1,1 kat hız ve 2,1 kat daha az RAM; istemde bunlar bilerek verilmedi, çünkü ölçülmeleri gerekiyor. Filmin kareler arasındaki akışı tahmindir.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Three.js yerine kendi C++ motorumuzla render almak gerçekten mantıklı mı, bunu test edelim. Aynı filmi iki tarafta da yap, ölç, sonra sonucu anlatan kısa bir karşılaştırma videosu hazırla.

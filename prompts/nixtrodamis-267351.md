@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 04:57 (北京时间)
 - **Metrics:** 143 views · 1 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video compares Opus 5.6 (top) with Opus 5.5 (bottom), both labeled Claude Code at xhigh effort; this prompt describes the Opus 5.6 half. The use of Three.js is a guess.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video compares Opus 5.6 (top) with Opus 5.5 (bottom), both labeled Claude Code at xhigh effort; this prompt describes the Opus 5.6 half. The use of Three.js is a guess.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Create a photorealistic campfire in the desert at night as a real-time 3D scene in the browser with Three.js. Everything procedural, no downloaded models or textures.

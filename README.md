@@ -1,12 +1,12 @@
 # Awesome Opus 5.6 Videos
 
-Viral videos people made with **Claude Opus 5.6**, collected from X, each with a prompt: the creator's published one where it exists, otherwise one inferred from the video frames and labeled 根据画面推测.
+Viral videos people made with **Claude Opus 5.6**, collected from X, each with a prompt: the creator's published one where it exists, otherwise one inferred from the video frames and labeled 反推 prompt.
 
 This repo is inspired by the structure of [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos), but focuses on Opus 5.6 cases only. No third-party promo content.
 
 - **100 video demo cases** in [data/videos.json](data/videos.json) (sorted by views): 13 with the creator's published prompt, 87 with a prompt inferred from the video frames
 - **100** prompt files in [prompts/](prompts/): **13** published by the creators (**4** of them marked as partial prompts) and **87** inferred
-- Every inferred prompt is labeled **根据画面推测** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
+- Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Metrics pulled from the X public API on **2026-12-22** (Beijing time)
 - The video files are stored in this repo under [`assets/videos/`](assets/videos/) as MP4 (H.264). In the **Videos** section below, each case shows a frame from its video; click the frame or the file link to open the MP4.
 
@@ -158,15 +158,15 @@ Each preview links to the MP4 stored in this repo. Click the preview or the file
 [Video 2 file: assets/videos/13-jun1228909-126917-2.mp4](assets/videos/13-jun1228909-126917-2.mp4)
 
 
-## Cases with inferred prompts (根据画面推测)
+## Cases with reverse-engineered prompts (反推 prompt)
 
-The creators of these 87 cases did not publish their prompts. Each prompt linked here was inferred from the video frames and is labeled 根据画面推测; it is not the creator's original text. The videos are stored in [`assets/videos/`](assets/videos/) and shown below.
+The creators of these 87 cases did not publish their prompts. Each prompt linked here was inferred from the video frames and is labeled 反推 prompt; it is not the creator's original text. The videos are stored in [`assets/videos/`](assets/videos/) and shown below.
 
 ### 1. [@claudeai](https://x.com/claudeai/status/2135097194029949001)
 
 Opus 5.6 is much better than Opus 5.5 at building simulations and visualizations. Here, it…
 
-提示词：[根据画面推测](prompts/claudeai-949001.md)
+提示词：[反推 prompt](prompts/claudeai-949001.md)
 
 [![claudeai-949001](assets/videos/02-claudeai-949001.jpg)](assets/videos/02-claudeai-949001.mp4)
 
@@ -176,7 +176,7 @@ Opus 5.6 is much better than Opus 5.5 at building simulations and visualizations
 
 Opus 5.6’s improvements in vision and spatial awareness also apply to computer use. We ask…
 
-提示词：[根据画面推测](prompts/claudeai-324682.md)
+提示词：[反推 prompt](prompts/claudeai-324682.md)
 
 [![claudeai-324682](assets/videos/04-claudeai-324682.jpg)](assets/videos/04-claudeai-324682.mp4)
 
@@ -186,7 +186,7 @@ Opus 5.6’s improvements in vision and spatial awareness also apply to computer
 
 Some early experiments with Claude Opus 5.6 and Claude Sonnet 5.6: 26 letters teach themse…
 
-提示词：[根据画面推测](prompts/claudeai-155910.md)
+提示词：[反推 prompt](prompts/claudeai-155910.md)
 
 [![claudeai-155910](assets/videos/05-claudeai-155910.jpg)](assets/videos/05-claudeai-155910.mp4)
 
@@ -196,7 +196,7 @@ Some early experiments with Claude Opus 5.6 and Claude Sonnet 5.6: 26 letters te
 
 I made a thing (well, Opus 5.6 made a thing) https://t.co/bqkWRw4Psq
 
-提示词：[根据画面推测](prompts/theo-366451.md)
+提示词：[反推 prompt](prompts/theo-366451.md)
 
 [![theo-366451](assets/videos/06-theo-366451.jpg)](assets/videos/06-theo-366451.mp4)
 
@@ -206,7 +206,7 @@ I made a thing (well, Opus 5.6 made a thing) https://t.co/bqkWRw4Psq
 
 I had early access to Claude Opus 5.6 This ant sim absolutely mogged Astra 6.3 and made me…
 
-提示词：[根据画面推测](prompts/forwardeditor-865833.md)
+提示词：[反推 prompt](prompts/forwardeditor-865833.md)
 
 [![forwardeditor-865833](assets/videos/07-forwardeditor-865833.jpg)](assets/videos/07-forwardeditor-865833.mp4)
 
@@ -216,7 +216,7 @@ I had early access to Claude Opus 5.6 This ant sim absolutely mogged Astra 6.3 a
 
 Claude Opus 5.6 + Higgsfield MCP + Blender + Unreal Engine = AAA-level open-world game > C…
 
-提示词：[根据画面推测](prompts/higgsfield_ai-689371.md)
+提示词：[反推 prompt](prompts/higgsfield_ai-689371.md)
 
 [![higgsfield_ai-689371](assets/videos/08-higgsfield_ai-689371-2.jpg)](assets/videos/08-higgsfield_ai-689371-2.mp4)
 
@@ -230,7 +230,7 @@ Claude Opus 5.6 + Higgsfield MCP + Blender + Unreal Engine = AAA-level open-worl
 
 ok this gap is not normal ran Opus 5.6, Astra and Fable 5.2 on the same alpine prompt, one…
 
-提示词：[根据画面推测](prompts/ridark_eth-810666.md)
+提示词：[反推 prompt](prompts/ridark_eth-810666.md)
 
 [![ridark_eth-810666](assets/videos/09-ridark_eth-810666.jpg)](assets/videos/09-ridark_eth-810666.mp4)
 
@@ -240,7 +240,7 @@ ok this gap is not normal ran Opus 5.6, Astra and Fable 5.2 on the same alpine p
 
 Opus 5.6 created this, THIS IS NOT A VIDEO. Opus 5.6 COOKED. Let's see ADA create this. ht…
 
-提示词：[根据画面推测](prompts/rezait00-976608.md)
+提示词：[反推 prompt](prompts/rezait00-976608.md)
 
 [![rezait00-976608](assets/videos/10-rezait00-976608.jpg)](assets/videos/10-rezait00-976608.mp4)
 
@@ -250,7 +250,7 @@ Opus 5.6 created this, THIS IS NOT A VIDEO. Opus 5.6 COOKED. Let's see ADA creat
 
 🚨OPUS 5.6 VS ASTRA 6.3: GLASS POOL Opus 5.6 ➜⏱1 hr 24 min ➜💰$13.82 Astra 6.3 ➜⏱36 min ➜💰$1…
 
-提示词：[根据画面推测](prompts/mrtacticalx-452937.md)
+提示词：[反推 prompt](prompts/mrtacticalx-452937.md)
 
 [![mrtacticalx-452937](assets/videos/12-mrtacticalx-452937.jpg)](assets/videos/12-mrtacticalx-452937.mp4)
 
@@ -260,7 +260,7 @@ Opus 5.6 created this, THIS IS NOT A VIDEO. Opus 5.6 COOKED. Let's see ADA creat
 
 🚨😨😱！！！Opus 5.6 这也太牛逼了吧？！ 有人拿 GPT-6.3 Astra 和 Opus 5.6 同一张参考图、同一个提示词，丢进 Blender 雕同一个角色💥 Ast…
 
-提示词：[根据画面推测](prompts/paopaolord-900441.md)
+提示词：[反推 prompt](prompts/paopaolord-900441.md)
 
 [![paopaolord-900441](assets/videos/13-paopaolord-900441.jpg)](assets/videos/13-paopaolord-900441.mp4)
 
@@ -270,7 +270,7 @@ Opus 5.6 created this, THIS IS NOT A VIDEO. Opus 5.6 COOKED. Let's see ADA creat
 
 New Claude OPUS 5.6 made me THIS. UNBELIEVABLE All this in ROBLOX STUDIO #ROBLOX #RobloxDe…
 
-提示词：[根据画面推测](prompts/raredropstudio-576519.md)
+提示词：[反推 prompt](prompts/raredropstudio-576519.md)
 
 [![raredropstudio-576519](assets/videos/15-raredropstudio-576519.jpg)](assets/videos/15-raredropstudio-576519.mp4)
 
@@ -280,7 +280,7 @@ New Claude OPUS 5.6 made me THIS. UNBELIEVABLE All this in ROBLOX STUDIO #ROBLOX
 
 this is why Anthropic hasn't released Opus 5.6 5 iteration, 18 mechanics with the Astra 6.…
 
-提示词：[根据画面推测](prompts/0xtobiet_-734900.md)
+提示词：[反推 prompt](prompts/0xtobiet_-734900.md)
 
 [![0xtobiet_-734900](assets/videos/16-0xtobiet_-734900.jpg)](assets/videos/16-0xtobiet_-734900.mp4)
 
@@ -290,7 +290,7 @@ this is why Anthropic hasn't released Opus 5.6 5 iteration, 18 mechanics with th
 
 What if even Opus 5.6 can't beat Astra 6.3? Astra 6.3 keeps pushing its limits. Better gra…
 
-提示词：[根据画面推测](prompts/pr0mptcat-534382.md)
+提示词：[反推 prompt](prompts/pr0mptcat-534382.md)
 
 [![pr0mptcat-534382](assets/videos/17-pr0mptcat-534382.jpg)](assets/videos/17-pr0mptcat-534382.mp4)
 
@@ -300,7 +300,7 @@ What if even Opus 5.6 can't beat Astra 6.3? Astra 6.3 keeps pushing its limits. 
 
 Opus 5.6 built a fire-breathing 3D dragon for $0.92 in under 6 minutes. Opus 5.5 spent $2.…
 
-提示词：[根据画面推测](prompts/retrochainer-273152.md)
+提示词：[反推 prompt](prompts/retrochainer-273152.md)
 
 [![retrochainer-273152](assets/videos/18-retrochainer-273152-2.jpg)](assets/videos/18-retrochainer-273152-2.mp4)
 
@@ -314,7 +314,7 @@ Opus 5.6 built a fire-breathing 3D dragon for $0.92 in under 6 minutes. Opus 5.5
 
 No way, Opus 5.6 made this!! 🤯 Everything you are seeing is generated in code by Opus 5.6.…
 
-提示词：[根据画面推测](prompts/bhavani_00007-236584.md)
+提示词：[反推 prompt](prompts/bhavani_00007-236584.md)
 
 [![bhavani_00007-236584](assets/videos/19-bhavani_00007-236584.jpg)](assets/videos/19-bhavani_00007-236584.mp4)
 
@@ -324,7 +324,7 @@ No way, Opus 5.6 made this!! 🤯 Everything you are seeing is generated in code
 
 我是真的绷不住🤣 6.3Astra 才出来几天坟头草已经长起来了😅 GPT 6.3Astra Vs Claude Opus 5.6 Opus 5.6 细节还可以 等一手 Fable…
 
-提示词：[根据画面推测](prompts/dav338876-956677.md)
+提示词：[反推 prompt](prompts/dav338876-956677.md)
 
 [![dav338876-956677](assets/videos/20-dav338876-956677.jpg)](assets/videos/20-dav338876-956677.mp4)
 
@@ -334,7 +334,7 @@ No way, Opus 5.6 made this!! 🤯 Everything you are seeing is generated in code
 
 Opus 5.6 vs Sonnet 5.6 vs 𝗚𝗣𝗧-𝟲.𝟯 𝗔𝘀𝘁𝗿𝗮 vs Fable 5.2 🌊 Opus 5.6 is finally out, and it kil…
 
-提示词：[根据画面推测](prompts/envoldev-050235.md)
+提示词：[反推 prompt](prompts/envoldev-050235.md)
 
 [![envoldev-050235](assets/videos/21-envoldev-050235.jpg)](assets/videos/21-envoldev-050235.mp4)
 
@@ -344,7 +344,7 @@ Opus 5.6 vs Sonnet 5.6 vs 𝗚𝗣𝗧-𝟲.𝟯 𝗔𝘀𝘁𝗿𝗮 vs Fable 5
 
 I still don’t understand why people aren’t paying attention to this market. Literally, the…
 
-提示词：[根据画面推测](prompts/unvint-599732.md)
+提示词：[反推 prompt](prompts/unvint-599732.md)
 
 [![unvint-599732](assets/videos/22-unvint-599732-2.jpg)](assets/videos/22-unvint-599732-2.mp4)
 
@@ -358,7 +358,7 @@ I still don’t understand why people aren’t paying attention to this market. 
 
 Opus 5.6 release will break the internet!! someone made this video on human evolution thro…
 
-提示词：[根据画面推测](prompts/0xtobiet_-131635.md)
+提示词：[反推 prompt](prompts/0xtobiet_-131635.md)
 
 [![0xtobiet_-131635](assets/videos/23-0xtobiet_-131635.jpg)](assets/videos/23-0xtobiet_-131635.mp4)
 
@@ -368,7 +368,7 @@ Opus 5.6 release will break the internet!! someone made this video on human evol
 
 Opus 5.6 and Sonnet 5.6 are out today! To celebrate, here are 6 of my favorite things I've…
 
-提示词：[根据画面推测](prompts/adocomplete-915703.md)
+提示词：[反推 prompt](prompts/adocomplete-915703.md)
 
 [![adocomplete-915703](assets/videos/24-adocomplete-915703.jpg)](assets/videos/24-adocomplete-915703.mp4)
 
@@ -378,7 +378,7 @@ Opus 5.6 and Sonnet 5.6 are out today! To celebrate, here are 6 of my favorite t
 
 Same prompt, Sonnet 5.6 vs Opus 5.6. Looks like they finally fixed the horse's legs. The p…
 
-提示词：[根据画面推测](prompts/anikacodes-546975.md)
+提示词：[反推 prompt](prompts/anikacodes-546975.md)
 
 [![anikacodes-546975](assets/videos/25-anikacodes-546975-2.jpg)](assets/videos/25-anikacodes-546975-2.mp4)
 
@@ -392,7 +392,7 @@ Same prompt, Sonnet 5.6 vs Opus 5.6. Looks like they finally fixed the horse's l
 
 Les gars opus 5.6 arrive 🤯 👇🏽full 3d simulation s https://t.co/s0kqjvvWcL
 
-提示词：[根据画面推测](prompts/tabetkevin-856266.md)
+提示词：[反推 prompt](prompts/tabetkevin-856266.md)
 
 [![tabetkevin-856266](assets/videos/26-tabetkevin-856266.jpg)](assets/videos/26-tabetkevin-856266.mp4)
 
@@ -402,7 +402,7 @@ Les gars opus 5.6 arrive 🤯 👇🏽full 3d simulation s https://t.co/s0kqjvvW
 
 拿事实说话！ Claude Opus 5.6 (next）Vs GPT-6.3 Astra 到底谁更强？你更看好谁？ 同题 Three.js 雪山空投跑车场景，画面差距肉眼可见： …
 
-提示词：[根据画面推测](prompts/cfenghub-219178.md)
+提示词：[反推 prompt](prompts/cfenghub-219178.md)
 
 [![cfenghub-219178](assets/videos/27-cfenghub-219178.jpg)](assets/videos/27-cfenghub-219178.mp4)
 
@@ -412,7 +412,7 @@ Les gars opus 5.6 arrive 🤯 👇🏽full 3d simulation s https://t.co/s0kqjvvW
 
 Holy f*ck... Claude Opus 5.6 just built a full playable autumn rally stage in 35 minutes t…
 
-提示词：[根据画面推测](prompts/0xgatiti-832484.md)
+提示词：[反推 prompt](prompts/0xgatiti-832484.md)
 
 [![0xgatiti-832484](assets/videos/28-0xgatiti-832484-2.jpg)](assets/videos/28-0xgatiti-832484-2.mp4)
 
@@ -426,7 +426,7 @@ Holy f*ck... Claude Opus 5.6 just built a full playable autumn rally stage in 35
 
 OpenAI bought all the RAM, but somehow I still have 4 sticks left. So I sent Astra 6.3 and…
 
-提示词：[根据画面推测](prompts/pr0mptcat-561797.md)
+提示词：[反推 prompt](prompts/pr0mptcat-561797.md)
 
 [![pr0mptcat-561797](assets/videos/29-pr0mptcat-561797.jpg)](assets/videos/29-pr0mptcat-561797.mp4)
 
@@ -436,7 +436,7 @@ OpenAI bought all the RAM, but somehow I still have 4 sticks left. So I sent Ast
 
 claude opus 5.6 vs gpt-6.3 astra same prompt. one shot. zero retries. &gt; opus 5.6: 17 mi…
 
-提示词：[根据画面推测](prompts/solrishu-107255.md)
+提示词：[反推 prompt](prompts/solrishu-107255.md)
 
 [![solrishu-107255](assets/videos/31-solrishu-107255-2.jpg)](assets/videos/31-solrishu-107255-2.mp4)
 
@@ -454,7 +454,7 @@ claude opus 5.6 vs gpt-6.3 astra same prompt. one shot. zero retries. &gt; opus 
 
 Okay, now I see why Anthropic hasn't dropped Opus 5.6 yet 😭 Someone built this entire game…
 
-提示词：[根据画面推测](prompts/adhirajranjann-386812.md)
+提示词：[反推 prompt](prompts/adhirajranjann-386812.md)
 
 [![adhirajranjann-386812](assets/videos/33-adhirajranjann-386812.jpg)](assets/videos/33-adhirajranjann-386812.mp4)
 
@@ -464,7 +464,7 @@ Okay, now I see why Anthropic hasn't dropped Opus 5.6 yet 😭 Someone built thi
 
 Gerçekten ThreeJS yerine C++ motoru ile renderlamak mantıklı mı diye yayında test etmiştik…
 
-提示词：[根据画面推测](prompts/avenoxai-537641.md)
+提示词：[反推 prompt](prompts/avenoxai-537641.md)
 
 [![avenoxai-537641](assets/videos/34-avenoxai-537641.jpg)](assets/videos/34-avenoxai-537641.mp4)
 
@@ -474,7 +474,7 @@ Gerçekten ThreeJS yerine C++ motoru ile renderlamak mantıklı mı diye yayınd
 
 claude opus 5.6 #AGI #SI #ClaudeCode https://t.co/Q6i7hERIH9 https://t.co/ivdB0hOcqo
 
-提示词：[根据画面推测](prompts/akayashuuu-585545.md)
+提示词：[反推 prompt](prompts/akayashuuu-585545.md)
 
 [![akayashuuu-585545](assets/videos/35-akayashuuu-585545-2.jpg)](assets/videos/35-akayashuuu-585545-2.mp4)
 
@@ -488,7 +488,7 @@ claude opus 5.6 #AGI #SI #ClaudeCode https://t.co/Q6i7hERIH9 https://t.co/ivdB0h
 
 Anthropic发布新模型Claude Opus5.6和Sonnet 5.6 全球开发者正在掀起抵制Anthropic的浪潮，OpenAI趁机发布了怪物级的模型GPT-Ada，A…
 
-提示词：[根据画面推测](prompts/xie_dl-541893.md)
+提示词：[反推 prompt](prompts/xie_dl-541893.md)
 
 [![xie_dl-541893](assets/videos/36-xie_dl-541893.jpg)](assets/videos/36-xie_dl-541893.mp4)
 
@@ -498,7 +498,7 @@ Anthropic发布新模型Claude Opus5.6和Sonnet 5.6 全球开发者正在掀起�
 
 Claude Opus 5.6 just built an underwater London in 41 minutes and it looks like a real mov…
 
-提示词：[根据画面推测](prompts/0xrayber-003695.md)
+提示词：[反推 prompt](prompts/0xrayber-003695.md)
 
 [![0xrayber-003695](assets/videos/37-0xrayber-003695.jpg)](assets/videos/37-0xrayber-003695.mp4)
 
@@ -508,7 +508,7 @@ Claude Opus 5.6 just built an underwater London in 41 minutes and it looks like 
 
 GPT-6.3 Astra vs Claude Opus 5.6 Better graphics, richer environments, half the cost Same …
 
-提示词：[根据画面推测](prompts/krisloperjames-011433.md)
+提示词：[反推 prompt](prompts/krisloperjames-011433.md)
 
 [![krisloperjames-011433](assets/videos/39-krisloperjames-011433.jpg)](assets/videos/39-krisloperjames-011433.mp4)
 
@@ -518,7 +518,7 @@ GPT-6.3 Astra vs Claude Opus 5.6 Better graphics, richer environments, half the 
 
 Claude Opus 5.6 vs GPT-6.3 Astra Who’s your money on? 🍿 https://t.co/GmZ5x2osMi
 
-提示词：[根据画面推测](prompts/rowwhisper-574479.md)
+提示词：[反推 prompt](prompts/rowwhisper-574479.md)
 
 [![rowwhisper-574479](assets/videos/41-rowwhisper-574479.jpg)](assets/videos/41-rowwhisper-574479.mp4)
 
@@ -528,7 +528,7 @@ Claude Opus 5.6 vs GPT-6.3 Astra Who’s your money on? 🍿 https://t.co/GmZ5x2
 
 🚨 BREAKING: RÒ RỈ CLAUDE OPUS 5.6 SẮP RA MẮT! 🚨 Các luồng test ẩn của Opus Next (Claude Op…
 
-提示词：[根据画面推测](prompts/heokonn-065885.md)
+提示词：[反推 prompt](prompts/heokonn-065885.md)
 
 [![heokonn-065885](assets/videos/42-heokonn-065885.jpg)](assets/videos/42-heokonn-065885.mp4)
 
@@ -538,7 +538,7 @@ Claude Opus 5.6 vs GPT-6.3 Astra Who’s your money on? 🍿 https://t.co/GmZ5x2
 
 what the f*ck. claude opus 5.6 and gpt astra 6.3 got the same cat girl. only one made her.…
 
-提示词：[根据画面推测](prompts/x_xshin-379455.md)
+提示词：[反推 prompt](prompts/x_xshin-379455.md)
 
 [![x_xshin-379455](assets/videos/43-x_xshin-379455.jpg)](assets/videos/43-x_xshin-379455.mp4)
 
@@ -548,7 +548,7 @@ what the f*ck. claude opus 5.6 and gpt astra 6.3 got the same cat girl. only one
 
 Claude Opus 5.6 absolutely destroyed Astra 6.2 in Blender Here's my take on a Blender scul…
 
-提示词：[根据画面推测](prompts/beaver_0x-991327.md)
+提示词：[反推 prompt](prompts/beaver_0x-991327.md)
 
 [![beaver_0x-991327](assets/videos/44-beaver_0x-991327.jpg)](assets/videos/44-beaver_0x-991327.mp4)
 
@@ -558,7 +558,7 @@ Claude Opus 5.6 absolutely destroyed Astra 6.2 in Blender Here's my take on a Bl
 
 Claude Opus 5.6 vs Astra 6.2 in Blender: rebuild WALL-E from clay One reference. Two AI mo…
 
-提示词：[根据画面推测](prompts/beaver_0x-394752.md)
+提示词：[反推 prompt](prompts/beaver_0x-394752.md)
 
 [![beaver_0x-394752](assets/videos/46-beaver_0x-394752.jpg)](assets/videos/46-beaver_0x-394752.mp4)
 
@@ -568,7 +568,7 @@ Claude Opus 5.6 vs Astra 6.2 in Blender: rebuild WALL-E from clay One reference.
 
 Billion-euro budget. Beginner-tutorial Blender animation. lol The first 3 seconds are abso…
 
-提示词：[根据画面推测](prompts/menrva33-318682.md)
+提示词：[反推 prompt](prompts/menrva33-318682.md)
 
 [![menrva33-318682](assets/videos/47-menrva33-318682-2.jpg)](assets/videos/47-menrva33-318682-2.mp4)
 
@@ -586,7 +586,7 @@ Billion-euro budget. Beginner-tutorial Blender animation. lol The first 3 second
 
 What if even Opus 5.6 can't beat Astra 6.3? Astra 6.3 keeps pushing its limits. Better gra…
 
-提示词：[根据画面推测](prompts/xuantech-888099.md)
+提示词：[反推 prompt](prompts/xuantech-888099.md)
 
 [![xuantech-888099](assets/videos/48-xuantech-888099.jpg)](assets/videos/48-xuantech-888099.mp4)
 
@@ -596,7 +596,7 @@ What if even Opus 5.6 can't beat Astra 6.3? Astra 6.3 keeps pushing its limits. 
 
 GPT-6.3 Astra is so cracked and ahead in 3D This Japanese Dojo scene was entirely built fr…
 
-提示词：[根据画面推测](prompts/breezeog1-104210.md)
+提示词：[反推 prompt](prompts/breezeog1-104210.md)
 
 [![breezeog1-104210](assets/videos/49-breezeog1-104210.jpg)](assets/videos/49-breezeog1-104210.mp4)
 
@@ -606,7 +606,7 @@ GPT-6.3 Astra is so cracked and ahead in 3D This Japanese Dojo scene was entirel
 
 Opus 5.6 making a land o' lakes infinite recursion physics simulation https://t.co/6r0gysh…
 
-提示词：[根据画面推测](prompts/themysterydrop-172905.md)
+提示词：[反推 prompt](prompts/themysterydrop-172905.md)
 
 [![themysterydrop-172905](assets/videos/51-themysterydrop-172905.jpg)](assets/videos/51-themysterydrop-172905.mp4)
 
@@ -616,7 +616,7 @@ Opus 5.6 making a land o' lakes infinite recursion physics simulation https://t.
 
 Opus 5.6 x Blender A robbery scene https://t.co/vu2RIzIs9s
 
-提示词：[根据画面推测](prompts/shorya_codes-015941.md)
+提示词：[反推 prompt](prompts/shorya_codes-015941.md)
 
 [![shorya_codes-015941](assets/videos/52-shorya_codes-015941.jpg)](assets/videos/52-shorya_codes-015941.mp4)
 
@@ -626,7 +626,7 @@ Opus 5.6 x Blender A robbery scene https://t.co/vu2RIzIs9s
 
 so basically Astra 6.3 low &gt; Opus 5.6 max in 3D same prompt, same 3 museum photos of a …
 
-提示词：[根据画面推测](prompts/0xjakke-774549.md)
+提示词：[反推 prompt](prompts/0xjakke-774549.md)
 
 [![0xjakke-774549](assets/videos/53-0xjakke-774549.jpg)](assets/videos/53-0xjakke-774549.mp4)
 
@@ -636,7 +636,7 @@ so basically Astra 6.3 low &gt; Opus 5.6 max in 3D same prompt, same 3 museum ph
 
 astra 6.3 vs opus 5.6, both hooked up to blender, recreated as an animation. same referenc…
 
-提示词：[根据画面推测](prompts/monetrix1-088410.md)
+提示词：[反推 prompt](prompts/monetrix1-088410.md)
 
 [![monetrix1-088410](assets/videos/54-monetrix1-088410.jpg)](assets/videos/54-monetrix1-088410.mp4)
 
@@ -646,7 +646,7 @@ astra 6.3 vs opus 5.6, both hooked up to blender, recreated as an animation. sam
 
 さっき出たばかりのClaude Opus 5.6に、指示1発で19.5秒の解説動画を作らせてみました。 画像も3D素材もBGMも外部素材はゼロ。 Three.jsで約1万4千個のブ…
 
-提示词：[根据画面推测](prompts/manngamaromeru-058360.md)
+提示词：[反推 prompt](prompts/manngamaromeru-058360.md)
 
 [![manngamaromeru-058360](assets/videos/55-manngamaromeru-058360.jpg)](assets/videos/55-manngamaromeru-058360.mp4)
 
@@ -656,7 +656,7 @@ astra 6.3 vs opus 5.6, both hooked up to blender, recreated as an animation. sam
 
 gpt-6.3 astra vs opus 5.6. same prompt, one shot: build an interactive snow globe both bui…
 
-提示词：[根据画面推测](prompts/meent0-903790.md)
+提示词：[反推 prompt](prompts/meent0-903790.md)
 
 [![meent0-903790](assets/videos/56-meent0-903790-2.jpg)](assets/videos/56-meent0-903790-2.mp4)
 
@@ -670,7 +670,7 @@ gpt-6.3 astra vs opus 5.6. same prompt, one shot: build an interactive snow glob
 
 AI日报：Claude Opus 5.6将至！Anthropic给Claude上锁，谷歌Gemini Helium性价比大涨，GPT-Live-1.2上线 12月18日AI圈集体出…
 
-提示词：[根据画面推测](prompts/jinhuaachen-211754.md)
+提示词：[反推 prompt](prompts/jinhuaachen-211754.md)
 
 [![jinhuaachen-211754](assets/videos/57-jinhuaachen-211754.jpg)](assets/videos/57-jinhuaachen-211754.mp4)
 
@@ -680,7 +680,7 @@ AI日报：Claude Opus 5.6将至！Anthropic给Claude上锁，谷歌Gemini Heliu
 
 ok this gap is not normal ran Opus 5.6 and Opus 5.5 on the same tank prompt, one shot, no …
 
-提示词：[根据画面推测](prompts/amin_postik-494815.md)
+提示词：[反推 prompt](prompts/amin_postik-494815.md)
 
 [![amin_postik-494815](assets/videos/58-amin_postik-494815.jpg)](assets/videos/58-amin_postik-494815.mp4)
 
@@ -690,7 +690,7 @@ ok this gap is not normal ran Opus 5.6 and Opus 5.5 on the same tank prompt, one
 
 OPUS 5.6 (routing) built this with one prompt in threejs no blender used. Absolutely nuts!…
 
-提示词：[根据画面推测](prompts/ianiketnagapure-429628.md)
+提示词：[反推 prompt](prompts/ianiketnagapure-429628.md)
 
 [![ianiketnagapure-429628](assets/videos/59-ianiketnagapure-429628.jpg)](assets/videos/59-ianiketnagapure-429628.mp4)
 
@@ -700,7 +700,7 @@ OPUS 5.6 (routing) built this with one prompt in threejs no blender used. Absolu
 
 盯住橙色那颗球 一百万颗球从天上砸下来，变成海，变成巨浪，然后停住 这条片子是我让 Claude Opus 5.6 做的。我的要求大概就是：要疯狂，要高质量，外行也能看懂，用什么技…
 
-提示词：[根据画面推测](prompts/scarletkc-543136.md)
+提示词：[反推 prompt](prompts/scarletkc-543136.md)
 
 [![scarletkc-543136](assets/videos/60-scarletkc-543136.jpg)](assets/videos/60-scarletkc-543136.mp4)
 
@@ -710,7 +710,7 @@ OPUS 5.6 (routing) built this with one prompt in threejs no blender used. Absolu
 
 Opus 5.6 灰测 全部场景由 three.js 制作 我已经完全看不出是代码了🥹 https://t.co/ILDWMiY7D5
 
-提示词：[根据画面推测](prompts/henrylin0925-288152.md)
+提示词：[反推 prompt](prompts/henrylin0925-288152.md)
 
 [![henrylin0925-288152](assets/videos/61-henrylin0925-288152.jpg)](assets/videos/61-henrylin0925-288152.mp4)
 
@@ -720,7 +720,7 @@ Opus 5.6 灰测 全部场景由 three.js 制作 我已经完全看不出是代�
 
 Claude Opus 5.6 just beat Opus 5.5 at a 144-piece jigsaw puzzle. mouse only. no reference …
 
-提示词：[根据画面推测](prompts/yurshevv-940232.md)
+提示词：[反推 prompt](prompts/yurshevv-940232.md)
 
 [![yurshevv-940232](assets/videos/62-yurshevv-940232.jpg)](assets/videos/62-yurshevv-940232.mp4)
 
@@ -730,7 +730,7 @@ Claude Opus 5.6 just beat Opus 5.5 at a 144-piece jigsaw puzzle. mouse only. no 
 
 This race scene generated by Opus 5.6 in Code. 😭 https://t.co/avwrAbE4vr
 
-提示词：[根据画面推测](prompts/0x0sojalsec-996695.md)
+提示词：[反推 prompt](prompts/0x0sojalsec-996695.md)
 
 [![0x0sojalsec-996695](assets/videos/63-0x0sojalsec-996695.jpg)](assets/videos/63-0x0sojalsec-996695.mp4)
 
@@ -740,7 +740,7 @@ This race scene generated by Opus 5.6 in Code. 😭 https://t.co/avwrAbE4vr
 
 GitHub made Claude Opus 5.6 and Claude Sonnet 5.6 generally available in GitHub Copilot. T…
 
-提示词：[根据画面推测](prompts/devtoolboxnews-082191.md)
+提示词：[反推 prompt](prompts/devtoolboxnews-082191.md)
 
 [![devtoolboxnews-082191](assets/videos/64-devtoolboxnews-082191.jpg)](assets/videos/64-devtoolboxnews-082191.mp4)
 
@@ -750,7 +750,7 @@ GitHub made Claude Opus 5.6 and Claude Sonnet 5.6 generally available in GitHub 
 
 ANTHROPIC JUST DROPPED 2 NEW MODELS AND YOU NEED TO TRY THEM RN 😱 Claude Opus 5.6 + Claude…
 
-提示词：[根据画面推测](prompts/0x_mohsin-133924.md)
+提示词：[反推 prompt](prompts/0x_mohsin-133924.md)
 
 [![0x_mohsin-133924](assets/videos/65-0x_mohsin-133924.jpg)](assets/videos/65-0x_mohsin-133924.mp4)
 
@@ -760,7 +760,7 @@ ANTHROPIC JUST DROPPED 2 NEW MODELS AND YOU NEED TO TRY THEM RN 😱 Claude Opus
 
 We rebuilt Sakura Crossing with Opus 5.6 and GPT-6.3 Astra In 3 months, models can capture…
 
-提示词：[根据画面推测](prompts/gmi_cloud-076875.md)
+提示词：[反推 prompt](prompts/gmi_cloud-076875.md)
 
 [![gmi_cloud-076875](assets/videos/66-gmi_cloud-076875-2.jpg)](assets/videos/66-gmi_cloud-076875-2.mp4)
 
@@ -774,7 +774,7 @@ We rebuilt Sakura Crossing with Opus 5.6 and GPT-6.3 Astra In 3 months, models c
 
 GPT 6.3 Astra just made a full Claude Opus 5.6 release intro 🤯 21 min 43 sec. Max reasonin…
 
-提示词：[根据画面推测](prompts/tim_nlfr-395753.md)
+提示词：[反推 prompt](prompts/tim_nlfr-395753.md)
 
 [![tim_nlfr-395753](assets/videos/67-tim_nlfr-395753.jpg)](assets/videos/67-tim_nlfr-395753.mp4)
 
@@ -784,7 +784,7 @@ GPT 6.3 Astra just made a full Claude Opus 5.6 release intro 🤯 21 min 43 sec.
 
 opus 5.6 high since it can't generate pictures, it went full 3d instead.. honestly this is…
 
-提示词：[根据画面推测](prompts/jumperz-152856.md)
+提示词：[反推 prompt](prompts/jumperz-152856.md)
 
 [![jumperz-152856](assets/videos/68-jumperz-152856-2.jpg)](assets/videos/68-jumperz-152856-2.mp4)
 
@@ -798,7 +798,7 @@ opus 5.6 high since it can't generate pictures, it went full 3d instead.. honest
 
 Opus 5.6 vs GPT 6.3 Same prompt. Same difficulty. Medium reasoning only. The difference in…
 
-提示词：[根据画面推测](prompts/decoded08-486651.md)
+提示词：[反推 prompt](prompts/decoded08-486651.md)
 
 [![decoded08-486651](assets/videos/69-decoded08-486651.jpg)](assets/videos/69-decoded08-486651.mp4)
 
@@ -808,7 +808,7 @@ Opus 5.6 vs GPT 6.3 Same prompt. Same difficulty. Medium reasoning only. The dif
 
 Opus 5.6 launch vid generated with Astra 6.3 https://t.co/H8TxXogJQi
 
-提示词：[根据画面推测](prompts/ndemoss28-757057.md)
+提示词：[反推 prompt](prompts/ndemoss28-757057.md)
 
 [![ndemoss28-757057](assets/videos/70-ndemoss28-757057.jpg)](assets/videos/70-ndemoss28-757057.mp4)
 
@@ -818,7 +818,7 @@ Opus 5.6 launch vid generated with Astra 6.3 https://t.co/H8TxXogJQi
 
 Opus 5.6 lights a scene like it went to art school GPT-6.2 Astra vs Opus 5.6, same prompt …
 
-提示词：[根据画面推测](prompts/phavorable-926828.md)
+提示词：[反推 prompt](prompts/phavorable-926828.md)
 
 [![phavorable-926828](assets/videos/71-phavorable-926828.jpg)](assets/videos/71-phavorable-926828.mp4)
 
@@ -828,7 +828,7 @@ Opus 5.6 lights a scene like it went to art school GPT-6.2 Astra vs Opus 5.6, sa
 
 鹈鹕骑自行车测试，6.3 Astra VS Opus 5.6 https://t.co/Kix4Yq9sbh
 
-提示词：[根据画面推测](prompts/gaoyy9-898288.md)
+提示词：[反推 prompt](prompts/gaoyy9-898288.md)
 
 [![gaoyy9-898288](assets/videos/72-gaoyy9-898288.jpg)](assets/videos/72-gaoyy9-898288.mp4)
 
@@ -838,7 +838,7 @@ Opus 5.6 lights a scene like it went to art school GPT-6.2 Astra vs Opus 5.6, sa
 
 claude opus5.6 is genuinely INSANE!! built an entire AAA level game in one SINGLE prompt u…
 
-提示词：[根据画面推测](prompts/solyatic-699738.md)
+提示词：[反推 prompt](prompts/solyatic-699738.md)
 
 [![solyatic-699738](assets/videos/73-solyatic-699738.jpg)](assets/videos/73-solyatic-699738.mp4)
 
@@ -848,7 +848,7 @@ claude opus5.6 is genuinely INSANE!! built an entire AAA level game in one SINGL
 
 Holy smokes!!! Opus 5.6 is definitely an upgrade from 5.5! Opus 5.5 made other models look…
 
-提示词：[根据画面推测](prompts/nixtrodamis-267351.md)
+提示词：[反推 prompt](prompts/nixtrodamis-267351.md)
 
 [![nixtrodamis-267351](assets/videos/74-nixtrodamis-267351.jpg)](assets/videos/74-nixtrodamis-267351.mp4)
 
@@ -858,7 +858,7 @@ Holy smokes!!! Opus 5.6 is definitely an upgrade from 5.5! Opus 5.5 made other m
 
 让Astra 6.3 和 Opus 5.6 用 Three.js 生成的电影级 3D 场景。 两者在真实感、光照和环境细节上的差异简直离谱。 Opus 5.6 是不是都不敢发出来了…
 
-提示词：[根据画面推测](prompts/qingzhoucloud-879951.md)
+提示词：[反推 prompt](prompts/qingzhoucloud-879951.md)
 
 [![qingzhoucloud-879951](assets/videos/75-qingzhoucloud-879951.jpg)](assets/videos/75-qingzhoucloud-879951.mp4)
 
@@ -868,7 +868,7 @@ Holy smokes!!! Opus 5.6 is definitely an upgrade from 5.5! Opus 5.5 made other m
 
 Tested Claude Opus 5.6 on the viral 3D volleyball sim. Inspired by @leonvz's viral GPT-6.3…
 
-提示词：[根据画面推测](prompts/robertiuoras-931644.md)
+提示词：[反推 prompt](prompts/robertiuoras-931644.md)
 
 [![robertiuoras-931644](assets/videos/76-robertiuoras-931644.jpg)](assets/videos/76-robertiuoras-931644.mp4)
 
@@ -878,7 +878,7 @@ Tested Claude Opus 5.6 on the viral 3D volleyball sim. Inspired by @leonvz's vir
 
 $70 and 5 hours vs $9 and 16 minutes. ran Opus 5.6, GPT-6.3 Astra and Fable 5.2 on the exa…
 
-提示词：[根据画面推测](prompts/0xthugger444-703079.md)
+提示词：[反推 prompt](prompts/0xthugger444-703079.md)
 
 [![0xthugger444-703079](assets/videos/77-0xthugger444-703079.jpg)](assets/videos/77-0xthugger444-703079.mp4)
 
@@ -888,7 +888,7 @@ $70 and 5 hours vs $9 and 16 minutes. ran Opus 5.6, GPT-6.3 Astra and Fable 5.2 
 
 这简直太疯狂了。就在美东时间周一（12月21日）Anthropic ($ANT) 正式纳入纳斯达克 100 指数（Nasdaq-100）、市值站上 2 万亿美元关口之际，市场却上演…
 
-提示词：[根据画面推测](prompts/wangxiaoyulrwf-177450.md)
+提示词：[反推 prompt](prompts/wangxiaoyulrwf-177450.md)
 
 [![wangxiaoyulrwf-177450](assets/videos/78-wangxiaoyulrwf-177450.jpg)](assets/videos/78-wangxiaoyulrwf-177450.mp4)
 
@@ -898,7 +898,7 @@ $70 and 5 hours vs $9 and 16 minutes. ran Opus 5.6, GPT-6.3 Astra and Fable 5.2 
 
 Got some heat cooking up with Opus 5.6 Decided to throw a light prompt at it first and it …
 
-提示词：[根据画面推测](prompts/that1aiguy-327547.md)
+提示词：[反推 prompt](prompts/that1aiguy-327547.md)
 
 [![that1aiguy-327547](assets/videos/79-that1aiguy-327547.jpg)](assets/videos/79-that1aiguy-327547.mp4)
 
@@ -908,7 +908,7 @@ Got some heat cooking up with Opus 5.6 Decided to throw a light prompt at it fir
 
 Same SpongeBob. Same Blender. Two very different sponges 🧽 Top: labeled "Opus 5.6". Nearly…
 
-提示词：[根据画面推测](prompts/stichtechnology-027796.md)
+提示词：[反推 prompt](prompts/stichtechnology-027796.md)
 
 [![stichtechnology-027796](assets/videos/81-stichtechnology-027796.jpg)](assets/videos/81-stichtechnology-027796.mp4)
 
@@ -918,7 +918,7 @@ Same SpongeBob. Same Blender. Two very different sponges 🧽 Top: labeled "Opus
 
 I Gave the new opus 5.6 only 1 single prompt to test its one shot capabilities, I told it …
 
-提示词：[根据画面推测](prompts/degenofwar-015969.md)
+提示词：[反推 prompt](prompts/degenofwar-015969.md)
 
 [![degenofwar-015969](assets/videos/82-degenofwar-015969.jpg)](assets/videos/82-degenofwar-015969.mp4)
 
@@ -928,7 +928,7 @@ I Gave the new opus 5.6 only 1 single prompt to test its one shot capabilities, 
 
 Anthropic just released Claude Opus 5.6 model and it is insane. https://t.co/6tULAQTE07
 
-提示词：[根据画面推测](prompts/macromatrix1-804461.md)
+提示词：[反推 prompt](prompts/macromatrix1-804461.md)
 
 [![macromatrix1-804461](assets/videos/84-macromatrix1-804461.jpg)](assets/videos/84-macromatrix1-804461.mp4)
 
@@ -938,7 +938,7 @@ Anthropic just released Claude Opus 5.6 model and it is insane. https://t.co/6tU
 
 클로드 Opus-5.6 압도적인 성능의 모델 출시. 이전 모델과 직접 비교했습니다. 성능은 미쳤습니다.다만 안되는 일도 있습니다. 같은 퍼즐을 같은 시간 안에 맞…
 
-提示词：[根据画面推测](prompts/minheo93698092-450116.md)
+提示词：[反推 prompt](prompts/minheo93698092-450116.md)
 
 [![minheo93698092-450116](assets/videos/85-minheo93698092-450116.jpg)](assets/videos/85-minheo93698092-450116.mp4)
 
@@ -948,7 +948,7 @@ Anthropic just released Claude Opus 5.6 model and it is insane. https://t.co/6tU
 
 Claude 5.6 刚发完，我看了眼数据直接人麻了。 Anthropic 这次不是在卷跑分，是在掀桌子： 加量不加价，成本直接腰斩再腰斩 Opus 5.6 维持 $4/$20，S…
 
-提示词：[根据画面推测](prompts/my189-089001.md)
+提示词：[反推 prompt](prompts/my189-089001.md)
 
 [![my189-089001](assets/videos/86-my189-089001.jpg)](assets/videos/86-my189-089001.mp4)
 
@@ -958,7 +958,7 @@ Claude 5.6 刚发完，我看了眼数据直接人麻了。 Anthropic 这次不�
 
 Opus5.6 一回ポン出しでテスト、作ったモデルで、blenderで動画を作成しての結果（研究） https://t.co/zdm1k26viY
 
-提示词：[根据画面推测](prompts/ruutaq-477846.md)
+提示词：[反推 prompt](prompts/ruutaq-477846.md)
 
 [![ruutaq-477846](assets/videos/87-ruutaq-477846.jpg)](assets/videos/87-ruutaq-477846.mp4)
 
@@ -968,7 +968,7 @@ Opus5.6 一回ポン出しでテスト、作ったモデルで、blenderで動�
 
 🚨 同样拿 Three.js 纯代码搓“北极狼追逐”，GPT-6.3 Astra 和 Claude Opus 5.6 的思路差太远了！！！ 上面是 GPT-6.3 Astra，跑了…
 
-提示词：[根据画面推测](prompts/nexuessy-594591.md)
+提示词：[反推 prompt](prompts/nexuessy-594591.md)
 
 [![nexuessy-594591](assets/videos/88-nexuessy-594591.jpg)](assets/videos/88-nexuessy-594591.mp4)
 
@@ -978,7 +978,7 @@ Opus5.6 一回ポン出しでテスト、作ったモデルで、blenderで動�
 
 Gave Opus 5.6 my Pong test. One prompt, zero creative direction, 25mins to build 👇 https:/…
 
-提示词：[根据画面推测](prompts/photonstorm-254455.md)
+提示词：[反推 prompt](prompts/photonstorm-254455.md)
 
 [![photonstorm-254455](assets/videos/89-photonstorm-254455.jpg)](assets/videos/89-photonstorm-254455.mp4)
 
@@ -988,7 +988,7 @@ Gave Opus 5.6 my Pong test. One prompt, zero creative direction, 25mins to build
 
 opus 5.6 completely mogs this and you don't have to fill out a form to use it good luck se…
 
-提示词：[根据画面推测](prompts/matthewabides-390818.md)
+提示词：[反推 prompt](prompts/matthewabides-390818.md)
 
 视频：原帖没有可下载的视频。
 
@@ -996,7 +996,7 @@ opus 5.6 completely mogs this and you don't have to fill out a form to use it go
 
 🤖📺 ¡Último recorrido por el timeline antes de irnos a dormir! Junté algunas publicaciones …
 
-提示词：[根据画面推测](prompts/manuco22-635276.md)
+提示词：[反推 prompt](prompts/manuco22-635276.md)
 
 [![manuco22-635276](assets/videos/92-manuco22-635276.jpg)](assets/videos/92-manuco22-635276.mp4)
 
@@ -1006,7 +1006,7 @@ opus 5.6 completely mogs this and you don't have to fill out a form to use it go
 
 New Claude Opus 5.6 vs Tom Holland &amp; Zendaya Imagine asking AI what was going through …
 
-提示词：[根据画面推测](prompts/morbianai-170737.md)
+提示词：[反推 prompt](prompts/morbianai-170737.md)
 
 [![morbianai-170737](assets/videos/93-morbianai-170737.jpg)](assets/videos/93-morbianai-170737.mp4)
 
@@ -1016,7 +1016,7 @@ New Claude Opus 5.6 vs Tom Holland &amp; Zendaya Imagine asking AI what was goin
 
 opus5.6 一句话生成的鹈鹕测试 史诗级加强 所以我们还要不要一起继续抵制claude #Claude #蓝V互关互粉 https://t.co/no3SWYBJPz
 
-提示词：[根据画面推测](prompts/lycpush-453418.md)
+提示词：[反推 prompt](prompts/lycpush-453418.md)
 
 [![lycpush-453418](assets/videos/94-lycpush-453418.jpg)](assets/videos/94-lycpush-453418.mp4)
 
@@ -1026,7 +1026,7 @@ opus5.6 一句话生成的鹈鹕测试 史诗级加强 所以我们还要不要�
 
 你们都晒GPT-6.3 Astra和Opus 5.6做的视频，我晒我用 Gemini+Blender做的视频。 网页版更炫酷，可惜没办法传上来，只能录制后传上来，第二个视频就是的。…
 
-提示词：[根据画面推测](prompts/imalankai-601942.md)
+提示词：[反推 prompt](prompts/imalankai-601942.md)
 
 [![imalankai-601942](assets/videos/95-imalankai-601942-2.jpg)](assets/videos/95-imalankai-601942-2.mp4)
 
@@ -1040,7 +1040,7 @@ opus5.6 一句话生成的鹈鹕测试 史诗级加强 所以我们还要不要�
 
 简直不可思议! Opus 5.6 正在扼杀整个游戏行业。 它构建的 3D 演示效果是我目前见到的能力最强，完整度和深度最高的。 留给游戏开发者的时间真的不多了。 https://t…
 
-提示词：[根据画面推测](prompts/wonggangberich-842451.md)
+提示词：[反推 prompt](prompts/wonggangberich-842451.md)
 
 [![wonggangberich-842451](assets/videos/96-wonggangberich-842451.jpg)](assets/videos/96-wonggangberich-842451.mp4)
 
@@ -1050,7 +1050,7 @@ opus5.6 一句话生成的鹈鹕测试 史诗级加强 所以我们还要不要�
 
 Claude Opus 5.6 VS Gemini 4 Neon Not even a competition at this point Opus 5.6, 20.8M toke…
 
-提示词：[根据画面推测](prompts/zazagdev-542353.md)
+提示词：[反推 prompt](prompts/zazagdev-542353.md)
 
 [![zazagdev-542353](assets/videos/97-zazagdev-542353.jpg)](assets/videos/97-zazagdev-542353.mp4)
 
@@ -1060,7 +1060,7 @@ Claude Opus 5.6 VS Gemini 4 Neon Not even a competition at this point Opus 5.6, 
 
 うわぁぁぁぁ！！！！！Claude Opus5.6で 3D Builds使って、あっという間に名古屋城できた！！！ヤバすぎん？？？？ https://t.co/lY6S0MMTbB…
 
-提示词：[根据画面推测](prompts/futatabi_rojode-740732.md)
+提示词：[反推 prompt](prompts/futatabi_rojode-740732.md)
 
 [![futatabi_rojode-740732](assets/videos/98-futatabi_rojode-740732-2.jpg)](assets/videos/98-futatabi_rojode-740732-2.mp4)
 
@@ -1074,7 +1074,7 @@ Claude Opus 5.6 VS Gemini 4 Neon Not even a competition at this point Opus 5.6, 
 
 A Anthropic anunciou hoje (21/12/2026) o Claude Opus 5.6 e o Claude Sonnet 5.6, com foco e…
 
-提示词：[根据画面推测](prompts/trorram-867047.md)
+提示词：[反推 prompt](prompts/trorram-867047.md)
 
 [![trorram-867047](assets/videos/99-trorram-867047.jpg)](assets/videos/99-trorram-867047.mp4)
 
@@ -1084,7 +1084,7 @@ A Anthropic anunciou hoje (21/12/2026) o Claude Opus 5.6 e o Claude Sonnet 5.6, 
 
 GitHub Copilot now supports Claude Opus 5.6 and Claude Sonnet 5.6 for everyone. Both model…
 
-提示词：[根据画面推测](prompts/creator_toolbox-436547.md)
+提示词：[反推 prompt](prompts/creator_toolbox-436547.md)
 
 [![creator_toolbox-436547](assets/videos/100-creator_toolbox-436547.jpg)](assets/videos/100-creator_toolbox-436547.mp4)
 
@@ -1095,7 +1095,7 @@ GitHub Copilot now supports Claude Opus 5.6 and Claude Sonnet 5.6 for everyone. 
 
 1. Prefer the prompt text the creator published in the post, a reply, a long note, or a linked thread.
 2. Reproduce it verbatim and link the source.
-3. When the creator did not publish the prompt, infer one from the video frames and label it 根据画面推测, so it is never presented as the creator's original text.
+3. When the creator did not publish the prompt, infer one from the video frames and label it 反推 prompt, so it is never presented as the creator's original text.
 
 ## Contribute
 
@@ -1103,7 +1103,7 @@ Open a PR with:
 
 - original X post URL
 - one-line description
-- the published prompt + source link, or an inferred prompt labeled 根据画面推测
+- the published prompt + source link, or an inferred prompt labeled 反推 prompt
 
 ## License
 

@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-16 22:00 (北京时间)
 - **Metrics:** 855 views · 8 likes · 0 reposts · 1 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post is a Vietnamese "leak" announcement and does not describe how the video was made; scene order, transitions and duration are guesses from three frames.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post is a Vietnamese "leak" announcement and does not describe how the video was made; scene order, transitions and duration are guesses from three frames.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Làm một phim hoạt hình 3D khoảng 30 giây: một chú bồ nông đạp xe dọc bờ biển, rồi bay lên tận mặt trăng. Dựng toàn bộ bằng code, không dùng công cụ tạo ảnh hay video.

@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 05:21 (北京时间)
 - **Metrics:** 43,234 views · 213 likes · 12 reposts · 56 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The clip compares two models on one brief. This describes the shared scene, leaning on the Opus 5.6 panel, and leaves out the comparison layout; three.js is an assumption.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The clip compares two models on one brief. This describes the shared scene, leaning on the Opus 5.6 panel, and leaves out the comparison layout; three.js is an assumption.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build a photorealistic 3D scene in three.js: a glass-walled swimming pool on a city rooftop, with toys floating in it. Single HTML file, fully procedural, 30-second cinematic sequence.

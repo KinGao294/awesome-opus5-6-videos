@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 05:10 (北京时间)
 - **Metrics:** 4,011 views · 45 likes · 1 reposts · 6 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post shares six different projects and gives no description of them; the sampled frames only show this one (glass panes casting caustic images). The way the image changes between shots, and the optics method, are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post shares six different projects and gives no description of them; the sampled frames only show this one (glass panes casting caustic images). The way the image changes between shots, and the optics method, are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build a physically based caustics demo: a plain sheet of clear glass that hides a picture in its surface and only reveals it when sunlight passes through.

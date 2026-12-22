@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 06:47 (北京时间)
 - **Metrics:** 264,871 views · 4,060 likes · 196 reposts · 653 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The learning-then-racing premise comes from the post text, which credits the build to @TylerNishida.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The learning-then-racing premise comes from the post text, which credits the build to @TylerNishida.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make a 45-second film where the 26 letters of the alphabet teach themselves to cross a room, then race each other.

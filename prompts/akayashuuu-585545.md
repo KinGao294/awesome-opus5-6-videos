@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-21 04:36 (北京时间)
 - **Metrics:** 1,212 views · 11 likes · 2 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post only says "claude opus 5.6" with hashtags. The talking face looks like real footage, so the prompt assumes the creator supplies a clip of themselves, plus the cut-out images and logos. What is said and the soundtrack are unknown. The 15-second square format comes from the video itself.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post only says "claude opus 5.6" with hashtags. The talking face looks like real footage, so the prompt assumes the creator supplies a clip of themselves, plus the cut-out images and logos. What is said and the soundtrack are unknown. The 15-second square format comes from the video itself.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make a 15 second square meme edit, 1080×1080, from the attached clip of me talking to camera. Full internet chaos, but cut like someone who knows exactly what they're doing. Compose it in code and render to MP4.

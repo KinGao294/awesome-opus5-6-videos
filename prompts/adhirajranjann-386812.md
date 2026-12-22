@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-16 21:00 (北京时间)
 - **Metrics:** 1,499 views · 7 likes · 0 reposts · 5 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says this game was made with GPT-6.3 Astra, not Opus 5.6, and credits it to @oguzsai. The prompt below is written so it can be given to Opus 5.6. The single HTML file and the 18 mechanics come from the post, which does not list them; only the running, surfing and collecting are visible in the frames, so the rest of the list is a guess.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says this game was made with GPT-6.3 Astra, not Opus 5.6, and credits it to @oguzsai. The prompt below is written so it can be given to Opus 5.6. The single HTML file and the 18 mechanics come from the post, which does not list them; only the running, surfing and collecting are visible in the frames, so the rest of the list is a guess.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build a complete 3D platform adventure in Three.js, everything in a single HTML file. All models, textures, animation, music and sound made in code.

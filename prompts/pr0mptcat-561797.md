@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-18 23:05 (北京时间)
 - **Metrics:** 2,296 views · 56 likes · 14 reposts · 15 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a split screen: GPT-6.3 Astra on top, Claude Opus 5.6 (routed) below, same prompt in Three.js. This describes the single film each model was asked to make, not the comparison layout. The drone looks similar in both halves, so a supplied model is possible, but that is a guess. The 30-second length comes from the video; the RAM shot comes from the post's joke and is not visible in the sampled frames.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a split screen: GPT-6.3 Astra on top, Claude Opus 5.6 (routed) below, same prompt in Three.js. This describes the single film each model was asked to make, not the comparison layout. The drone looks similar in both halves, so a supplied model is possible, but that is a guess. The 30-second length comes from the video; the RAM shot comes from the post's joke and is not visible in the sampled frames.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make a 30 second cinematic flythrough in Three.js: a tiny drone flying through the inside of a high-end gaming PC, as if the case were a city at night. Rendered in real time in the browser, everything built in code, no video assets.

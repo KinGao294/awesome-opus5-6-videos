@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 03:36 (北京时间)
 - **Metrics:** 755,327 views · 7,327 likes · 310 reposts · 1,497 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The redwood-to-atoms path and the scale bar come from the post text; the sampled frames only show the 10 m, 10 µm and 1 µm stages, so the other stages are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The redwood-to-atoms path and the scale bar come from the post text; the sampled frames only show the 10 m, 10 µm and 1 µm stages, so the other stages are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build one continuous zoom from a redwood forest down to the atoms, entirely in code. About 95 seconds, 1920×1080, no cuts.

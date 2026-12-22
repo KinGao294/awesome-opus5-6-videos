@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-19 03:32 (北京时间)
 - **Metrics:** 3,215 views · 15 likes · 0 reposts · 5 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. La vidéo dure près de 5 minutes et seules 3 images ont été vues. Elles ressemblent à un film en prises de vues réelles sous-titré en anglais (tournage, ventilateur, projecteur) ; le post parle de « full 3d simulation », ce que les images ne permettent pas de confirmer. Le prompt décrit donc une recréation en 3D, et le fil du récit est une supposition. Seules les trois phrases de sous-titres citées sont lisibles à l'écran.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. La vidéo dure près de 5 minutes et seules 3 images ont été vues. Elles ressemblent à un film en prises de vues réelles sous-titré en anglais (tournage, ventilateur, projecteur) ; le post parle de « full 3d simulation », ce que les images ne permettent pas de confirmer. Le prompt décrit donc une recréation en 3D, et le fil du récit est une supposition. Seules les trois phrases de sous-titres citées sont lisibles à l'écran.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Réalise un court métrage d'environ 5 minutes, entièrement en simulation 3D, qui ressemble à un vrai documentaire tourné sur un plateau de cinéma. Format proche du 3:2, aspect pellicule. Aucune image filmée, aucune vidéo générée.

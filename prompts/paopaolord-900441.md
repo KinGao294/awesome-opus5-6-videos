@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-15 13:54 (北京时间)
 - **Metrics:** 42,299 views · 47 likes · 1 reposts · 23 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 原帖说两个模型用的是同一张参考图、同一个提示词，但没有贴出提示词。这里写的是雕刻任务本身，不含上下对比排版；参考图需自行附上。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 原帖说两个模型用的是同一张参考图、同一个提示词，但没有贴出提示词。这里写的是雕刻任务本身，不含上下对比排版；参考图需自行附上。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 参考图在附件里。请用 Blender（Python 脚本）从零把这个角色雕出来，并把整个雕刻过程录成一段约 20 秒的视频。

@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:56 (北京时间)
 - **Metrics:** 38 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a screen recording of the GitHub Copilot app running Claude Opus 5.6; this prompt targets the pinball game built in the demo, not the recording. In the frames the work happens over several turns (concept images first, then a chosen direction), condensed here into one prompt.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a screen recording of the GitHub Copilot app running Claude Opus 5.6; this prompt targets the pinball game built in the demo, not the recording. In the frames the work happens over several turns (concept images first, then a chosen direction), condensed here into one prompt.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build a playable GitHub-themed pinball game for the browser, in the spirit of the classic pinball that shipped with 90s desktop PCs. Call it "Contribution Quest".

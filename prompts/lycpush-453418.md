@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:49 (北京时间)
 - **Metrics:** 52 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 原帖称视频由「一句话生成」，实际提示词可能远比下文简短；下文按画面补全了细节。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 原帖称视频由「一句话生成」，实际提示词可能远比下文简短；下文按画面补全了细节。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 做一支鹈鹕骑自行车的电影感 3D 动画短片，把这个经典测试做到你能力的极限。

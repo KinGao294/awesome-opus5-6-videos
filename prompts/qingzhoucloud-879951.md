@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-20 08:27 (北京时间)
 - **Metrics:** 136 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 原视频为上下对比，下半部分标注为 “Claude Opus 5.6 (routed)”，Three.js 来自画面标注与原帖。提示词按两边共有的情节还原，时长与镜头间的衔接为推测。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 原视频为上下对比，下半部分标注为 “Claude Opus 5.6 (routed)”，Three.js 来自画面标注与原帖。提示词按两边共有的情节还原，时长与镜头间的衔接为推测。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 用 Three.js 做一段电影级 3D 短片：一辆黄色保时捷 911 GT3 RS 从运输机里空投到雪山公路上，落地后直接开走。约 25 秒，在浏览器里实时渲染，打开页面自动播放。

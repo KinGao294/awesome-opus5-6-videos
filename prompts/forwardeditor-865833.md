@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 04:09 (北京时间)
 - **Metrics:** 146,533 views · 1,604 likes · 96 reposts · 512 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says the author ran the job overnight after steering an earlier version for three days; those earlier instructions are not visible.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says the author ran the job overnight after steering an earlier version for three days; those earlier instructions are not visible.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build the most realistic ant colony simulation you can, entirely in code. No downloaded models, no stock footage. You have all night, so keep improving it until it looks like macro footage of a real formicarium.

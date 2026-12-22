@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-16 00:51 (北京时间)
 - **Metrics:** 581 views · 0 likes · 0 reposts · 1 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post only calls it a "land o' lakes infinite recursion physics simulation". Reading the wood-panelled room as the ship's own cabin (the frames show dark red waves outside its windows) is an interpretation. Tech stack and duration are suggestions.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post only calls it a "land o' lakes infinite recursion physics simulation". Reading the wood-panelled room as the ship's own cabin (the frames show dark red waves outside its windows) is an interpretation. Tech stack and duration are suggestions.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make a physics simulation of a storm in a teacup that recurses forever, like the girl on the Land O'Lakes box holding the box.

@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:41 (北京时间)
 - **Metrics:** 146 views · 4 likes · 0 reposts · 1 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. Blender and the Higgsfield MCP come from the post text; how the work was split between them, and the running time, are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. Blender and the Higgsfield MCP come from the post text; how the work was split between them, and the running time, are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Use Blender and the Higgsfield MCP to make a gameplay trailer for a AAA open-world game that doesn't exist. It should look like captured third-person gameplay, not a cinematic. About 45 seconds, 16:9.

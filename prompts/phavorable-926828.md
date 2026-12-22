@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-17 11:48 (北京时间)
 - **Metrics:** 175 views · 0 likes · 0 reposts · 1 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a side-by-side comparison with Korean captions and an @hnyonh watermark; this prompt targets only the Opus 5.6 half. The post says both models received the same 3D props, so the prompt assumes those files are supplied.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a side-by-side comparison with Korean captions and an @hnyonh watermark; this prompt targets only the Opus 5.6 half. The post says both models received the same 3D props, so the prompt assumes those files are supplied.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build the café map for my otter game using the 3D props I've attached. Use the props as they are; your job is the room, the layout, the water and above all the light.

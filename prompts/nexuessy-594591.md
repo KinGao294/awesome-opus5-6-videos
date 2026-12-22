@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:46 (北京时间)
 - **Metrics:** 62 views · 1 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 视频是上下对比：上半 GPT-6.3 Astra，下半 Opus 5.6。帖子写明两边都用 Three.js 纯代码做“北极狼追逐”；以下按两边共同的题目来写，细节以 Opus 半边画面为主。时长取自对比视频的 30 秒，单条成片长度未知。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 视频是上下对比：上半 GPT-6.3 Astra，下半 Opus 5.6。帖子写明两边都用 Three.js 纯代码做“北极狼追逐”；以下按两边共同的题目来写，细节以 Opus 半边画面为主。时长取自对比视频的 30 秒，单条成片长度未知。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 用 Three.js 纯代码做一段约 30 秒的“北极狼追逐”电影短片。不用外部模型、贴图和视频素材，狼、鹿群、雪原、天空和特效全部由代码生成。浏览器里直接打开就能播放，16:9。

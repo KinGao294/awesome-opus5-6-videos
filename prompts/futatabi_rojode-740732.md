@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:45 (北京时间)
 - **Metrics:** 49 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 视频是在 3D 编辑器中操作名古屋城模型的录屏，下文针对的是生成该模型，而非录屏本身。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 视频是在 3D 编辑器中操作名古屋城模型的录屏，下文针对的是生成该模型，而非录屏本身。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 3D Builds を使って、名古屋城の3Dモデルを作ってください。3Dプリントもできる、精密な建築模型のような仕上がりでお願いします。

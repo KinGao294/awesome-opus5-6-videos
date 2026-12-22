@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-18 06:55 (北京时间)
 - **Metrics:** 18,216 views · 169 likes · 14 reposts · 55 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a split screen of GPT-6.3 Astra (top) and "Claude Opus 5.6 (routed)" (bottom), same car and same prompt in Three.js. This describes the single film each model was asked to make, not the comparison layout. The car looks near-identical in both halves, so a supplied car model is likely, but that is a guess.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video is a split screen of GPT-6.3 Astra (top) and "Claude Opus 5.6 (routed)" (bottom), same car and same prompt in Three.js. This describes the single film each model was asked to make, not the comparison layout. The car looks near-identical in both halves, so a supplied car model is likely, but that is a guess.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Make a 30 second cinematic car film in Three.js using the attached car model. Rendered in real time in the browser, no video assets.

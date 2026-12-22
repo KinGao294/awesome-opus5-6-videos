@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:43 (北京时间)
 - **Metrics:** 216 views · 7 likes · 1 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video compares Opus 5.6 (top) with GPT 6.3 Astra (bottom) on the same scene; this prompt describes the Opus 5.6 half only, without the GMI comparison frame. Three.js, walkable controls and duration are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The video compares Opus 5.6 (top) with GPT 6.3 Astra (bottom) on the same scene; this prompt describes the Opus 5.6 half only, without the GMI comparison frame. Three.js, walkable controls and duration are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build "Sakura Crossing": a small Japanese town in full cherry blossom season, as an explorable 3D world in the browser with three.js. It should look like a hand-painted background from an anime film, but be real 3D you can move through. One prompt, no external models or textures, everything generated in code.

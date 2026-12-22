@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-15 21:27 (北京时间)
 - **Metrics:** 3,439 views · 74 likes · 1 reposts · 6 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post compares Sonnet 5.6 and Opus 5.6 on the same prompt; the sampled frames carry no model label, so it is not certain which model made this clip. The 18-second length and 4:5 format come from the video itself.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post compares Sonnet 5.6 and Opus 5.6 on the same prompt; the sampled frames carry no model label, so it is not certain which model made this clip. The 18-second length and 4:5 format come from the video itself.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 A pelican riding a horse at full gallop across a desert at sunset. Make it an 18 second cinematic 3D film, vertical 4:5, 1080×1350. Build everything in code, no stock footage or generated video.

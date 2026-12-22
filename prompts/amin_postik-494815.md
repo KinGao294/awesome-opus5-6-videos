@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 07:20 (北京时间)
 - **Metrics:** 420 views · 9 likes · 0 reposts · 4 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says both models got the same tank prompt, one shot, no edits, and praises the fog and the treads on the road. The video stacks Opus 5.6 (top) and Opus 5.5 (bottom); this prompt targets the Opus 5.6 panel. The tool is not named, so it is left open; duration is a suggestion.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says both models got the same tank prompt, one shot, no edits, and praises the fog and the treads on the road. The video stacks Opus 5.6 (top) and Opus 5.5 (bottom); this prompt targets the Opus 5.6 panel. The tool is not named, so it is left open; duration is a suggestion.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Create a cinematic clip of a modern main battle tank driving down a forest dirt road in autumn, early morning. It should look like a screenshot from a current AAA military shooter, but moving. About 15 seconds, 16:9.

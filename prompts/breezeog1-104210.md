@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-15 20:30 (北京时间)
 - **Metrics:** 650 views · 20 likes · 0 reposts · 2 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post credits GPT-6.3 Astra, not Opus 5.6, for this scene; the prompt is written so it can be given to Opus 5.6. The build-up between the three sampled frames and the duration are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post credits GPT-6.3 Astra, not Opus 5.6, for this scene; the prompt is written so it can be given to Opus 5.6. The build-up between the three sampled frames and the duration are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build a Japanese mountain dojo from scratch in Three.js with custom shaders, and present it as a 30-second cinematic: an architect's drawing that becomes a real place. No external models or textures.

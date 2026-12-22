@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-20 13:42 (北京时间)
 - **Metrics:** 3,138 views · 12 likes · 2 reposts · 5 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 视频为上下分屏对比：上方 GPT-6.3 Astra，下方 Claude Opus 5.6 (routed)，原帖说明是同题 Three.js。这里只还原两边共同的那道题，不含对比排版。两边车型几乎一致，可能提供了现成车模，但这只是猜测。23 秒时长来自视频本身。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 视频为上下分屏对比：上方 GPT-6.3 Astra，下方 Claude Opus 5.6 (routed)，原帖说明是同题 Three.js。这里只还原两边共同的那道题，不含对比排版。两边车型几乎一致，可能提供了现成车模，但这只是猜测。23 秒时长来自视频本身。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 用 Three.js 做一支 23 秒的电影感短片：一辆黄色跑车从运输机里空投到雪山公路，落地后直接开走。浏览器实时渲染，不用任何视频素材。如果我附了车模就用附件，没有就自己建模。

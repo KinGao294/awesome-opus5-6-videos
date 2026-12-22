@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:47 (北京时间)
 - **Metrics:** 207 views · 4 likes · 0 reposts · 1 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says the model went full 3D because it can't generate pictures, so the original prompt may not have asked for 3D. Duration, sound and the shots between the three frames are guesses.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The post says the model went full 3D because it can't generate pictures, so the original prompt may not have asked for 3D. Duration, sound and the shots between the three frames are guesses.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 make a 20 second logo film for jumperz.tech. use the logo SVG i give you, exactly as it is, don't redraw or distort it.

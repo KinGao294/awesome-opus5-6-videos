@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 05:49 (北京时间)
 - **Metrics:** 128 views · 1 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. The zero-dependency constraint comes from the post text, which also credits @leonvz's earlier volleyball test as inspiration; the rest is read from the on-screen UI.
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. The zero-dependency constraint comes from the post text, which also credits @leonvz's earlier volleyball test as inspiration; the rest is read from the on-screen UI.
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 Build a 3D volleyball match simulation in a single HTML file with zero dependencies. No Three.js, no external assets, no CDN: write the renderer yourself and keep the file small.

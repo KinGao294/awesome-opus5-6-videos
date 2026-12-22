@@ -6,9 +6,9 @@
 - **Posted:** 2026-12-22 08:45 (北京时间)
 - **Metrics:** 107 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 根据画面推测（非作者公开原文）。Inferred from video frames; not an author-published prompt. 抽帧显示这是 NBC News NOW 对 Anthropic CEO Dario Amodei 的真实采访片段，叠加了中英双语字幕，没有迹象表明视频由 Opus 5.6 生成；原帖文字谈的是 $ANT 股价，与画面内容也不对应。因此下面只还原可由模型完成的后期包装（字幕），并以用户自备原片为前提，不涉及生成或改动真人影像。
+> Note: 反推 prompt（非作者公开原文）。Inferred from video frames; not an author-published prompt. 抽帧显示这是 NBC News NOW 对 Anthropic CEO Dario Amodei 的真实采访片段，叠加了中英双语字幕，没有迹象表明视频由 Opus 5.6 生成；原帖文字谈的是 $ANT 股价，与画面内容也不对应。因此下面只还原可由模型完成的后期包装（字幕），并以用户自备原片为前提，不涉及生成或改动真人影像。
 
-## Prompt (inferred from frames)
+## 反推 prompt
 
 ~~~text
 我会提供一段英文新闻采访原片，请用代码（ffmpeg 加字幕渲染）给它做中英双语字幕，输出可以直接发推的 MP4。

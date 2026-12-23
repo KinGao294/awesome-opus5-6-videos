@@ -65841,5 +65841,295 @@
     "video_attachments": [
       "https://github.com/user-attachments/assets/e2033a8c-0edb-45de-923a-d08d8a8d8945"
     ]
+  },
+  {
+    "slug": "mannaagi-933335",
+    "author": "MannaAGI",
+    "author_url": "https://x.com/MannaAGI",
+    "author_followers": 844,
+    "post_url": "https://x.com/MannaAGI/status/2135279120577933335",
+    "one_liner": "Opus 5.6 vs GPT-6.3 Astra\n\n谁更牛？ https://t.co/lmMmnEOYGh",
+    "created_at_utc": "2026-12-22T07:39:48.000Z",
+    "created_at_beijing": "2026-12-22 15:39",
+    "impressions": 259,
+    "likes": 3,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135266771414429697/img/IXEvXHaGx9ZZQ4kY.jpg",
+    "prompt": "Edit a fast, clear Chinese-language comparison video: \"Opus 5.6 vs GPT-6.3 Astra, which one is stronger?\" I will supply the screen recordings and rendered results from both models, plus the real scores, run times and costs. Do not invent results; leave a marked placeholder where data is missing.\n\nFrame design\nVery light warm-grey background, 16:9. A compact scoreboard stays fixed at the top center: an orange Claude mark with \"Opus 5.6\" and its score on the left, a green mark with \"Astra 6.3\" and its score on the right, each with a thin line in its brand color. A small crown sits above whoever leads. Results appear as large rounded cards with soft shadows. Every card has a black label strip with the model name, elapsed time and cost.\n\nStructure for each round\n1. Test card: round number and the task in one short sentence. Show the two app windows side by side, Claude on the left and ChatGPT on the right, with the same prompt being sent.\n2. Results: one card fills most of the frame while the other waits small at the side, then they swap. Finish side by side at equal size, synchronized to the same moment.\n3. Verdict: a one-line reason, then the winning score ticks up with a quick bounce.\n\nUse the supplied rounds, for example an off-road vehicle racing through an orange autumn forest, a snowboarder in a red jacket in mid-air above a snowy slope, and a physics test with a red-hot metal ball. Include one round where cost is the talking point and enlarge the bill figure.\n\nSubtitles: Chinese, bottom center, white bold sans-serif with a dark outline, one line at a time. Turn only the key number or word yellow and slightly larger.\n\nMotion: cards slide and scale on a short ease-out, with small push-ins on important details and cuts on the narration beat. No spinning transitions. Export at a high bitrate, because forest and snow detail breaks into blocks easily. End on the final scoreboard and ask viewers which one they would pick.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/mannaagi-933335.md",
+    "has_prompt": false,
+    "prompt_inferred": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/751-mannaagi-933335.mp4"
+    ],
+    "video_attachments": [
+      "https://github.com/user-attachments/assets/1277e614-927c-41e8-a761-5186268739e7"
+    ]
+  },
+  {
+    "slug": "theo-744486",
+    "author": "theo",
+    "author_url": "https://x.com/theo",
+    "author_followers": 473576,
+    "post_url": "https://x.com/theo/status/2135282394093744486",
+    "one_liner": "Opus 5.6 is the best model you can use right now. But it's also...weird. Did my best to break it down while also showcasing the absurdly cool shit I got it to do. https://t.co/SEYgsa3CwH https://t.co/HPPBNa36cB",
+    "created_at_utc": "2026-12-22T07:52:49.000Z",
+    "created_at_beijing": "2026-12-22 15:52",
+    "impressions": 54088,
+    "likes": 804,
+    "reposts": 19,
+    "bookmarks": 286,
+    "replies": 81,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135282246898835456/img/rEfdfSSDwvXiUIG6.jpg",
+    "prompt": "Make a quiet, atmospheric deep-sea exploration game for the browser called \"SLOPWATER\", subtitle \"Opus 5.6 Edition\". The player pilots a small old submarine through a dark ocean shelf. Three.js or raw WebGL, all models, textures and sounds generated in code, progress saved in local storage.\n\nTitle screen, which should already feel like the game:\n- A live 3D scene in almost black, murky green water. A stubby, rivet-covered submarine hangs slightly right of center, side-on, with a rounded hull, a small conning tower, a row of tiny warm amber portholes and a dim red-orange beacon. It bobs slowly, and its light barely reaches the silt around it. A faint pale glow drifts far below.\n- On the left, \"SLOPWATER\" in thin, widely spaced geometric capitals with a small glowing amber porthole tucked into the lettering, and the subtitle in small amber type.\n- A minimal menu: \"Enter\" with a lit amber hatch icon, then \"Reset save\" and \"← TSlop Games\" in dimmer grey. Hover makes the matching light flicker on.\n- At the lower left, a location line: \"The Quiet Shelf, 222 m deep\".\n- Choosing Enter pushes the camera toward the sub and continues into play without a loading screen.\n\nGame:\n- Heavy, slow handling with momentum: thrust, turn, ballast up and down, a headlamp to aim and a sonar ping that briefly outlines terrain.\n- Limited battery and hull pressure. Recharge and repair at small stations.\n- Explore connected areas, each with a name and depth, moving from the shelf into trenches. Find wrecks, scan strange life, recover log entries that tell a short story, and unlock better lamps and hull plates.\n- Tension comes from darkness, distance and sound, not from combat. Something large should be sensed long before it is seen.\n\nLook: real darkness with light falling off quickly in green water, drifting marine snow, volumetric lamp cones, soft silt clouds near the floor, and amber as the only warm color. Avoid neon, glossy UI and generic sci-fi panels.\n\nSound: hull creaks, muffled motor, sonar echo delayed by distance, a low evolving drone.\n\nInterface text is thin, small and sparse, but must stay readable. Play it for at least ten minutes, take screenshots in each area, fix places that are too dark to navigate, and confirm that saving, resuming and \"Reset save\" all work.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/theo-744486.md",
+    "has_prompt": false,
+    "prompt_inferred": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/812-theo-744486.mp4"
+    ],
+    "video_attachments": [
+      "https://github.com/user-attachments/assets/b7765402-003b-44be-83f9-e6e735199e44"
+    ]
+  },
+  {
+    "slug": "onurtirpan-045810",
+    "author": "onurtirpan",
+    "author_url": "https://x.com/onurtirpan",
+    "author_followers": 5778,
+    "post_url": "https://x.com/onurtirpan/status/2135297934598045810",
+    "one_liner": "uzun uzun opus 5.6 konuşuyoruz. hangi alanlarda astra'dan iyi, neleri daha iyi yapmışlar vs.\n\ndün sövmüştük ama, bugün övücez gibi. oynat uğurcum https://t.co/fyVyixRy3I",
+    "created_at_utc": "2026-12-22T08:54:34.000Z",
+    "created_at_beijing": "2026-12-22 16:54",
+    "impressions": 2753,
+    "likes": 94,
+    "reposts": 1,
+    "bookmarks": 23,
+    "replies": 8,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135297071653502977/img/JXgw2yey_vz10CHG.jpg",
+    "prompt": "Build the visual package for my long-form Turkish video reviewing Claude Opus 5.6: where it beats Astra, what improved over Opus 5.5, and what it really costs. I talk over it in a round webcam bubble at the lower right, so keep that area empty on every slide. Deliver a 16:9 HTML presentation I can advance with the keyboard while screen recording.\n\nStyle: near-black navy with a faint plum or warm brown glow in one corner. Large bold white sans headlines, muted grey subtitles, lavender for money and model names, italic serif for small units, warm yellow for highlights. Small spaced monospace labels at the top: section name with a four-point star on the left, \"KENDİ TESTLERİM\" on the right. Every slide ends with a thin rule, a method note and the source with its date.\n\nKey slides:\n1. \"Aynı tarife, yarı fatura\". On the left, $4 input and $20 output per million tokens, the same for both models. From one point, two dotted curves branch to Opus 5.5 (5,3M output token, 884M cache read, $344) and Opus 5.6 (3,3M output token, 245M cache read, $164, -%52). The dots travel along the curves, and their number is proportional to the bill.\n2. \"Tasarrufun çoğu cache read'den\". Two donut charts whose area is proportional to the total: $344 and $164. Between them, matching rows: Cache read $177 and $49, Output $105 and $65, Cache write $62 and $48. Below, a highlighted conclusion: it takes fewer steps and rereads the context fewer times, $177 → $49.\n3. Comparison slides for coding, design, 3D and long tasks, each with one claim, one piece of evidence and a clear winner, including the areas where Astra is still better.\n4. Demo frames that hold full-screen recordings of my tests, such as a browser flight simulator with a white jet above green land and clouds, speed and altitude tapes and a heading strip, and an \"Impact Lab\" project.\n5. A final verdict: who should use which model, and for what.\n\nMotion: values count up, curves draw, donut segments sweep in and rows appear one by one on each key press, so I control the pace. No decorative movement while I am speaking. Smooth transitions into full-screen demos and back.\n\nLoad all numbers from one JSON file, calculate totals and percentages from it, and flag anything that does not add up. State that dollar figures are API list prices calculated from my own 11 jobs, not what a subscriber pays. Use Turkish number formatting and correct characters, and keep all text readable on a phone.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/onurtirpan-045810.md",
+    "has_prompt": false,
+    "prompt_inferred": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/1097-onurtirpan-045810.mp4"
+    ],
+    "video_attachments": [
+      "https://github.com/user-attachments/assets/d022d7e8-2408-4265-b1b3-d7322f035e30"
+    ]
+  },
+  {
+    "slug": "noahmorris-777176",
+    "author": "noahmorris",
+    "author_url": "https://x.com/noahmorris",
+    "author_followers": 54855,
+    "post_url": "https://x.com/noahmorris/status/2135306209112777176",
+    "one_liner": "Holy Opus 5.6 i wasn't familiar with you game. 💀\n\nIt one shotted a 16 minute Lemmino style documentary using @vidrush v2 presets &amp; Opus 5.6 medium\n\ninsane... https://t.co/lGatVukTH3",
+    "created_at_utc": "2026-12-22T09:27:26.000Z",
+    "created_at_beijing": "2026-12-22 17:27",
+    "impressions": 4720,
+    "likes": 73,
+    "reposts": 2,
+    "bookmarks": 53,
+    "replies": 6,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135305482718085120/img/6soZ7k1xJ3QeAZ8D.jpg",
+    "prompt": "Produce a 16-minute faceless documentary about an unresolved real-life mystery set in coastal Norway in the early 1990s, in the calm, meticulous style of long-form YouTube mystery essays. Use the vidrush presets for footage, voice and captions. Plan, write, source, edit and render it end to end.\n\nResearch first. Build a source list and a dated timeline, and use only names, ages, dates and figures you can cite. Separate established facts from theory in the narration, and treat victims and families with restraint. No invented quotes.\n\nStructure:\n- Cold open: one strange, specific detail, then a quiet title.\n- The night it began: place, weather, the person involved.\n- The pattern: further cases, the count rising.\n- The investigation: records, recordings, dead ends.\n- Theories, each tested fairly against the evidence.\n- What is known today, ending on the open question.\n\nVoice-over: one measured, understated narrator, dry and precise, with real pauses. Sparse ambient score of low drones and soft piano, plus subtle room tone and tape hiss.\n\nVisual system:\n- Near-black charcoal backgrounds with slow, barely visible shifting rectangles.\n- Archive photos sit in the centre inside a slightly rough, hand-cut white border. Reveal them from large mosaic blocks that resolve into the picture; keep sensitive images pixelated.\n- Atmospheric footage, heavily darkened and desaturated: waves on bare rock, a dashcam view down a snow-lined road at night with one amber light ahead, macro shots of a reel-to-reel tape recorder.\n- Clean white geometric sans type. Date and person captions at top left in the form: bold date, then name and age, then occupation. Key numbers huge and centred with a small label, for example \"27\" over \"patients\", the label appearing letter by letter.\n- Simple dark maps and timelines when geography or sequence matters.\n\nEditing: slow push-ins, long fades through black, one idea per shot, every visual cut to the sentence it supports. Never leave a static image longer than about 8 seconds. Grade everything to one cold, low-contrast palette with light grain. Deliver 1080p 16:9 with captions, and check sync, legibility and factual captions before the final render.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/noahmorris-777176.md",
+    "has_prompt": false,
+    "prompt_inferred": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/1280-noahmorris-777176.mp4"
+    ],
+    "video_attachments": [
+      "https://github.com/user-attachments/assets/626f194e-e4f5-4fff-8209-5874ab8b3450"
+    ]
+  },
+  {
+    "slug": "akiraccu-513333",
+    "author": "akiraccu",
+    "author_url": "https://x.com/akiraccu",
+    "author_followers": 3,
+    "post_url": "https://x.com/akiraccu/status/2135330569307513333",
+    "one_liner": "opus 5.6 vs astra 6.3 - which is better? \n\n#Opus56 #Astra63 #gamedev https://t.co/sSQiAXM0Rb",
+    "created_at_utc": "2026-12-22T11:04:14.000Z",
+    "created_at_beijing": "2026-12-22 19:04",
+    "impressions": 15,
+    "likes": 1,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135323678611259392/img/uy5hUJDOyIBNUSBr.jpg",
+    "prompt": "Build four small playable browser games from one brief, so that the same task can be given to two different models and compared. Three.js, keyboard and mouse, original procedural assets, no downloads. Each game must start immediately, have a clear goal and use a distinct art direction.\n\nGame 1, night shrine walk: third-person view of a wanderer in a conical straw hat, dark blue robe, grey trousers and red scarf. He crosses black reflective water between red torii posts. Dozens of paper lanterns drift in the air, and dark cloth banners show a pale moon and white wave shapes. Fast camera turns with motion blur.\n\nGame 2, \"VESPER, Court of the Hollow Bell\": a samurai duel. Armored fighter with a straw hat, long white hair and a drawn katana on a red wooden bridge. Ahead lies a stone court with a giant torii, a hanging bronze bell, crimson maples, glowing lanterns, a huge pale moon and a waiting armored boss. Prompt \"WASD Approach the bell\", serif title, health bar, healing flask and combat art icons. Light and heavy attacks, dodge, parry and boss phases.\n\nGame 3, low-poly survival battle royale: flat-shaded explorer with a large backpack and scoped rifle on an island of faceted pines, yellow grass, turquoise water and small houses. Minimap, compass, shrinking zone with the message \"ASH MOVES IN 0:20\", players remaining, wood/stone/metal counts, building, hotbar, and health.\n\nGame 4, bright toy-block party game: blocky character with a bat on a neon green studded field. \"Steal an Egg!\" goal, red arrows leading toward the eggs, a Fuse Machine, a sell stall, Christmas trees and gifts, shop and index buttons, money counter and event timer.\n\nFor all: responsive third-person camera, animated walk, run and attack, collision, sound effects, readable HUD and stable 60 fps.\n\nAfterwards, record matching gameplay clips and edit them into a fast 16:9 comparison. Label each clip clearly with the model that produced it and give both equal screen time.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/akiraccu-513333.md",
+    "has_prompt": false,
+    "prompt_inferred": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/1735-akiraccu-513333.mp4"
+    ],
+    "video_attachments": [
+      "https://github.com/user-attachments/assets/fd7b78f7-f375-4e22-82c4-cb46e2abc25a"
+    ]
+  },
+  {
+    "slug": "Jeewaka_R-833015",
+    "author": "Jeewaka_R",
+    "author_url": "https://x.com/Jeewaka_R",
+    "author_followers": 1976,
+    "post_url": "https://x.com/Jeewaka_R/status/2135332139134833015",
+    "one_liner": "Claude Opus 5.6 vs Sonnet 5.6 vs GPT Astra 6.3 vs Gemini Neon\n\nI asked them to build a 1950s gas station in the middle of the ocean. Even the fuel meters had to work (0:52).\n\nSame prompt. One offline HTML file each. No external assets.\n\nWhich first attempt wins? https://t.co/5du45RJMzc",
+    "created_at_utc": "2026-12-22T11:10:29.000Z",
+    "created_at_beijing": "2026-12-22 19:10",
+    "impressions": 50,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135330759665983488/img/9UqSXbyF6jmvwPqC.jpg",
+    "prompt": "Build a 1950s American gas station standing alone in the middle of the ocean. Deliver one HTML file that works offline: no external libraries by link, no models, no images, no network requests. Real-time 3D that I can explore.\n\nThe place: a weathered plank deck on wooden pilings with cross-bracing and old tires as fenders, over shallow turquoise water that drops off to deep blue. On it, a small white station with red trim, a flat canopy, a glass-fronted office with shelves of goods, and a green garage door. A tall vertical GAS sign with a bulb-lit arrow, and red neon reading \"LAST GAS\" on the roof.\n\nProps:\n- two or three red vintage pumps with round glass globes, hoses and dial faces\n- a rusty teal 1950s pickup with chrome grille, whitewall tires and patchy corrosion\n- a yellow floatplane tied up at the dock, rocking with the waves\n- palm trees in planters, a steel windmill, a windsock, oil drums, crates, coiled rope, life rings\n- string lights sagging between poles\n\nIt has to work, not just look right. Click a pump to start fueling the truck: the nozzle goes in, the gallons and price reels on the meter roll up at a matching rate, and it stops when I click again. The price must equal gallons times the posted rate. The windmill and windsock respond to the same wind.\n\nWater: moving waves, visible shallows and sand through the surface, foam around the pilings, sun glints, and correct reflections of the neon at night.\n\nTime and weather: switch smoothly between bright cloudy day and a stormy night. At night the neon buzzes on, string lights glow, rain falls in streaks, planks turn wet and glossy, the sea roughens and the moon shows through cloud.\n\nCamera: orbit and zoom freely, plus an automatic tour that begins with a high aerial circle, drops to deck level by the truck, closes in on the pump meter, then pulls out wide for the change to night. Warm, saturated, postcard-like color. Aim for 60fps on a laptop.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/Jeewaka_R-833015.md",
+    "has_prompt": false,
+    "prompt_inferred": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/1755-Jeewaka_R-833015.mp4"
+    ],
+    "video_attachments": [
+      "https://github.com/user-attachments/assets/59257514-1e63-4354-a803-99663d62c765"
+    ]
+  },
+  {
+    "slug": "lb1800-654350",
+    "author": "lb1800",
+    "author_url": "https://x.com/lb1800",
+    "author_followers": 21795,
+    "post_url": "https://x.com/lb1800/status/2135341637513654350",
+    "one_liner": "卧槽，同一段提示词，让 Claude Opus 5.6 和 GPT-6.3 Astra 各做一部 人类科技史3 分钟的沙画动画，结果还真有点意思。\n\n从钻木取火、蒸汽革命，一路演绎到火箭登月、人工智能，还得自己搞定配乐、转场和沙粒摩擦音效。\n\n直接看上下对比\n\nClaude Opus 5.6\n耗时 50分钟，消耗日双额度 9%。\n\nGPT-6.3 https://t.co/JzxNvFVXNl https://t.co/sUieUW1SQN",
+    "created_at_utc": "2026-12-22T11:48:13.000Z",
+    "created_at_beijing": "2026-12-22 19:48",
+    "impressions": 120,
+    "likes": 6,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 5,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135338790793498625/img/Yj7cLA2M8ylAypzQ.jpg",
+    "prompt": "Create a 3-minute sand animation about the history of human technology, from drilling wood for fire to artificial intelligence. Everything must be made by you in code, including drawing, transitions, music and sound effects. 16:9, one finished video file.\n\nMedium: it must look like real sand art performed on a backlit glass table. Fine brown grains on warm cream light, darker where the sand is thick, glowing where it has been wiped away. Visible grain at all times, soft uneven edges, finger strokes, thrown sand, a slight vignette. Only sepia tones; the one exception is a brighter warm glow for fire, light and energy.\n\nDraw by adding and removing sand. Pictures appear stroke by stroke as if by an unseen hand: pouring lines, wiping out highlights, pinching details. Never simply fade in a finished picture.\n\nChapters:\n1. Fire: a kneeling early human in a cave mouth, silhouetted against a large pale disk, twirling a stick until a spark catches.\n2. Tools, the wheel, writing\n3. Printing and navigation\n4. Steam: large interlocking gears turning, pistons, a locomotive in smoke\n5. Electricity: a bulb, power lines, a city lighting up\n6. Flight, then a rocket launch and the first footprints on the Moon\n7. The chip: a square processor drawn in light lines, with circuit traces growing outward to the edges\n8. Artificial intelligence: a human head in profile facing a head made of network nodes, with rings of dots passing between them\n\nTransitions are the heart of the piece. Each picture must turn into the next with the same sand: smoke swirls into gears, gears dissolve into marbled currents, circuit traces become streets, stars become network nodes. Move the grains with a flow field, keep the total amount of sand believable, and don't use plain crossfades.\n\nMark some chapters with a small square seal containing one Chinese character, such as 芯 for the chip and 智 for AI. No other text.\n\nPacing: about 20 seconds per chapter, slower for the first fire and the last image. Hold each completed picture for two seconds. End by letting all the sand slide away to a single point of light.\n\nAudio: an original score that develops with the eras, from low drum and breath, to strings and rhythm, to piano and soft electronics. Under it, sand sounds synchronized with the drawing: pouring, brushing, finger friction, scattering.\n\nBefore finishing, check a frame every few seconds: subjects must be recognizable, hands and faces anatomically sound, and no transition may become a muddy blur for more than a moment.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/lb1800-654350.md",
+    "has_prompt": false,
+    "prompt_inferred": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/1939-lb1800-654350.mp4"
+    ],
+    "video_attachments": [
+      "https://github.com/user-attachments/assets/9b98c188-a8f8-431d-8008-0c81018451d1"
+    ]
+  },
+  {
+    "slug": "AdemVessell_o-886084",
+    "author": "AdemVessell_o",
+    "author_url": "https://x.com/AdemVessell_o",
+    "author_followers": 2111,
+    "post_url": "https://x.com/AdemVessell_o/status/2135349901701886084",
+    "one_liner": "messin around with Opus 5.6 Medium https://t.co/QBkx87eVSe",
+    "created_at_utc": "2026-12-22T12:21:04.000Z",
+    "created_at_beijing": "2026-12-22 20:21",
+    "impressions": 17,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135349288817635329/img/ZuBb1IXLykQwzC21.jpg",
+    "prompt": "Create a 20-second generative film in WebGL in which everything visible is made of tiny points of gold light on pure black. No solid surfaces, no lines, no text. 16:9.\n\nSubject: a single bird in flight, formed from tens of thousands of glittering grains. Its body, beak, tail and long wings read clearly from silhouette and motion alone. Sample the points on an animated bird mesh so they ride the wing beat. On each downstroke, grains tear off the trailing edges, hang as sparks and fade, leaving a bright streak behind the wing.\n\nWorld: large, simple forms pass around the bird: a leaning column, flat ground, broad stepped or cracked slabs, a rounded overhang, wide concentric grooves around a dark hole. Render them as sparse, dim bronze stipple, like a laser scan of a ruin, so that shape is suggested by point density and by black occluded edges. Keep them many times darker than the bird. The scale should remain ambiguous.\n\nParticles: vary size and brightness slightly, let each one twinkle as if a flake of metal is turning. Colour from deep bronze through warm gold to near-white in the hottest parts. Use additive blending with restrained bloom; individual grains must still be visible. The static world shimmers faintly, never like video noise.\n\nCamera, continuous flight:\n1. Side view, bird gliding right above dark ground, a long bright trail from its raised wing.\n2. Move above it. The bird crosses a floor of angular plates and almost dissolves into the same dust, recognised only because it moves.\n3. The bird sweeps out from beneath a rounded mass into empty black, seen edge-on as a thin blade of light.\n4. Close pass over the grooved circular surface, wings wide, grains bursting off the leading wing as it turns.\n\nPace: slow, weightless and hypnotic, with one sudden acceleration at the last turn. Then the bird breaks apart and the dust settles into darkness.\n\nRun the particle work on the GPU, use stable seeds for a repeatable render, and sort or mask points so far surfaces do not show through near ones.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/AdemVessell_o-886084.md",
+    "has_prompt": false,
+    "prompt_inferred": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/2102-AdemVessell_o-886084.mp4"
+    ],
+    "video_attachments": [
+      "https://github.com/user-attachments/assets/61ea6cc7-8336-4702-abdb-6ae9f35201f0"
+    ]
+  },
+  {
+    "slug": "mfpears-828887",
+    "author": "mfpears",
+    "author_url": "https://x.com/mfpears",
+    "author_followers": 2027,
+    "post_url": "https://x.com/mfpears/status/2135350501843828887",
+    "one_liner": "Here's the Opus 5.6 version.\n\nI'm kind of speechless. The visuals were so high quality, they were almost distracting. Maybe they wouldn't be distracting to a person who wasn't trying to judge them. What do you think? https://t.co/vCJLwRYJVP https://t.co/w9CP9oNDol",
+    "created_at_utc": "2026-12-22T12:23:27.000Z",
+    "created_at_beijing": "2026-12-22 20:23",
+    "impressions": 39,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135349963127435264/img/KjxBhgv6UIH8fDkq.jpg",
+    "prompt": "Create a premium 3D explainer video about how one computer sends data to another, going from a single transistor up to the network. Render everything from code, with no stock footage. About 60 seconds, 16:9.\n\nOne visual world throughout: deep forest-green surfaces, brushed steel, warm copper, cream-white devices. Signals are always glowing copper-orange. Soft studio light, a warm glow from one side and faint window-pane shadows across the floor. Slightly stylized but physically believable materials, shallow depth of field, clean rounded bevels.\n\nScenes:\n1. Transistor. A forest of tall metal columns stands over dark green silicon, with copper crossbars between them. One column glows orange. Below it, a cutaway block shows the inside: a U-shaped copper gate in a thin insulating layer, green channel, cream contact regions. When the gate switches on, current flows along the channel.\n2. Circuit board. Low macro across a green PCB with fine traces, rows of tiny capacitors, black memory chips and a metal processor lid. A translucent green tag on the processor reads \"No. 1079\". Orange pulses move through the parallel bus between two chips.\n3. Antenna. The corner of a laptop screen, cut away to show a small zigzag copper antenna in the bezel. It pulses, and thin glowing rings expand into the dark room.\n4. Network. A high angle view of a glossy green floor. A desktop computer with its small router is on the left, a laptop with its router on the right, a server rack at the back, joined by thin cream lines. Glass labels lie beside the routers: \"Expects Chicago\" and \"Expects Denver\". A glowing packet travels along the line between them, and the arcs around each router react when it arrives.\n\nMotion: slow, continuous camera moves that connect the scales, so each scene grows out of the last one instead of cutting to a slide. Objects move with weight and settle gently. Only one thing glows at a time, so the eye always knows where to look.\n\nText: only short labels attached to objects, in a clean bold sans-serif on frosted green glass. No bullet lists. Leave room for a calm voice-over and time each visual to the sentence that explains it. Visuals should support the explanation and never distract from it.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/mfpears-828887.md",
+    "has_prompt": false,
+    "prompt_inferred": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/2115-mfpears-828887.mp4"
+    ],
+    "video_attachments": [
+      "https://github.com/user-attachments/assets/72a26d26-71b2-47c1-9e9b-e60f9dd4c018"
+    ]
+  },
+  {
+    "slug": "Mcwei87-145644",
+    "author": "Mcwei87",
+    "author_url": "https://x.com/Mcwei87",
+    "author_followers": 4584,
+    "post_url": "https://x.com/Mcwei87/status/2135373146421145644",
+    "one_liner": "Claude Opus 5.6 vs GPT-6.3 Astra.\n\nWhich one would you pick? https://t.co/LVMXFxcIFF",
+    "created_at_utc": "2026-12-22T13:53:26.000Z",
+    "created_at_beijing": "2026-12-22 21:53",
+    "impressions": 17,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135110481853722625/img/Z4PYU2-gT41XVhjI.jpg",
+    "prompt": "Edit a 60-second model comparison video, 1920x1080: Claude Opus 5.6 against GPT-6.3 Astra, with the same prompts given to both. I will supply screen recordings of the results, plus run time and cost for each one. Build all graphics and motion in code. Only use the numbers I give you, and leave a field out if there is no value.\n\nStage: a clean warm off-white background with a very soft vignette. Clips sit on it as floating rounded windows with a soft shadow and a thin glow in the model's colour, coral for Claude and green for Astra.\n\nPersistent scoreboard at the top centre: two small white pills with logo, model name and a heavy condensed score number, \"Opus 5.6 0\" and \"Astra 6.3 1\", each underlined in its colour. A small gold crown sits on whoever leads and hops across when the lead changes. Digits roll when a point is given.\n\nLabel on each clip, top left: a black pill with logo, \"Claude Opus 5.6\", effort level \"Max\", run time \"35 min\" and cost \"$3.25\". The numbers count up quickly when the clip enters.\n\nStructure:\n1. Opening: two dark app windows side by side, Claude and ChatGPT. Cursors move at the same time, open the model menus and choose Opus 5.6 and Astra. The same prompt is typed into both, both are sent together.\n2. Rounds, 5 to 7 seconds each. Show the two results together, then enlarge one to nearly full width while the other shrinks to a small card at the side, then swap. Clips include a rally car sliding through an orange autumn forest with dust and leaves, a battle tank on wet ground in the rain, and similar 3D scenes.\n3. End each round with a short verdict: the winning window lifts forward, the other fades slightly, a point flies up to the scoreboard.\n4. Bonus round, Opus 5.6 against Opus 5.5, with its own scoreboard. Feature a snowboarder in a red jacket and black helmet jumping in front of steep snowy peaks.\n5. Finish on the final score and the question \"Which one would you pick?\"\n\nMotion: windows move on springs with little overshoot, slight 3D tilt while travelling, motion blur, and no dead time between rounds. Never cover important parts of the footage and keep every clip at its original aspect ratio. Light clicks, whooshes and one point sound, with upbeat minimal music underneath.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/Mcwei87-145644.md",
+    "has_prompt": false,
+    "prompt_inferred": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/2302-Mcwei87-145644.mp4"
+    ],
+    "video_attachments": [
+      "https://github.com/user-attachments/assets/68b8f036-bf9a-48fa-9ba1-6853c09695ef"
+    ]
   }
 ]
